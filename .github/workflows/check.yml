@@ -1,0 +1,15 @@
+name: Check practice app
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check publication boundary
+        run: python3 tools/check_publish.py --tree HEAD
+      - name: Test without local papers or user data
+        run: python3 -m unittest discover -s tests -v
+      - name: Check JavaScript syntax
+        run: node --check public/app.js
