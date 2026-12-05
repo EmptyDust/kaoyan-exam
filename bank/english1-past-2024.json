@@ -1,0 +1,4372 @@
+[
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-01",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 1,
+      "material_group": "english1-2024-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Through"
+            },
+            {
+              "id": "B",
+              "content": "Despite"
+            },
+            {
+              "id": "C",
+              "content": "Besides"
+            },
+            {
+              "id": "D",
+              "content": "Without"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/cloze-1.png",
+          "alt": "2024 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 1 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-02",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 2,
+      "material_group": "english1-2024-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "revealing"
+            },
+            {
+              "id": "B",
+              "content": "demanding"
+            },
+            {
+              "id": "C",
+              "content": "improving"
+            },
+            {
+              "id": "D",
+              "content": "tracing"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/cloze-1.png",
+          "alt": "2024 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 2 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-03",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 3,
+      "material_group": "english1-2024-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "experience"
+            },
+            {
+              "id": "B",
+              "content": "convenience"
+            },
+            {
+              "id": "C",
+              "content": "guidance"
+            },
+            {
+              "id": "D",
+              "content": "reference"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/cloze-1.png",
+          "alt": "2024 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 3 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-04",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 4,
+      "material_group": "english1-2024-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "previously"
+            },
+            {
+              "id": "B",
+              "content": "temporarily"
+            },
+            {
+              "id": "C",
+              "content": "successively"
+            },
+            {
+              "id": "D",
+              "content": "eventually"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/cloze-1.png",
+          "alt": "2024 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 4 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-05",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 5,
+      "material_group": "english1-2024-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "held on"
+            },
+            {
+              "id": "B",
+              "content": "started out"
+            },
+            {
+              "id": "C",
+              "content": "settled down"
+            },
+            {
+              "id": "D",
+              "content": "went by"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/cloze-1.png",
+          "alt": "2024 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 5 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-06",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 6,
+      "material_group": "english1-2024-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "relations"
+            },
+            {
+              "id": "B",
+              "content": "volumes"
+            },
+            {
+              "id": "C",
+              "content": "benefits"
+            },
+            {
+              "id": "D",
+              "content": "sources"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/cloze-1.png",
+          "alt": "2024 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 6 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-07",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 7,
+      "material_group": "english1-2024-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "useful"
+            },
+            {
+              "id": "B",
+              "content": "simple"
+            },
+            {
+              "id": "C",
+              "content": "flexible"
+            },
+            {
+              "id": "D",
+              "content": "stable"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/cloze-1.png",
+          "alt": "2024 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 7 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-08",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 8,
+      "material_group": "english1-2024-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "call for"
+            },
+            {
+              "id": "B",
+              "content": "yield to"
+            },
+            {
+              "id": "C",
+              "content": "insist on"
+            },
+            {
+              "id": "D",
+              "content": "act as"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/cloze-1.png",
+          "alt": "2024 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 8 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-09",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 9,
+      "material_group": "english1-2024-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "As well as"
+            },
+            {
+              "id": "B",
+              "content": "In terms of"
+            },
+            {
+              "id": "C",
+              "content": "Thanks to"
+            },
+            {
+              "id": "D",
+              "content": "Rather than"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/cloze-1.png",
+          "alt": "2024 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 9 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-10",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 10,
+      "material_group": "english1-2024-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "connected"
+            },
+            {
+              "id": "B",
+              "content": "shared"
+            },
+            {
+              "id": "C",
+              "content": "represented"
+            },
+            {
+              "id": "D",
+              "content": "occupied"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/cloze-1.png",
+          "alt": "2024 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 10 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-11",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 11,
+      "material_group": "english1-2024-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "allow"
+            },
+            {
+              "id": "B",
+              "content": "expect"
+            },
+            {
+              "id": "C",
+              "content": "require"
+            },
+            {
+              "id": "D",
+              "content": "direct"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/cloze-1.png",
+          "alt": "2024 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 11 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-12",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 12,
+      "material_group": "english1-2024-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "adopt"
+            },
+            {
+              "id": "B",
+              "content": "lead"
+            },
+            {
+              "id": "C",
+              "content": "clear"
+            },
+            {
+              "id": "D",
+              "content": "change"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/cloze-1.png",
+          "alt": "2024 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 12 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-13",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 13,
+      "material_group": "english1-2024-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "adapting to"
+            },
+            {
+              "id": "B",
+              "content": "deriving from"
+            },
+            {
+              "id": "C",
+              "content": "relying on"
+            },
+            {
+              "id": "D",
+              "content": "pointing at"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/cloze-1.png",
+          "alt": "2024 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 13 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-14",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 14,
+      "material_group": "english1-2024-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Once"
+            },
+            {
+              "id": "B",
+              "content": "Since"
+            },
+            {
+              "id": "C",
+              "content": "Unless"
+            },
+            {
+              "id": "D",
+              "content": "Although"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/cloze-1.png",
+          "alt": "2024 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 14 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-15",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 15,
+      "material_group": "english1-2024-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "records"
+            },
+            {
+              "id": "B",
+              "content": "positions"
+            },
+            {
+              "id": "C",
+              "content": "principles"
+            },
+            {
+              "id": "D",
+              "content": "reasons"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/cloze-1.png",
+          "alt": "2024 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 15 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-16",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 16,
+      "material_group": "english1-2024-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "controls"
+            },
+            {
+              "id": "B",
+              "content": "analyses"
+            },
+            {
+              "id": "C",
+              "content": "produces"
+            },
+            {
+              "id": "D",
+              "content": "mixes"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/cloze-1.png",
+          "alt": "2024 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 16 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-17",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 17,
+      "material_group": "english1-2024-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "decorate"
+            },
+            {
+              "id": "B",
+              "content": "compare"
+            },
+            {
+              "id": "C",
+              "content": "protect"
+            },
+            {
+              "id": "D",
+              "content": "complement"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/cloze-1.png",
+          "alt": "2024 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 17 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-18",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 18,
+      "material_group": "english1-2024-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "In conclusion"
+            },
+            {
+              "id": "B",
+              "content": "By contrast"
+            },
+            {
+              "id": "C",
+              "content": "For example"
+            },
+            {
+              "id": "D",
+              "content": "Above all"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/cloze-1.png",
+          "alt": "2024 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 18 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-19",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 19,
+      "material_group": "english1-2024-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "identify"
+            },
+            {
+              "id": "B",
+              "content": "suit"
+            },
+            {
+              "id": "C",
+              "content": "secure"
+            },
+            {
+              "id": "D",
+              "content": "include"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/cloze-1.png",
+          "alt": "2024 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 19 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-20",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 20,
+      "material_group": "english1-2024-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "appropriate"
+            },
+            {
+              "id": "B",
+              "content": "obvious"
+            },
+            {
+              "id": "C",
+              "content": "impressive"
+            },
+            {
+              "id": "D",
+              "content": "delicate"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/cloze-1.png",
+          "alt": "2024 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 20 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-21",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 21,
+      "material_group": "english1-2024-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The Romans buried the nails probably for the sake of______."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "saving them for future use"
+            },
+            {
+              "id": "B",
+              "content": "keeping them from rusting"
+            },
+            {
+              "id": "C",
+              "content": "letting them grow in value"
+            },
+            {
+              "id": "D",
+              "content": "hiding them from the locals"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/reading1-3.png",
+          "alt": "2024 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 21 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-22",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 22,
+      "material_group": "english1-2024-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The example of early 17th-century Virginians is used to______."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "highlight the thriftiness of early American colonists"
+            },
+            {
+              "id": "B",
+              "content": "illustrate the high status of blacksmiths in that period"
+            },
+            {
+              "id": "C",
+              "content": "contrast the attitudes of different civilisations towards nails"
+            },
+            {
+              "id": "D",
+              "content": "show the preciousness of nail-making technology at that time"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/reading1-3.png",
+          "alt": "2024 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 22 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-23",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 23,
+      "material_group": "english1-2024-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "What played the major role in lowering the price of nails after the late 1700s?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Increased productivity."
+            },
+            {
+              "id": "B",
+              "content": "Wider use of new energies."
+            },
+            {
+              "id": "C",
+              "content": "Fiercer market competition."
+            },
+            {
+              "id": "D",
+              "content": "Reduced cost of raw materials."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/reading1-3.png",
+          "alt": "2024 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 23 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-24",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 24,
+      "material_group": "english1-2024-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "It can be learned from Paragraph 5 that nails______."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "have undergone many technological improvements"
+            },
+            {
+              "id": "B",
+              "content": "have remained basically the same since Roman times"
+            },
+            {
+              "id": "C",
+              "content": "are less studied than other everyday products"
+            },
+            {
+              "id": "D",
+              "content": "are one of the world's most significant inventions"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/reading1-3.png",
+          "alt": "2024 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 24 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-25",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 25,
+      "material_group": "english1-2024-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Which of the following best summarises the last two paragraphs?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Cheap technologies bring about revolutionary change."
+            },
+            {
+              "id": "B",
+              "content": "Technological innovation is integral to economic success."
+            },
+            {
+              "id": "C",
+              "content": "Technology defines people's understanding of the world."
+            },
+            {
+              "id": "D",
+              "content": "Sophisticated technologies develop from small inventions."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/reading1-3.png",
+          "alt": "2024 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 25 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-26",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 26,
+      "material_group": "english1-2024-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "According to the first two paragraphs, alloparenting refers to the practice of______."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "sharing childcare among community members"
+            },
+            {
+              "id": "B",
+              "content": "assigning babies to specific adult caregivers"
+            },
+            {
+              "id": "C",
+              "content": "teaching parenting skills to older children"
+            },
+            {
+              "id": "D",
+              "content": "carrying infants around by their parents"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/reading2-5.png",
+          "alt": "2024 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 26 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-27",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 27,
+      "material_group": "english1-2024-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The scheme in Germany is mentioned to illustrate______."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "an attempt to facilitate intergenerational communication"
+            },
+            {
+              "id": "B",
+              "content": "an approach to integrating alloparenting into western society"
+            },
+            {
+              "id": "C",
+              "content": "the conventional parenting style in western culture"
+            },
+            {
+              "id": "D",
+              "content": "the differences between western and African ways of living"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/reading2-5.png",
+          "alt": "2024 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 27 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-28",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 28,
+      "material_group": "english1-2024-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "According to Paragraph 4, the \"intensive mothering narrative\" ______."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "alleviates parenting pressures"
+            },
+            {
+              "id": "B",
+              "content": "consolidates family relationships"
+            },
+            {
+              "id": "C",
+              "content": "results in the child-centred family"
+            },
+            {
+              "id": "D",
+              "content": "departs from the course of evolution"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/reading2-5.png",
+          "alt": "2024 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 28 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-29",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 29,
+      "material_group": "english1-2024-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "What can be inferred about the nurseries in the UK?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "They tend to fall short of official requirements."
+            },
+            {
+              "id": "B",
+              "content": "They have difficulty finding enough caregivers."
+            },
+            {
+              "id": "C",
+              "content": "They ought to improve their carer-to-child ratio."
+            },
+            {
+              "id": "D",
+              "content": "They should try to prevent parental depression."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/reading2-5.png",
+          "alt": "2024 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 29 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-30",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 30,
+      "material_group": "english1-2024-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Which of the following would be the best title for the text?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Instructive teaching: a dilemma for anxious parents"
+            },
+            {
+              "id": "B",
+              "content": "For a happier family, learn from the hunter-gatherers"
+            },
+            {
+              "id": "C",
+              "content": "Mixed-age playgroup, a better choice for lonely children"
+            },
+            {
+              "id": "D",
+              "content": "Tracing the history of parenting: from Africa to Europe"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/reading2-5.png",
+          "alt": "2024 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 30 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-31",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 31,
+      "material_group": "english1-2024-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "What can be learned about Rutkowski from the first two paragraphs?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "He is enthusiastic about using AI models."
+            },
+            {
+              "id": "B",
+              "content": "He is popular with users of an AI art generator."
+            },
+            {
+              "id": "C",
+              "content": "He attracts admiration from other illustrators."
+            },
+            {
+              "id": "D",
+              "content": "He specializes in classical painting digitalization."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/reading3-7.png",
+          "alt": "2024 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 31 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-32",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 32,
+      "material_group": "english1-2024-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The problem with open-source AI art generators is that they______."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "lack flexibility in responding to prompts"
+            },
+            {
+              "id": "B",
+              "content": "produce artworks in unpredictable styles"
+            },
+            {
+              "id": "C",
+              "content": "make unauthorized use of online images"
+            },
+            {
+              "id": "D",
+              "content": "collect user information without consent"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/reading3-7.png",
+          "alt": "2024 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 32 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-33",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 33,
+      "material_group": "english1-2024-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "After searching online, Rutkowski found______."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "a unique way to reach audiences"
+            },
+            {
+              "id": "B",
+              "content": "a new method to identify AI images"
+            },
+            {
+              "id": "C",
+              "content": "AI-generated work bearing his name"
+            },
+            {
+              "id": "D",
+              "content": "heated disputes regarding his copyright"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/reading3-7.png",
+          "alt": "2024 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 33 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-34",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 34,
+      "material_group": "english1-2024-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "According to Ortiz, AI companies are advised to______."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "campaign for new policies or regulation"
+            },
+            {
+              "id": "B",
+              "content": "offer their services to public institutions"
+            },
+            {
+              "id": "C",
+              "content": "strengthen their relationships with AI users"
+            },
+            {
+              "id": "D",
+              "content": "adopt a different strategy for AI model training"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/reading3-7.png",
+          "alt": "2024 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 34 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-35",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 35,
+      "material_group": "english1-2024-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "What is the text mainly about?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Artists' responses to AI art generation."
+            },
+            {
+              "id": "B",
+              "content": "AI's expanded role in artistic creation."
+            },
+            {
+              "id": "C",
+              "content": "Privacy issues in the application of AI."
+            },
+            {
+              "id": "D",
+              "content": "Opposing views on AI development."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/reading3-7.png",
+          "alt": "2024 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 35 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-36",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 36,
+      "material_group": "english1-2024-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The Chesapeake Bay is described in Paragraph 1 as______."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "a valuable natural environment"
+            },
+            {
+              "id": "B",
+              "content": "a controversial conservation area"
+            },
+            {
+              "id": "C",
+              "content": "a place with commercial potential"
+            },
+            {
+              "id": "D",
+              "content": "a headache for nearby communities"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/reading4-9.png",
+          "alt": "2024 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 36 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-37",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 37,
+      "material_group": "english1-2024-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The U.S. Supreme Court's ruling in the Idaho case______."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "reinforces water pollution control"
+            },
+            {
+              "id": "B",
+              "content": "weakens the EPA's regulatory power"
+            },
+            {
+              "id": "C",
+              "content": "will end conflicts among local residents"
+            },
+            {
+              "id": "D",
+              "content": "may face opposition from mining operators"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/reading4-9.png",
+          "alt": "2024 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 37 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-38",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 38,
+      "material_group": "english1-2024-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "How does the author feel about the future of the Chesapeake Bay?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Worried."
+            },
+            {
+              "id": "B",
+              "content": "Puzzled."
+            },
+            {
+              "id": "C",
+              "content": "Relieved."
+            },
+            {
+              "id": "D",
+              "content": "Encouraged."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/reading4-9.png",
+          "alt": "2024 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 38 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-39",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 39,
+      "material_group": "english1-2024-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "What can be inferred about the EPA's involvement in the Chesapeake Bay Program?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "It has restored the balance among neighboring jurisdictions."
+            },
+            {
+              "id": "B",
+              "content": "It has triggered a radical reform in commercial fisheries."
+            },
+            {
+              "id": "C",
+              "content": "It has set a fine example of respecting state authorities."
+            },
+            {
+              "id": "D",
+              "content": "It has ensured the coordination of protection efforts."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/reading4-9.png",
+          "alt": "2024 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 39 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-40",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 40,
+      "material_group": "english1-2024-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The author holds that the state lawmakers should______."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "be cautious about the influence of land owners"
+            },
+            {
+              "id": "B",
+              "content": "attach due importance to wetlands protections"
+            },
+            {
+              "id": "C",
+              "content": "recognize the need to expand wildlife refuges"
+            },
+            {
+              "id": "D",
+              "content": "improve the wellbeing of endangered species"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/reading4-9.png",
+          "alt": "2024 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 40 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-41",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 41,
+      "material_group": "english1-2024-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 41 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/newtype-11.png",
+          "alt": "2024 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/newtype-12.png",
+          "alt": "2024 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "E",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "E"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 41 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-42",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 42,
+      "material_group": "english1-2024-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 42 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/newtype-11.png",
+          "alt": "2024 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/newtype-12.png",
+          "alt": "2024 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 42 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-43",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 43,
+      "material_group": "english1-2024-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 43 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/newtype-11.png",
+          "alt": "2024 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/newtype-12.png",
+          "alt": "2024 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "F",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "F"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 43 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-44",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 44,
+      "material_group": "english1-2024-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 44 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/newtype-11.png",
+          "alt": "2024 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/newtype-12.png",
+          "alt": "2024 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "G",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "G"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 44 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-45",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 45,
+      "material_group": "english1-2024-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 45 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/newtype-11.png",
+          "alt": "2024 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/newtype-12.png",
+          "alt": "2024 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 45 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-46",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 46
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（46）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/translation.png",
+          "alt": "2024 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 46 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-47",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 47
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（47）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/translation.png",
+          "alt": "2024 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 47 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-48",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 48
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（48）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/translation.png",
+          "alt": "2024 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 48 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-49",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 49
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（49）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/translation.png",
+          "alt": "2024 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 49 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-50",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 50
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（50）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/translation.png",
+          "alt": "2024 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 50 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-51",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "五、写作 Part A",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 51
+    },
+    "knowledge_points": [
+      "五、写作 Part A"
+    ],
+    "score": 10,
+    "suggested_minutes": 12,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/writing-51.png",
+          "alt": "2024 英语一 第 51 题 写作原题材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 10,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 51 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2024-52",
+    "exam": {
+      "subject": "english1",
+      "paper": "2024 年 英语一 真题",
+      "section": "六、写作 Part B",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 52
+    },
+    "knowledge_points": [
+      "六、写作 Part B"
+    ],
+    "score": 20,
+    "suggested_minutes": 12,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2024/writing-52.png",
+          "alt": "2024 英语一 第 52 题 写作原题材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 20,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+    "references": [
+      {
+        "id": "english1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2024-english-one/",
+        "year": 2024,
+        "locator": "第 52 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  }
+]

@@ -20,6 +20,13 @@ PATTERNS = {
     "personal filesystem path": re.compile(r"/(?:Users|home|root)/[A-Za-z0-9_.-]+"),
     "personal email": re.compile(r"[A-Za-z0-9._%+-]+@(?:qq|163|126|gmail|outlook)\.com\b", re.I),
 }
+PUBLIC_BANK = re.compile(r"bank/(?:408|english1|math1|politics)-past-20\d{2}\.json")
+PUBLIC_IMAGE = re.compile(
+    r"(?:public/assets/past-papers/20\d{2}/"
+    r"|resources/past-papers/math-english-2010-2026/question-images/(?:english1|math1)/20\d{2}/"
+    r"|resources/past-papers/politics-2009-2026/question-images/politics/20\d{2}/)"
+    r"[A-Za-z0-9_-]+\.png"
+)
 
 
 def git(*args):
@@ -63,15 +70,21 @@ def main():
     total = 0
     for path, (mode, oid) in tracked.items():
         parts = PurePosixPath(path).parts
+        is_bank = bool(PUBLIC_BANK.fullmatch(path))
+        is_image = bool(PUBLIC_IMAGE.fullmatch(path))
         if mode not in {"100644", "100755"}:
             errors.append(f"symlink, nested repository or unsupported mode: {path}")
             continue
-        if set(parts) & PRIVATE_PARTS or any(p.startswith('.env') for p in parts):
+        if (set(parts) & PRIVATE_PARTS and not (is_bank or is_image)) or any(p.startswith('.env') for p in parts):
             errors.append(f"local-only path: {path}")
         data = read_blob(oid)
         total += len(data)
         if len(data) > 2 * 1024 * 1024:
             errors.append(f"oversized file: {path}")
+        if is_image:
+            if not data.startswith(b"\x89PNG\r\n\x1a\n"):
+                errors.append(f"invalid question image: {path}")
+            continue
         if data.startswith((b"%PDF-", b"PK\x03\x04", b"\x89PNG", b"\xff\xd8\xff")):
             errors.append(f"paper, image or archive signature: {path}")
         is_font = (path.startswith("public/vendor/katex/dist/fonts/")

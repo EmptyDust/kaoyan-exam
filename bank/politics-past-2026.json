@@ -1,0 +1,3056 @@
+[
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-01",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 1
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q01-1.png",
+          "alt": "2026 年政治第 1 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-1-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 1 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-02",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 2
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q02-1.png",
+          "alt": "2026 年政治第 2 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-2-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 2 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-03",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 3
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q03-1.png",
+          "alt": "2026 年政治第 3 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-3-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 3 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-04",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 4
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q04-1.png",
+          "alt": "2026 年政治第 4 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q04-2.png",
+          "alt": "2026 年政治第 4 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-4-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 4 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-05",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 5
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q05-1.png",
+          "alt": "2026 年政治第 5 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-5-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 5 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-06",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 6
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q06-1.png",
+          "alt": "2026 年政治第 6 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-6-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 6 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-07",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 7
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q07-1.png",
+          "alt": "2026 年政治第 7 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-7-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 7 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-08",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 8
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q08-1.png",
+          "alt": "2026 年政治第 8 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-8-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 8 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-09",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 9
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q09-1.png",
+          "alt": "2026 年政治第 9 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q09-2.png",
+          "alt": "2026 年政治第 9 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-9-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 9 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-10",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 10
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q10-1.png",
+          "alt": "2026 年政治第 10 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-10-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 10 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-11",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 11
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q11-1.png",
+          "alt": "2026 年政治第 11 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-11-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 11 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-12",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 12
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q12-1.png",
+          "alt": "2026 年政治第 12 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-12-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 12 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-13",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 13
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q13-1.png",
+          "alt": "2026 年政治第 13 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-13-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 13 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-14",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 14
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q14-1.png",
+          "alt": "2026 年政治第 14 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q14-2.png",
+          "alt": "2026 年政治第 14 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-14-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 14 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-15",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 15
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q15-1.png",
+          "alt": "2026 年政治第 15 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-15-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 15 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-16",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 16
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q16-1.png",
+          "alt": "2026 年政治第 16 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-16-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 16 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-17",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 17
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q17-1.png",
+          "alt": "2026 年政治第 17 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-17-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 17 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-18",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 18
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q18-1.png",
+          "alt": "2026 年政治第 18 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q18-2.png",
+          "alt": "2026 年政治第 18 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "AD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-18-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 18 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-19",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 19
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q19-1.png",
+          "alt": "2026 年政治第 19 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ACD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-19-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 19 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-20",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 20
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q20-1.png",
+          "alt": "2026 年政治第 20 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-20-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 20 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-21",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 21
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q21-1.png",
+          "alt": "2026 年政治第 21 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q21-2.png",
+          "alt": "2026 年政治第 21 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-21-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 21 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-22",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 22
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q22-1.png",
+          "alt": "2026 年政治第 22 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ACD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-22-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 22 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-23",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 23
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q23-1.png",
+          "alt": "2026 年政治第 23 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ACD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-23-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 23 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-24",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 24
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q24-1.png",
+          "alt": "2026 年政治第 24 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-24-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 24 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-25",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 25
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q25-1.png",
+          "alt": "2026 年政治第 25 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q25-2.png",
+          "alt": "2026 年政治第 25 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-25-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 25 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-26",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 26
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q26-1.png",
+          "alt": "2026 年政治第 26 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-26-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 26 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-27",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 27
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q27-1.png",
+          "alt": "2026 年政治第 27 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-27-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 27 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-28",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 28
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q28-1.png",
+          "alt": "2026 年政治第 28 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-28-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 28 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-29",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 29
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q29-1.png",
+          "alt": "2026 年政治第 29 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ACD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-29-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 29 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-30",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 30
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q30-1.png",
+          "alt": "2026 年政治第 30 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q30-2.png",
+          "alt": "2026 年政治第 30 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-30-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 30 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-31",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 31
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q31-1.png",
+          "alt": "2026 年政治第 31 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "CD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-31-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 31 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-32",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 32
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q32-1.png",
+          "alt": "2026 年政治第 32 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-32-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 32 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-33",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 33
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q33-1.png",
+          "alt": "2026 年政治第 33 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-33-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 33 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-34",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 34
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q34-1.png",
+          "alt": "2026 年政治第 34 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q34-2.png",
+          "alt": "2026 年政治第 34 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "结合材料回答问题：\n（1）说明资本的技术构成与资本的价值构成的内在关系及其发展趋势（5 分）\n（2）运用科学技术是第一生产力的观点，说明以数字技术为核心的新兴技术如何推动生产力发\n展。（5 分）\n【答案考点】资本技术构成、资本价值构成、资本有机构成、“两个必然”",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-34-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 34 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-35",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 35
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q35-1.png",
+          "alt": "2026 年政治第 35 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q35-2.png",
+          "alt": "2026 年政治第 35 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "结合材料回答问题：\n（1）强调“十五五”时期要以新发展理念引领发展，做强国内大循环，畅通国内国际双循环。\n结合国内国际形势变化和我国经济社会发展态势，论述强调“做强国内外双循环”的重要意义。\n（5 分）\n（2）习近平总书记就《建议》稿向全会作出说明指出，指导思想中突出强调全体人民实现共同\n富裕，迈出坚实步伐，这是指导‘十五五’时期经济社会发展的一个总体性要求”。如何理解\n把全体人民共同富裕迈出坚实步伐作为指导‘十五五’的时期经济社会发展的一个总体性要求？\n（5 分）\n【答案考点】新发展理念、新发展格局、共同富裕、《中共中央关于制定国民经济和社会发展第\n十五个五年规划的建议》",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-35-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 35 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-36",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 36
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q36-1.png",
+          "alt": "2026 年政治第 36 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q36-2.png",
+          "alt": "2026 年政治第 36 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "结合材料回答问题：\n（1）结合新民主主义革命和社会主义建设道路的探索历程，说明中国共产党为什么强调以经济\n建设为中心的现代化建设。（5 分）\n（2）中国式现代化的丰富内涵如何推进了马克思主义中国化时代化？（5 分）\n【答案要点】新民主主义革命、社会主义建设道路、中国式现代化、马克思主义中国化时代化",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-36-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 36 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-37",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 37
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q37-1.png",
+          "alt": "2026 年政治第 37 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q37-2.png",
+          "alt": "2026 年政治第 37 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "结合材料回答问题：\n\n- 5 -\n（1）营造良好的社会风尚，为什么要弘扬见义勇为精\n神？（5 分）\n（2）弘扬见义勇为精神，法治发挥了什么作用？（5 分）\n【答案要点】中国精神、社会主义核心价值观、中华民族传统美德、法律的作用、德治与法治关\n系",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-37-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 37 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2026-38",
+    "exam": {
+      "subject": "politics",
+      "paper": "2026 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2026,
+      "question_number": 38
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q38-1.png",
+          "alt": "2026 年政治第 38 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2026/Q38-2.png",
+          "alt": "2026 年政治第 38 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "结合材料回答问题：\n（1）结合中华优秀传统文化，说明习近平主席以“船”为喻所蕴含的全球治理理念。（6 分）\n（2）二战后，随着民族解放和国家独立斗争的发展，第三世界国家作为独立政治力量逐步登上\n国际舞台，向世界展现了它们为推动国际秩序变革所作的重大努力。当今时代，“全球南方”群\n体性崛起，成为推动世界多极化发展的重要力量。分析从第三世界政治觉醒到“全球南方”群\n体性崛起，发展中国家是如何影响世界秩序的。（4 分）\n【答案要点】中华优秀传统文化、全球治理理念、人类命运共同体",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2026-38-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+        "year": 2026,
+        "locator": "第 38 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  }
+]

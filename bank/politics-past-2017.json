@@ -1,0 +1,2956 @@
+[
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-01",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 1
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "某地区进入供暖季后常出现雾霾，而一旦出现大风天气或等到春暖花开后雾霾就会散去减少，从该地区较长时间的数据变化看，经过人们努力治霾，污染物排放总量在持续走低，但在某些时段，环境空气质量污染指数会迅速攀升，甚至“爆表”，这种看似“矛盾”的现象凸显了大气污染防治的一个特点：天帮忙很重要，但人努力才是根本。“人努力”与“天帮忙”之间的关系对我们处理主观能动性和客观规律之间辩证关系的启示是:"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "尊重事物的客观规律是正确发挥主观能动性的前提"
+            },
+            {
+              "id": "B",
+              "content": "人类有意识的思想活动是掌握客观规律的根本前提"
+            },
+            {
+              "id": "C",
+              "content": "认识活动是客观规律性与主观能动性相统一的基础"
+            },
+            {
+              "id": "D",
+              "content": "尚未认识的外在自然规律对人的实践活动起着至关重要的作用"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>[难度系数]0.595本题考查的考点是：主观能动性和客观规律性的辩证统一。题干中的&ldquo;人努力&rdquo;就是要发挥人的主观能动性，而&ldquo;天帮忙&rdquo;就是要遵循客观自然规律。两者之间就是主观能动性和客观规律性的辩证统一。因此，正确选项是A。【干扰项辨识】选项B，尊重客观规律是正确发挥主观能动性的前提。排除。选项C，实践是客观规律性与主观能动性统一的基础。排除。选项D，因为一些自然现象确实还没有被完全认识，也存在一些没有被发现的规律，所以&ldquo;尚未认识的外在自然规律对人的实践活动起着至关重要的作用&rdquo;，但这里只强调了客观规律，忽略了主观能动性的作用，因而并不体现题目要求的&ldquo;辩证关系&rdquo;。排除。必背金句：首先，尊重客观规律是正确发挥主观能动性的前提。其次，只有充分发挥主观能动性，才能正确认识和利用客观规律。承认规律的客观性，并不是说人在规律面前是无能为力的。实践是客观规律性与主观能动性统一的基础。</p>",
+    "references": [
+      {
+        "id": "politics-2017-1-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 1 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-02",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 2
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "有人认为，既然人的意识是对客观外部世界的反映，那么人脑里的“鬼”、“神”意识就是对外在世界鬼、神真实存在的反映。这种观念错误在于"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "夸大了意识的能动作用"
+            },
+            {
+              "id": "B",
+              "content": "把意识看成是物质的产物"
+            },
+            {
+              "id": "C",
+              "content": "认为意识是对存在的直接反映"
+            },
+            {
+              "id": "D",
+              "content": "混淆了人类意识自然演化的阶段"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.697本题考查的考点是：意识的本质。题干中人脑中“鬼”“神”的观念是对外在世界“鬼”“神”真实存在的反映。但外在世界并没有“鬼”“神”的真实存在，所以，错误在于意识是对外在世界的直观反映。直观反映就是脱离了实践、脱离了辩证法的一种错误认识。因此，正确选项是C。【干扰项辨识】选项A，意识具有能动作用，但夸大意识能动作用是一种错误，题干中的内容不是由夸大意识能动作用引起的。因此，排除。选项B，题干考查的是错误的原因，而“意识是物质的产物”这本身是正确的。因此，排除。选项D，意识的形成经历了三个阶段，但题干考查错误的原因，与意识的自然演化阶段无关。因此，排除。必背金句：从意识本质来看，意识是特殊的物质人脑的机能和属性，是客观世界的主观映象，意识在内容上是客观的，在形式上是主观的，是客观内容和主观形式的统一。意识是物质的产物，但又不是物质本身。",
+    "references": [
+      {
+        "id": "politics-2017-2-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 2 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-03",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 3
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "某企业投资汽车生产。生产一辆汽车所耗费的生产资料价值为15万元，支付给工人的工资为5万元，假定市场的平均利润为10%，那么，在自由竞争条件下，该汽车的生产价格是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "20万元"
+            },
+            {
+              "id": "B",
+              "content": "20.5万元"
+            },
+            {
+              "id": "C",
+              "content": "21.5万元"
+            },
+            {
+              "id": "D",
+              "content": "22万元"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.597本题考查的考点是：平均利润的形成和生产价格。资本主义生产是为了获得利润，因此，：不同部门之间如果利润率不同，资本家之间就会展开激烈的竞争，使资本从利润率低的部门转向利润率高的部门，从而导致利润率趋于平均化，不同部门的资本家按照等量资本获得等量利润的原则来瓜分剩余价值。按照平均利润率来计算和获得的利润，叫作平均利润。随着利润转化为平均利润，商品价值就转化为生产价格。生产价格是商品价值的转化形式，是生产成本（即c+v）与平均利润之和。本题中的生产成本=c+v=15+5=20万。平均利润率是10%，因此平均利润是20*10%=2万，生产价格=20万+2万=22万。正确选项是D。【干扰项辨识】选项A，B，C，根据解析中的公式计算，其他三个选项均不正确。",
+    "references": [
+      {
+        "id": "politics-2017-3-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 3 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-04",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 4
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "从历史发展的角度看，资本主义生产资料所有制是不断演进和变化的，当今资本主义社会居主导地位的资本所有制形式是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "私人资本所有制"
+            },
+            {
+              "id": "B",
+              "content": "法人资本所有制"
+            },
+            {
+              "id": "C",
+              "content": "私人股份资本所有制"
+            },
+            {
+              "id": "D",
+              "content": "垄断资本私人所有制"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.202本题考查的考点是：第二次世界大战后资本主义经济政治新变化的表现。第二次世界大战后，资本主义所有制发生了新的变化，这就是国家资本所有制形式形成并发挥重要作用，法人资本所有制崛起并成为居主导地位的资本所有制形式。法人资本所有制有两种形式：一种是企业法人资本所有制，另一种是机构法人资本所有制。法人资本所有制在性质上是一种基于资本雇佣劳动的垄断资本集体所有制，它仍体现着资本剥削雇佣劳动的关系。因此，正确选项是B。【干扰项辨识】选项A，这是资本主义发展初期的所有制形式。不符合题意，因此，排除。选项C，这是19世纪末20世纪初，私人股份所有制取代个体资本所有制成为居主导地位的所有制形式，不符合题意。因此，排除。选项D，垄断资本私人所有制不是随着历史阶段发展而划分的，不符合题意。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2017-4-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 4 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-05",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 5
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "从中华人民共和国成立到社会主义改造完成，是我国从新民主主义到社会主义的过渡时期。这一时期，个体经济向社会主义集体经济过渡形式是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "国营经济"
+            },
+            {
+              "id": "B",
+              "content": "私人资本主义经济"
+            },
+            {
+              "id": "C",
+              "content": "合作社经济"
+            },
+            {
+              "id": "D",
+              "content": "国家资本主义经济"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.689本题考查的考点是：新民主主义社会的经济特征。新民主主义社会存在着五种经济成分：社会主义性质的国营经济、半社会主义性质的合作社经济、农民和手工业者的个体经济、私人资本主义经济和国家资本主义经济。其中半社会主义性质的合作社经济是个体经济向社会主义集体经济过渡的形式，国家资本主义经济是私人资本主义经济向社会主义国营经济过渡的形式。所以，主要的经济成分是三种：社会主义经济、个体经济和资本主义经济。因此，正确选项是C。【干扰项辨识】选项A，国营经济已经是社会主义性质的经济。因此，排除。选项B，私人资本主义经济是资本主义性质的经济。因此，排除。选项D，国家资本主义经济是私人资本主义经济向社会主义国营经济过渡的形式。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2017-5-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 5 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-06",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 6
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "2016年是“十三五”规划开局之年，也是推进供给侧结构性改革的攻坚之年，推进供给侧结构性改 革是适应我国经济发展新常态的重大决策，其根本目的是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "加快政府职能转变"
+            },
+            {
+              "id": "B",
+              "content": "提高供给质量满足需要"
+            },
+            {
+              "id": "C",
+              "content": "深化价格、财税、金融、社保等领域基础性改革"
+            },
+            {
+              "id": "D",
+              "content": "推进“去产能、去库存、去杠杆、降成本、补短板\""
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【难度系数】0.518本题考查的考点是：推进供给侧结构性改革，推进供给侧结构性改革，是适应和引领经济发展新常态的重大创新，是适应国际金融危机发生后综合国力竞争新形势的主动选择。供给侧结构性改革的根本，是使我国供给能力更好满足广大人民日益增长、不断升级和个性化的物质文化和生态环境需要，从而实现社会主义生产目的。因此，正确选项是B。【干扰项辨识】选项A、C，这是推进供给侧结构性改革的具体内容，不是根本目的。因此，排除。选项D，这是供给侧结构性改革的重要任务，不是根本目的。因此，排除。必背金句：供给侧结构性改革的重点，是解放和发展社会生产力，用改革的办法推进结构调整。",
+    "references": [
+      {
+        "id": "politics-2017-6-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 6 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-07",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 7
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "协调推进“四个全面”战略布局，是党的十八大以来党中央从实现“两个一百年”奋斗目标、实现中华民族伟大复兴的中国梦的战略高度，统筹国内国际两个大局，把握我国发展新特征确定的治国理政新方略。在“四个全面”战略布局中居于引领地位的是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "全面从严治党"
+            },
+            {
+              "id": "B",
+              "content": "全面深化改革"
+            },
+            {
+              "id": "C",
+              "content": "全面依法治国"
+            },
+            {
+              "id": "D",
+              "content": "全面建成小康社会"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>【难度系数】0.698本题考查的考点是：党的十八大以来，以习近平同志为核心的党中央从坚持和发展中国特色社会主义全局出发，立足中国发展实际，坚持问题导向，逐步形成并积极推进全面建成小康社会、全面深化改革、全面依法治国、全面从严治党的战略布局。&ldquo;四个全面&rdquo;战略布局是一个整体，它既包括战略目标，又包括战略举措。第一，全面建成小康社会是重大战略目标，在&ldquo;四个全面&rdquo;战略布局中居于引领地位。全面建成小康社会，是我们党确定的第一个百年奋斗目标，也是实现中华民族伟大复兴的关键一步。第二，全面深化改革、全面依法治国、全面从严治党是三大战略举措,为如期全面建成小康社会提供重要保障。在&ldquo;四个全面&rdquo;战略布局中，全面深化改革，着眼解决我们面临的深层次矛盾和体制机制弊端，是增强中国特色社会主义生机活力、推动事业发展的强大动力。全面依法治国，着眼促进国家生活和社会生活的法治化制度化规范化，是实现党和国家长治久安的重要保障。全面深化改革和全面依法治国，犹如鸟之两翼、车之双轮，为全面建成小康社会提供动力源泉和法治保障。全面从严治党，为全面建成小康社会、全面深化改革、全面依法治国提供根本保证。</p>",
+    "references": [
+      {
+        "id": "politics-2017-7-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 7 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-08",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 8
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "随着工业化、城镇化的深入推进，大量农民转向非农产业，我国农村土地流转现象日益普遍，农业经营方式发生深刻变化，截至 2016 年 6 月全国家庭承包经营耕地面积流转已超过30%，流转土地4.6亿亩。当前为解决拥有土地承包经营权的人不再种地，种地的人又没有相应权利这一突出问题，我国在深化农村改革方面做出重大制度创新是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "实行农村集体经营性建设用地入市"
+            },
+            {
+              "id": "B",
+              "content": "实行农村家庭联产承包责任制"
+            },
+            {
+              "id": "C",
+              "content": "实行农村土地所有权、承包权、经营权分置"
+            },
+            {
+              "id": "D",
+              "content": "实行农村耕地保护制度"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【难度系数】0.884本题考查的考点是：始终把“三农”工作牢牢抓在手上，实施乡村振兴战略。农村基本经营制度是党的农村政策的基石。坚持农村土地农民集体所有，不断探索农村土地集体所有制的有效实现形式，完善土地所有权、承包权、经营权分置办法，落实集体所有权、稳定农户承包权、放活土地经营权，加快构建以农户家庭经营为基础、合作与联合为纽带、社会化服务为支撑的立体式复合型现代农业经营体系。因此，正确选项是C，需要指出的是，本题考查的是时政原文。【干扰项辨识】选项A，十八届三中全会指出，要建立城乡统一的建设用地市场，但不是农村改革的重大制度创新。因此，排除。选项B，这是十一届三中全会后农村体制改革的主要措施，不是现阶段农村改革的重大制度创新。因此，排除。选项D，这是耕地红线不突破的农业发展底线，不是农村改革的重大制度创新。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2017-8-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 8 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-09",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 9
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "帝国主义侵略中国的最终目的是要瓜分中国，灭亡中国。1895年中国在甲午战争中战败后，列强掀起了瓜分中国的狂潮，这集中表现在"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "竞相租借港湾和划分势力范围"
+            },
+            {
+              "id": "B",
+              "content": "外国资本在中国近代工业中争夺垄断地位"
+            },
+            {
+              "id": "C",
+              "content": "设立完全由外国人直接控制和统治的租界"
+            },
+            {
+              "id": "D",
+              "content": "从侵占中国周边邻国发展到蚕食中国边疆地区"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【难度系数】0.540本题考查的考点是：边疆危机和瓜分危机。19世纪70至80年代，帝国主义列强从侵占中国周边邻国发展到蚕食中国边疆地区，使中国陷入“边疆危机”。列强侵略中国邻国、蚕食中国边疆地区的一个重要目的，是为了在进一步侵略或瓜分中国的争夺中，占据一个有利的地位。帝国主义列强对中国的争夺和瓜分的图谋，在1894 年中日甲午战争爆发后达到高潮。中日《马关条约》规定把台湾、澎湖列岛和辽东半岛割让给日本，更大大刺激了帝国主义列强瓜分中国领土的野心，并激化了列强争夺中国的矛盾。由此，德、俄、英、法、日等国于1898年至1899年竞相租借港湾和划分势力范围，掀起了瓜分中国的狂潮。因此，正确选项是A。【干扰项辨识】选项B，外国资本从进入中国就开始争夺垄断地位，而不是在甲午战争后。因此，排除。选项C，1845年11月，英国就在中国上海设立了近代史上第一块租界，而不是在甲午战争后。因此，排除。选项D，帝国主义列强从侵占中国周边邻国发展到蚕食中国边疆地区，是在19世纪70到80年代，而不是在甲午战争后。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2017-9-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 9 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-10",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 10
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第一次世界大战，德国战败。1918年12月，陈独秀在《每周评论》里的发刊词中说大战结果是“公理战胜强权”，并把美国总统威尔逊称作“现在世界第一好人”，然而陈独秀在1919年5月4日出版的《每周评论》上的一片文章中又写到“什么公理，什么永久和平，什么威尔逊总统十四条宣言，都成了一文不值的空话。”导致陈独秀认识发生变化的直接原因是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "中国巴黎和会外交失败"
+            },
+            {
+              "id": "B",
+              "content": "日本对德国宣战，出兵山东"
+            },
+            {
+              "id": "C",
+              "content": "苏俄宣布废除以前同中国签订的一切不平等条约"
+            },
+            {
+              "id": "D",
+              "content": "美国不愿放弃在华种种特权"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【难度系数】0.814本题考查的考点是：五四运动的发生和发展。五四运动的直接导火线，是巴黎和会上中国外交的失败。在1919年上半年召开的巴黎“和平会议”上，中国政府代表提出废除外国在中国的势力范围、撤退外国在中国的军队和巡警、撤销领事裁判权、归还租界、取消中日“二十一条”及换文等正义要求，遭到拒绝。同时，会议不顾中国代表的抗议，规定德国应将在中国山东获得的一切特权转交给日本，而北洋政府竞准备在这个丧权辱国的和约上签字。消息传到国内，激起了各阶层人民的强烈愤怒。五四运动由此爆发。题干中，陈独秀在《每周评论》中，对美国总统威尔逊的话语，揭示了威尔逊的实质，就是强权主义。因此，正确选项是A。【干扰项辨识】选项B，日本对德国宣战，出兵山东，这是一战时的，不符合题意。因此，排除。选项C，苏俄宣布废除以前同中国签订的一切不平等条约，发生在1919年7月25日，在巴黎和会之后。因此，排除。选项D，鸦片战争之后，美国已经攫取了很多特权，也一直没有放弃。这不是陈独秀认识发生变化的直接原因。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2017-10-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 10 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-11",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 11
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "毛泽东思想是马克思主义中国化的第一大理论成果，是在中国革命和建设的实践中逐步形成和发展起来的，在土地革命战争后期和抗日战争时期，毛泽东思想得到多方面展开而达到成熟，其标志是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "农村包围城市、武装夺取政权理论的科学概论"
+            },
+            {
+              "id": "B",
+              "content": "新民主主义理论的系统阐释"
+            },
+            {
+              "id": "C",
+              "content": "人民民主专政理论的完整论述"
+            },
+            {
+              "id": "D",
+              "content": "思想政治工作和文化工作理论的系统提出"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【难度系数】0.499本题考查的考点是：新民主主义理论的系统阐明。20世纪30年代后期和40年代前期以毛泽东为主要代表的中国共产党人创立的新民主主义理论，是马克思主义基本原理同中国具体实际相结合的成果。新民主主义理论的系统阐明，标志着毛泽东思想得到多方面展开而达到成熟。因此，正确选项是B.【干扰项辨识】选项A，农村包围城市、武装夺取政权理论标志着毛泽东思想初步形成。因此，排除。选项C，人民民主专政理论的完整论述在毛泽东《论人民民主专政》一文中。因此，排除。选项D，思想政治工作和文化工作理论的系统提出是在社会主义建设时期。因此，排除。必背金句：毛泽东总结了中国共产党成立以来的历史经验，指出统一战线，武装斗争、党的建设是中国共产党在中国革命中战胜敌人的三个主要的法宝。以毛泽东为主要代表的中国共产党人创立的新民主主义理论，是马克思主义基本原理同中国具体实际相结合的成果。新民主主义理论的系统阐明，标志着毛泽东思想得到多方面展开而达到成熟。",
+    "references": [
+      {
+        "id": "politics-2017-11-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 11 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-12",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 12
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "1947年6月底，根据中共中央的决策和部署，刘伯承、邓小平率领的晋冀鲁豫野战军主力，实施中央突破，千里跃进大别山;陈毅、粟裕指挥的华东野战军主力为东路，挺进鲁豫皖地区;陈赓、谢富治指挥的晋冀鲁豫野战军一路为西路，挺进豫西。三大主力军相互策应，机动歼破，迫使国民党处于被动地位。这说明"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "人民解放军在数量上已经超过国民党军队"
+            },
+            {
+              "id": "B",
+              "content": "人民解放战争战略进攻的序幕由此展开"
+            },
+            {
+              "id": "C",
+              "content": "人民解放军同国民党军队进行战略决战的时机已经成熟"
+            },
+            {
+              "id": "D",
+              "content": "人民解放战争进入战略相持阶段"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>[难度系数]0.649本题考查的考点是：全国解放战争的胜利发展。根据中共中央的决策和部署，刘伯承、邓小平率领的晋冀鲁豫野战军主力，于1947年6月30日突破黄河天险，千里跃进大别山；陈毅、粟裕指挥的华东野战军主力为东路，挺进苏鲁豫皖地区；陈赓、谢富治指挥的晋冀鲁豫野战军一部为西路，挺进豫西。三路大军相互策应，机动歼敌，迫使国民党军处于被动地位。人民解放战争战略进攻的序幕由此揭开。与此同时，各战场陆续转入进攻，构成了人民解放军全国规模的战略进攻的总形势。因此，正确选项是B。【干扰项辨识】选项A，1948年底的辽沈战役结束，人民解放军在数量上才超过国民党军队，不符合题意。因此，排除。选项C，1948年秋，人民解放战争进入夺取全国胜利的决定性的阶段。人民解放军同国民党军队进行战略决战的时机已经成熟。因此，排除。选项D，解放战争分为战略防御、战略进攻、战略决战三个阶段，解放战争时期没有战略相持阶段，不符合题意。因此，排除。</p>",
+    "references": [
+      {
+        "id": "politics-2017-12-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 12 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-13",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 13
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "信念是认知、情感和意志的有机统一体，是人们在一定的认知基础上确立的对某种思想或者事物坚信不疑并身体力行的心理态度和精神状态。信念是人们追求理想目标的强大动力，决定事业的成败，信念有不同的层次和类型，其中"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "高层次的信念决定低层次的信念"
+            },
+            {
+              "id": "B",
+              "content": "低层次的信念代表了一个人的基本信仰"
+            },
+            {
+              "id": "C",
+              "content": "相同社会环境中生活的人们信念始终一致"
+            },
+            {
+              "id": "D",
+              "content": "各种信念没有科学与非科学之分"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.465本题考查的考点是：信念的内涵与特征。信念具有多样性。一方面，不同的人由于社会环境、思想观念、利益需要、人生经历和性格特征等方面的差异，会形成不同的信念：另一方面，同一个人也会形成不同类型和层次的信念，并由此构成其信念体系。在信念体系中，高层次的信念决定着低层次的信念，低层次的信念服从于高层次的信念。信仰是最高层次的信念，具有最大的统摄力。信仰有盲目和科学之分。因此，正确选项是A。【干扰项辨识】选项B，信仰是最高层次的信念，具有最大的统摄力。因此，排除。选项C，同一个人会形成不同类型和层次的信念，并由此构成其信念体系。所以，相同社会环境中生活的人们的信念不可能始终一致。因此，排除。选项D，信仰有盲目和科学之分。盲目的信仰就是对虚幻的世界、不切实际的观念、荒谬的理论等的迷信和狂热崇拜，科学的信仰则来自人们对自然界和人类社会发展规律的正确认识。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2017-13-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 13 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-14",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 14
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "社会主义核心价值观为人们确定和实现人生价值提供了基本遵循。人生价值评价主要是看一个人的人生活动是否符合社会的客观规律，其评价的根本尺度是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "历史标准"
+            },
+            {
+              "id": "B",
+              "content": "政治标准"
+            },
+            {
+              "id": "C",
+              "content": "经济标准"
+            },
+            {
+              "id": "D",
+              "content": "文化标准"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.566本题考查的考点是：正确评价人生价值。评价人生价值的根本尺度，是看一个人的实践活动是否符合社会发展的客观规律，是否促进了历史的进步。在今天，衡量人生价值的标准，最重要的就是看一个人是否用自己的劳动和聪明才智为国家和社会真诚奉献，为人民群众尽心尽力服务。因此，正确选项是A。【干扰项辨识】选项B，政治标准，不能用来评价人生价值。因此，排除。选项C，经济可以代表社会发展的一个方面，不代表整个社会的发展情况，不能评价一个人的人生价值大小。因此，排除。选项D，文化是社会发展的一个部分，文化标准不能用来评价人生价值。因此，排除。必备金句：评价人生价值的根本尺度，是看一个人的实践活动是否符合社会发展的客观规律，是否促进了历史的进步。在今天，衡量人生价值的标准，最重要的就是看一个人是否用自已的劳动和聪明才智为国家和社会真诚奉献，为人民群众尽心尽力服务。",
+    "references": [
+      {
+        "id": "politics-2017-14-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 14 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-15",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 15
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "自2016年5月20日台湾地区新领导人入职以来，两岸制度文化沟通和协商谈判机制中断，其根本原因在于"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "台湾当局未明确承认“九二共识”及其核心意涵"
+            },
+            {
+              "id": "B",
+              "content": "美国高规格“礼遇”台湾当局领导人过境"
+            },
+            {
+              "id": "C",
+              "content": "台湾当局减少了赴台旅游大陆游客的配额"
+            },
+            {
+              "id": "D",
+              "content": "台湾在美国测试新的导弹防御系统"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【考点点拨】维护两岸关系和平发展的政治基础【试题简析】2016年5月20日,台湾地区新领导人就职,其在就职讲话中,对“九二共识”的核心意涵刻意回避,对两岸关系根本性质态度模糊。在必须明确接受两岸关系和平发展的政治基础这道必答题面前,她交出了一份没有完成的答卷。针对民进党上台执政,国台办与陆委会联系沟通机制是否还能继续运作的问题,国台办发言人表示,只有确认坚持“九二共识”这体现一个中国原则的共同政治基础,两部门联系沟通机制才能得以延续。习近平总书记在会见洪秀柱时也表示:“九二共识”的核心是一个中国原则,认同两岸同属一中。承认不承认体现个中国原则的“九二共识”,关系认定两岸是一个国家还是两个国家的根本问题。但是,直到现在,台湾当局仍然没有明确承认“九二共识”及其核心意涵,这就导致两岸制度化沟通和协商谈判机制中断。A正确,B、C、D错误。",
+    "references": [
+      {
+        "id": "politics-2017-15-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 15 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-16",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 16
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "二战后，中东经历了长期和频繁的战争与冲突，是世界上最动荡的地区，被称为“火药库”。2016.11.29联合国举行“声援巴勒斯坦人民国际日”纪念大会，中国国家主席习近平向大会致贺电，表示中国作为联合国安理会常任理事国，愿同国际社会一起为早日实现中东全面、公正、持久和平做出不断努力，中东问题的核心是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "巴勒斯坦问题"
+            },
+            {
+              "id": "B",
+              "content": "教派冲突问题"
+            },
+            {
+              "id": "C",
+              "content": "恐怖主义问题"
+            },
+            {
+              "id": "D",
+              "content": "伊朗核问题"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>【考点点拨】&ldquo;形势与政策&rdquo;【试题简析】中东是一个政治、历史和地理概念。19世纪由欧洲人提出。目前中东主要指西亚和北非地区。第二次世界大战后,中东经历了长期和频繁的战争与冲突。大国势力及地区强国势力之间的相互争斗是导致中东安全形势及一些中东国家政局长期动荡的外部原因。中东地区国家间及国家内部民族、宗教和教派矛盾错综复杂,是造成中东地区动乱的内部原因中东地区的民族矛盾错综复杂,长期影响地区的稳定。历史上,犹太民族和阿拉伯民族长期对立。由于巴以和谈停滞不前,中东和平进程步履艰难。因此,巴勒斯坦问题长期得不到公正解决是中东动乱的根源所在。中东地区的教派冲突一直是影响中东地区安全与稳定以及政局动荡的又一个重要因素。中东问题主要是指阿以矛盾,核心是巴勒斯坦问题。A正确,B、C、D错误。本题的难度系数为0.187。</p>",
+    "references": [
+      {
+        "id": "politics-2017-16-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 16 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-17",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 17
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "生物学史，可说是显微镜的发展史。17世界中叶，英国科学家使用诞生不久的显微镜观察软木塞，发现了植物细胞。开启了近现代生物学的大门。此后，显微镜的放大能力和成像质量不断提升，人类对细胞的认知也随之深刻和全面。20 世纪中叶，科学家们利用X射线晶体学发现了DNA(双螺旋结构)，人类的观察极限从亚细胞结构推向了分子结构。我国科学家们的重要科研成果“剪接体的高分辨别三维结构”的背后，也站着一个默默无闻的英雄——冷冻电子显微镜。显微镜在生物科学发现中的作用表明"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "实践主体、客体和中介三者有机统一构成的实践的基本结构"
+            },
+            {
+              "id": "B",
+              "content": "实践的主体和客体正是依靠中介系统才能够相互作用"
+            },
+            {
+              "id": "C",
+              "content": "人类认识水平的提高与实践条件的进步有直接的关系"
+            },
+            {
+              "id": "D",
+              "content": "探索未知世界的科学实验是人类最基本的实践活动"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>[难度系数]0.576本题考查的考点是：实践的本质与基本结构。题干中，实践主体的科学家们，通过中介&mdash;&mdash;显微镜，对实践客体&mdash;&mdash;生物学进行研究，不断取得重要科研成果。显微镜的不断发展，也有助于科学研究的发展。因为实践是主体、客体和中介三者有机统一、相互作用的结果。当实践的条件得到提升，那么人们的认识有可能也会得到深化。因此，正确选项是ABC。【干扰项辨识】选项D，物质生产实践是人类最基本的实践活动，不符合题意。因此，排除。必背金句：实践主体、客体和中介构成了实践的基本结构，实践的主体和客体只有依靠中介系统才能够相互作用。物质生产实践是人类最基本的实践活动。</p>",
+    "references": [
+      {
+        "id": "politics-2017-17-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 17 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-18",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 18
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "唯物史观在坚持人民群众是历史的创造者这一基本前提下，高度重视个人在历史上的作用。历史人物是一定历史事件的主要倡导者、组织领导者或思想理论、科学文化的重要代表人物。下列关于历史人物作用的正确认识是"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "历史人物无论发挥什么样的历史作用都不能决定和改变历史发展的总进程和总方向"
+            },
+            {
+              "id": "B",
+              "content": "历史人物会因其智慧、性格等因素对社会过程发生影响"
+            },
+            {
+              "id": "C",
+              "content": "具有进步意义的历史人物往往能够首先发现或提出历史进程中新的历史任务"
+            },
+            {
+              "id": "D",
+              "content": "历史人物对历史发展的作用都是积极的"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>[难度系数]0.530本题考查的考点是：个人在社会历史中的作用。历史人物是一定历史事件的主要倡导者、组织领导者或思想理论、科学文化的重要代表人物。杰出人物是历史人物中对推动历史社会发展作出重要贡献或起重要作用的人。不管什么样的历史人物，在历史上发挥什么样的作用，都要受到社会发展客观规律的制约，而不能决定或改变历史发展的总进程和总方向。历史人物会因其智慧、性格等因素对社会进程发生影响，具有进步意义的历史人物往往能够首先发现或提出历史进程中新的历史任务，但他们不能决定和改变历史发展的总进程和总方向。因此，正确选项是ABC。【干扰项辨识】选项D，杰出人物是历史人物中对推动历史社会发展作出重要贡献或起重要作用的人，并不是所有历史人物对历史发展都起着积极的推动作用。因此，排除。必背金句：人民群众是历史的创造者。普通个人属于人民群众范畴，他们对社会发展都有或大或小的贡献，其总和构成了人民群众创造历史的活动，即社会历史发展是无数个人合力作用的结果。历史人物任何情况下都要受到社会发展客观规律的制约，都不能决定和改变历史发展的总进程和总方向。</p>",
+    "references": [
+      {
+        "id": "politics-2017-18-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 18 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-19",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 19
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "马克思指出，所谓资本原始积累只不过是生产者和生产资料分离的历史过程。这个过程所以表现为“原始的”，因为它形成资本及与之相适应的生产方式的前史。资本原始积累的主要途径"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "用资本手段获取市场暴利"
+            },
+            {
+              "id": "B",
+              "content": "用剥削手段榨取剩余价值"
+            },
+            {
+              "id": "C",
+              "content": "用野蛮手段进行殖民掠夺"
+            },
+            {
+              "id": "D",
+              "content": "用暴力手段剥夺农民土地"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "CD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.305本题考查的考点是：资本的原始积累。所谓资本原始积累，就是生产者与生产资料相分离，货币资本迅速集中于少数人手中的历史过程。马克思说：“所谓原始积累只不过是生产者和生产资料分离的历史过程。这个过程所以表现为‘原始的’，因为它形成资本及与之相适应的生产方式的前史。”资本原始积累主要通过两个途径进行：一是用暴力手段剥夺农民土地；二是用暴力手段掠夺货币财富。因此，正确选项是CD。【干扰项辨识】选项A、B，是在资本主义生产方式确立后的资本积累方式。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2017-19-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 19 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-20",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 20
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "当今世界正处在新科技革命和产业革命的交汇点，以机器人技术为代表的科技产业发展十分迅速。机器人在生产过程中的广泛使用，使资本有机构成不断提高。然而，就一般意义而言，资本有机构成的提高实际上是"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "一个社会增长财富和消除贫困的根本途径"
+            },
+            {
+              "id": "B",
+              "content": "不以人的意志为转移的一般趋势"
+            },
+            {
+              "id": "C",
+              "content": "社会产生相对过剩人口的一个重要原因"
+            },
+            {
+              "id": "D",
+              "content": "由资本的本性决定的"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.487本题考查的考点是：资本有机构成。资本有机构成的不断提高是资本主义的绝对规律。正是因为资本增殖的本性使得作为资本人格化的资本家会不断提高技术，提高劳动生产率而获取更多的剩余价值，这是不以人的意志为转移的一般规律。因而越来越多的不为资本增殖而需要的相对过剩人口就出现了。因此，正确选项是BCD。【干扰项辨识】选项A，资本有机构成不断提高所带来的财富的增长归根到底是进入资本家的口袋，反而导致贫富差距加剧，不仅不会消除贫困，还会加剧贫困。因此，排除。必背金句：资本有机构成的提高是一般趋势，这是由资本的本性决定的。资本主义生产的唯一动机和直接目的就是追求剩余价值。",
+    "references": [
+      {
+        "id": "politics-2017-20-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 20 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-21",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 21
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "1921年3月，俄工(布)召开十大，决定从战时共产主义政策过度到新经济政策。在实施新经济政策期间，列宁对苏维埃俄国如何建设社会主义进行了深刻的理论思考，提出了许多精辟的论述，其内容包括"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "允许多种经济成分并存，可以利用商品、货币和市场发展经济"
+            },
+            {
+              "id": "B",
+              "content": "把建设社会主义作为一个长期探索、不断实践的过程"
+            },
+            {
+              "id": "C",
+              "content": "把大力发展生产力、提高劳动生产率放在首要地位"
+            },
+            {
+              "id": "D",
+              "content": "可以利用资本主义来建设社会主义"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.278本题考查的考点是：社会主义在苏联一国的实践。在俄国社会主义革命取得胜利的初期，特别是实行新经济政策期间，列宁对苏维埃俄国如何建设社会主义进行了深刻的理论思考，提出了许多精辟的论述。首先，把建设社会主义作为一个长期探索、不断实践的过程。其次，把大力发展生产力、提高劳动生产率放在首要地位。再次，在多种经济成分并存的条件下，利用商品、货币和市场发展经济。最后，利用资本主义，建设社会主义。列宁还指出了马克思主义执政党建设的极端重要性，阐明了思想建设和文化建设的重要意义，提出了加强国家政权建设和发扬社会主义民主的一系列措施。列宁努力把马克思主义基本原理同俄国的具体实际相结合，探索出一条适合俄国国情的社会主义道路。这是列宁对马克思主义的重大贡献，也是他留给后人的最宝贵的思想遗产。因此，正确选项是ABCD。",
+    "references": [
+      {
+        "id": "politics-2017-21-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 21 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-22",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 22
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "在庆祝中国共产党成立 95 周年大会上，习近平总书记强调指出：“坚持不忘初心、继续前进，要坚持党的基本路线不动摇，不断把中国特色社会主义伟大事业推向前进。”改革开放以来，党和国家领导人一再强调要毫不动摇地坚持党的基本路线，这主要是因为，实践已经证明党的基本路线是"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "思想路线的核心"
+            },
+            {
+              "id": "B",
+              "content": "兴国、立国、强国的重大法宝"
+            },
+            {
+              "id": "C",
+              "content": "实现科学发展的政治保证"
+            },
+            {
+              "id": "D",
+              "content": "党和国家的生命线、人民的幸福线"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.366本题考查的考点是：毫不动摇坚持党的基本路线。党的十三大报告提出了党在社会主义初级阶段的基本路线：领导和团结全国各族人民，以经济建设为中心，坚持四项基本原则，坚持改革开放，自力更生，艰苦创业，为把我国建设成为富强、民主、文明的社会主义现代化国家而奋斗。坚持党的基本路线，必须紧紧围绕经济建设这一中心。以经济建设为中心是兴国之要，是党和国家兴旺发达、长治久安的根本要求。坚持党的基本路线，必须把坚持四项基本原则同坚持改革开放结合起来，正确处理改革开放和四项基本原则的关系。党的基本路线是党和国家的生命线、人民的幸福线。因此，正确选项是BCD。【干扰项辨识】选项A，实事求是是党的思想路线的核心。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2017-22-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 22 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-23",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 23
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "“一带一路”倡议提出三年来，已经有100多个国家和国际组织参与其中，我国同沿线30多个国家签署共建合作协议，与20多个国家开展了国际产能合作，一批有影响力的标志性项目逐步落地。截止2016年7月，我国对“一带一路”相关国家的投资累计已达511亿美元，占同期对外直接投资总额的 12%;与沿 线国家新签承包工程合同1.25万份，累计合同额2790亿美元。我国推进“一带一路”建设旨在"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "统筹国内国际两个大局"
+            },
+            {
+              "id": "B",
+              "content": "打造开放、包容、均衡、普惠的区域经济合作架构"
+            },
+            {
+              "id": "C",
+              "content": "促进沿线各国共同繁荣"
+            },
+            {
+              "id": "D",
+              "content": "探索国际合作及全球治理新模式"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【难度系数】0.581本题考查的考点是；促进“一带一路”国际合作。“一带一路”建设坚持开放合作、和谐包容、市场运作和互利共赢的基本原则，旨在促进经济要素有序自由流动、资源高效配置和市场深度融合，推动沿线各国实现经济政策协调，开展更大范围、更高水平、更深层次的区城合作，共同打造开放、包容、均衡、普惠的区域经济合作架构。共建“一带一路”符合国际社会的根本利益，彰显人类社会共同理想和美好追求，是国际合作以及全球治理新模式的积极探索。因此，正确选项是ABCD",
+    "references": [
+      {
+        "id": "politics-2017-23-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 23 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-24",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 24
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "2016年7月以来，中央陆续派出环保督查组进驻各地进行现场督查，掀起了一场新的污治问责风暴。环保督查，从环保部门牵头到中央主导，从以查企业为主转变为 “查督并举，以督政为主”，这是我国环境监管模式的重大变革和完善生态文明制度体系的重要举措。建立环保督查工作机制有利于"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "处理好政府与市场的关系"
+            },
+            {
+              "id": "B",
+              "content": "强化领导责任和监管责任"
+            },
+            {
+              "id": "C",
+              "content": "落实环境保护主体责任"
+            },
+            {
+              "id": "D",
+              "content": "完善领导干部目标责任考核制度"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>【难度系数】0.515本题考查的考点是：加快生态文明体制改革。2016年7月1日，中共中央总书记、国家主席、中央军委主席、中央全面深化改革领导小组组长习近平主持召开中央全面深化改革领导小组第十四次会议并发表重要讲话。明确建立环保督察工作机制是建设生态文明的重要抓手，严格落实环境保护主体责任、完善领导干部目标责任考核制度、追究领导责任和监管责任。因此，正确选项是BCD，需要指出的是，本题考查的是时政原文。【干扰项辨识】选项A，处理好政府和市场的关系是经济体制改革的核心问题。因此，排除。</p>",
+    "references": [
+      {
+        "id": "politics-2017-24-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 24 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-25",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 25
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "党的十八届五中全会提出“创新、协调、绿色、开放、共享”的新发展理念，把创新作为引领发展的第一动力。在这一新发展理念的指导下，2016年5月党中央和国务院颁布了《国家创新驱动发展战略纲要》。把创新作为引领发展的第一动力是"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "提高核心竞争力的必然选择"
+            },
+            {
+              "id": "B",
+              "content": "构建和谐世界的内在要求"
+            },
+            {
+              "id": "C",
+              "content": "引领经济发展新常态的根本之策"
+            },
+            {
+              "id": "D",
+              "content": "分析世界发展历程和总结我们改革开放实践得出的结论"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ACD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>【难度系数】0.712本题考查的考点是：贯彻新发展理念。创新是引领发展的第一动力。坚持创新发展，是分析近代以来世界发展历程，特别是总结我国改革开放成功实践得出的结论，是提升核心竞争力的必然选择，是应对发展环境变化、增强发展动力、把握发展主动权、更好引领新常态的根本之策。因此，正确选项是ACD 【干扰项辨识】选项B，构建和谐世界属于中国外交的重大方针，与题意无关。因此，排除。必背金句：抓住了创新，就抓住了牵动经济社会发展全局的&ldquo;牛鼻子&rdquo;。树立创新发展理念，就必须把创新摆在国家发展全局的核心位置。</p>",
+    "references": [
+      {
+        "id": "politics-2017-25-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 25 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-26",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 26
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "严肃党内政治生活是我们党的优良传统和政治优势，也是全面从严治党的基础。党的十八届六中全会审议通过了《关于新形势下党内政治生活的若干准则》和《中国共产党党内监督条例》，提出了新形势下加强和规范党内政治生活的新要求，其主要内容是"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "着力维护党中央权威，保证党的团结统一、保持党的先进性和纯洁性"
+            },
+            {
+              "id": "B",
+              "content": "着力增强党自我净化、自我完善、自我革新、自我提高能力"
+            },
+            {
+              "id": "C",
+              "content": "着力提高党的领导水平和执政水平，增强拒腐防变和抵御风险能力"
+            },
+            {
+              "id": "D",
+              "content": "着力增强党内政治生活的政治性、时代性、原则性和战斗性"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【难度系数】0.691本题考查的考点是：全面从严治党。十八届六中全会通过了《关于新形势下党内政治生活的若干准则》和《中国共产党党内监督条例》，新形势下加强和规范党内政治生活，必须以党章为根本遵循，坚持党的政治路线、思想路线、组织路线、群众路线；着力增强党内政治生活的政治性、时代性、原则性、战斗性；着力增强党自我净化、自我完善、自我革新、自我提高能力；着力提高党的领导水平和执政水平、增强拒腐防变和抵御风险能力；着力维护党中央权威、保证党的团结统一、保持党的先进性和纯洁性，努力在全党形成又有集中又有民主、又有纪律又有自由、又有统一意志又有个人心情舒畅生动活泼的政治局面。因此，正确选项是ABCD。需要指出的是，本题考查的是时政原文。",
+    "references": [
+      {
+        "id": "politics-2017-26-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 26 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-27",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 27
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "在半殖民地半封建社会的条件下，中国不可能在独立的基础上与外国发生经济往来，资本-帝国主义列强同中国发生经济关系，不是为了推动中国经济的发展，而是为了控制中国的经济。列强控制中国经济的方式有："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "控制中国的交通运输业"
+            },
+            {
+              "id": "B",
+              "content": "在中国设立银行"
+            },
+            {
+              "id": "C",
+              "content": "控制中国的关税和盐税"
+            },
+            {
+              "id": "D",
+              "content": "在中国设立出版机构宣传西学"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【难度系数】0.725本题考查的考点是：资本-帝国主义列强对中国的侵略。资本-帝国主义列强对中国进行经济侵略的方式，除了强迫中国支付巨额的战争赔款外，主要是利用其与清政府签订的不平等条约赋予的特权，进一步扩大对中国的商品倾销和资本输出，进行掠夺和榨取，逐步把中国卷入资本主义的世界市场。他们还剥夺中国的关税自主权，直接在中国的通商口岸开设洋行，垄断性地经营进出口贸易。他们在中国自由开工厂、办银行、修铁路、开矿山等，获取超额利润，压制中国微弱的民族资本主义经济的发展。资本-帝国主义列强还控制了中国的现代交通运输业。中国境内的铁路绝大部分由外国资本经营。因此，正确答案是ABC。需要指出的是，本题考查的是本科教材《中国近现代史纲要》（2018年版）的相关表述。【干扰项辨识】选项D，这是文化方面的渗透，不是经济方面。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2017-27-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 27 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-28",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 28
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "孙中山先生是伟大的民族英雄、伟大的爱国主义者、中国民主革命的伟大先驱，一生以革命为己任，立志救国救民，为中国民族作出了彪炳史册的贡献。孙中山先生的伟大表现在"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "坚定维护民主共和国制度和国家完整统一"
+            },
+            {
+              "id": "B",
+              "content": "发动了以推翻北洋军阀统治为目标的北伐战争"
+            },
+            {
+              "id": "C",
+              "content": "重新解释三民主义并提出了联俄、联共、扶助农工三大政策"
+            },
+            {
+              "id": "D",
+              "content": "领导了辛亥革命"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ACD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【难度系数】0.376 本题考查的考点是：孙中山先生对中华民族的伟大贡献。2016年习近平总书记在纪念孙中山诞辰150周年大会上的讲话中讲道：孙中山先生的伟大，不仅在于他领导了辛亥革命，而且在于他为了实现革命理想，与时俱进完善自己的革命理念和斗争方略，毫不妥协同逆时代潮流而动的各种势力进行斗争。他坚决反对军阀分裂割据，坚定维护民主共和制度和国家完整统一。十月革命爆发后，马克思列宁主义传入中国，为孙中山先生认识世界和中国打开了新的视野。中国共产党成立后，孙中山先生同中国共产党人真诚合作，在中国共产党帮助下，把旧三民主义发展为新三民主义，实行联俄、联共、扶助农工三大政策，改组中国国民党，推动北伐战争取得胜利，把反帝反封建的民主革命推向前进。毛泽东同志把三民主义纲领、统一战线政策、艰苦奋斗精神并称为孙中山先生“留给我们的最中心最本质最伟大的遗产”，是“对于中华民族最伟大的贡献”。因此，正确选项是ACD。需要指出的是，本题考查的内容是时政原文。 【干扰项辨识】选项B，北伐战争是1926-1927年，孙中山先生在1925年去世，因而并没有发动北伐战争。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2017-28-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 28 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-29",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 29
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "1978 年 12 月 18 日到 22 日，党的十一届三中全会在北京召开。会议的主要任务是确定把全党工作重点转移到社会主义现代化建设上来。这次全会是新中国成立以来党的历史上具有深远意义的伟大转折。全会结束了粉碎“四人帮”后两年党和国家工作在徘徊中前进的局面，标志着中国共产党"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "揭开了社会主义改革开放的序幕"
+            },
+            {
+              "id": "B",
+              "content": "开始了在思想、政治、组织等领域的全面拨乱反正"
+            },
+            {
+              "id": "C",
+              "content": "形成了以邓小平为核心的党的中央领导集体"
+            },
+            {
+              "id": "D",
+              "content": "重新确立了马克思主义的思想路线、政治路线、组织路线"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>[难度系数]0.386。本题考查的考点是：中共十一届三中全会的伟大转折。1978年12月18日至22日，中共十一届三中全会在北京召开。全会冲破长期&ldquo;左&rdquo;的错误的严重束缚，彻底否定了&ldquo;两个凡是&rdquo;的错误方针，高度评价了关于真理标准问题的讨论，并且断然否定&ldquo;以阶级斗争为纲&rdquo;的指导思想，做出了把工作重点转移到社会主义现代化建设上来和实行改革开放的战略决策，重新确立了马克思主义的思想路线、政治路线和组织路线。全会恢复了党的民主集中制的优良传统，审查解决了历史上遗留的一批重大问题和一些重要领导人的功过是非问题。中共十一届三中全会是新中国成立以来党的历史上具有深远意义的伟大转折，会议形成了以邓小平为核心的党的中央领导集体，揭开了社会主义改革开放的序幕。以这次全会为起点，中国进入了改革开放和社会主义现代化建设的历史新时期。因此，正确选项是ABCD。必背金句：中共十一届三中全会高度评价了关于真理标准问题的讨论，做出了把工作重点转移到社会主义现代化建设上来和实行改革开放的战略决策，重新确立了马克思主义的思想路线政治路线和组织路线。</p>",
+    "references": [
+      {
+        "id": "politics-2017-29-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 29 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-30",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 30
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "我国法律文化有悠久的历史和传承，据《说文解字》阐释，汉语中“法”的古体是“灋\"。“灋，刑也，水之如平，从水，廌所以触不直者去之，从去。”在古代，“法\"主要表现为“刑”或“刑律\"，“刑”既有刑戮、罪罚之意，也有规范之意；“廌\"也称“獬豸\"，是神话中的独角兽，它公正不阿，善断是非曲直。上述材料表明在传统文化中，人们对法律的理解和诉求是"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "法律寄托着惩恶扬善、匡扶正义的价值追求"
+            },
+            {
+              "id": "B",
+              "content": "法律体现了君权神授的思想"
+            },
+            {
+              "id": "C",
+              "content": "法律富含着公平如水、正义神圣的深刻意蕴"
+            },
+            {
+              "id": "D",
+              "content": "法律具有至高无上的地位"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "AC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.429本题考查的考点是：法律的含义。法律是由国家创制和实施的行为规范。法律由一定的社会物质生活条件所决定。法律作为上层建筑的重要组成部分，不是凭空出现的，而是产生于特定社会物质生活条件基础之上。材料中表明的是在我国古代，人们对法律的理解和诉求是公正不阿，善断是非曲直，公正与正义。因此，正确选项是AC。【干扰项辨识】选项B，在封建社会，法律是维护统治阶级利益的，题目中没有体现“君权神授”的内容。因此，排除。选项D，只有在法治社会，人们有了法治思维，法律才具有至高无上的地位。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2017-30-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 30 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-31",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 31
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "公共生活中的个人权利与他人权利发生冲突在所难免，比如学生宿舍里有人看书，有人休息，有人要听音乐……对解决权利冲突要有正确的认识，虽然每个人都有行使个人权利的自由，但也要尊重他人权利。这是因为"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "不尊重他人权利，就可能丧失自己的权利"
+            },
+            {
+              "id": "B",
+              "content": "尊重他人权利既是一项法律义务，也是一项道德义务"
+            },
+            {
+              "id": "C",
+              "content": "权利实现的内在动力是人们彼此之间对各自权利的相互尊重"
+            },
+            {
+              "id": "D",
+              "content": "尊重他人权利是公民意识的重要内容"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.515本题考查的考点是：尊重他人权利。权利是社会关系的产物，在社会关系中人们之所以有你的或我的权利存在，是由于社会成员对共同利益和个体利益的意识性及其彼此的相互承认，这才构成了权利成立的正当性和可实现性。权利实现的内在动力是人们彼此之间对各自权利的相互尊重。认同是权利产生的条件，尊重则是权利实现的保证。只有尊重他人权利，每个权利人才能真正获得并最终实现自我权利。尊重他人权利是公民权利意识的重要内容；尊重他人权利既是一项法律义务，也是一项道德义务；不尊重他人权利，就会丧失自己的权利。总之，权利意识不仅包括对自我权利的认识，也包括对他人权利的认同和尊重。自我权利的主张以尊重他人权利为前提，而对他人权利的尊重则能更好地实现自己的权利主张。因此，正确选项是ABCD。",
+    "references": [
+      {
+        "id": "politics-2017-31-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 31 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-32",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 32
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "中国人民解放军战区成立大会于2016年2月1日在北京隆重举行。中共中央总书记、国家主席、中央军委主席习近平向东部战区、南部战区、西部战区、北部战区、中部战区授予军旗并发布训令。建立五大战区及组建战区联合作战指挥机构是"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "全面实施改革强军战略的标志性举措"
+            },
+            {
+              "id": "B",
+              "content": "构建我军联合作战体系的历史性发展"
+            },
+            {
+              "id": "C",
+              "content": "加强国际军事合作与交流的重大步骤"
+            },
+            {
+              "id": "D",
+              "content": "为实现中国梦强军梦作出的战略决策"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【考点点拨】“形势与政策【试题简析】2016年2月1日,中国人民解放军战区成立大会在北京八一大楼隆重举行。中共中央总书记、国家主席、中央军委主席习近平向东部战区、南部战区、西部战区、北部战区、中部战区授予军旗并发布训令,强调建立东部战区、南部战区、西部战区、北部战区、中部战区,组建战区联合作战指挥机构,是党中央和中央军委着眼实现中国梦强军梦作出的战略决策,是全面实施改革强军战略的标志性举措,是构建我军联合作战体系的历史性进展,对确保我军能打仗、打胜仗,有效维护国家安全,具有重大而深远的意义。A、B、D正确。国际交流不是我们组建战区联合作战指挥机构的出发点,C错误。本题的难度系数为0.477。",
+    "references": [
+      {
+        "id": "politics-2017-32-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 32 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-33",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 33
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "2016年6月23日，英国举行脱离欧盟全民公投，脱欧阵营以51.9%对留欧阵营48.1%的微弱得票优势胜出，英国成为首个投票脱离欧盟的国家，为欧洲一体化进程带来变数。导致英国“脱欧”的因素主要有"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "英国不愿接受欧盟某些监管规则束缚"
+            },
+            {
+              "id": "B",
+              "content": "英国始终反对欧洲一体化"
+            },
+            {
+              "id": "C",
+              "content": "欧洲遭遇史上最大难民潮冲击"
+            },
+            {
+              "id": "D",
+              "content": "英国“疑欧主义”传统"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ACD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【考点点拨】“形势与政策”,英国“脱欧”【试题简析】2009年,欧债危机爆发,英国国内疑欧力量上升。2013年1月,英国首相卡梅伦就英国与欧盟关系前景发表讲话,表达了英国对遭到欧债危机拖累的不满,以及对欧洲体化进程可能损害英国利益的担忧。进入2015年,全球二战以来最大的难民潮开始冲击中东和欧洲国家。对英国来说,留在欧盟就必须按照欧盟计划接纳难民,而不能依据英国各地的财政能力和民意自行选择;英国不愿接受欧盟某些监管规则束缚。历史上,英国有“疑欧主义”传统,英国与欧洲大陆习惯于保持一种若即若离的关系,A、C、D正确。对于二战后欧洲的联合进程,在很长的时间里,英国的立场是支持但不参加,甚至一度组建欧洲自由贸易联盟以对抗早期的欧洲经济共同体。但是,20世纪60年代以后,为摆脱经济困境,英国勉强加入欧洲一体化进程。所以,说英国始终反对欧洲一体化是错误的,B不选。本题的难度系数为0.572",
+    "references": [
+      {
+        "id": "politics-2017-33-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2017,
+        "locator": "第 33 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-34",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 34
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2017/Q34-1.png",
+          "alt": "2017 年政治第 34 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2017/Q34-2.png",
+          "alt": "2017 年政治第 34 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "\n（1）真理和价值的辩证关系是：成功的实践以真理和价值的辩证统一为前提。价值的形成以真理为前提，真理又必然具有价值。坚持真理尺度和价值尺度的辩证统一，要求我们在实践中必须坚持和弘扬科学精神和人文精神。由于价值评价具有主体性的特征，因此评价结果会因为主体的特征而转移，因此人们对人工智能技术会产生多种多样的看法和评价。\n（2）矛盾具有普遍性，人工智能的出现是人类技术的进步，技术是一把双刃剑，如果利用得好会对人类社会的进步起到积极的作用；利用不好会对人类社会的发展起阻碍作用。事物发展过程中，主要矛盾对事物发展的进程起决定性的作用，解决问题的过程中要坚持“两点论”和“重点论”的结合，因此人工智能如何发挥作用关键看人。\n",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2017-34-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "公开整理分析题参考",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201612/t20161224_1478784.shtml",
+        "year": 2017,
+        "locator": "第 34 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-35",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 35
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2017/Q35-1.png",
+          "alt": "2017 年政治第 35 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2017/Q35-2.png",
+          "alt": "2017 年政治第 35 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "\n（1）农村贫困人口是全面建成小康社会最艰巨的任务。消除贫困、改善民生、逐步改善民生、逐步实现共同富裕，是社会主义的本质要求，是我们党的重要使命。农村贫困人口脱贫，也是保障和改善民生的重要措施。民生是人民幸福之基、社会和谐之本。改善民生是推动社会发展的根本目的，保障和改善是一项长期工作，没有终点站，只有连续不断的新起点。坚持共享发展，着力增进人民福祉，按照人人参与、人人尽力、人人享有的要求，坚守底线、突出重点、完善制度、引导预期，注重机会公平，保障基本民生，实现全体人民共同迈入全面小康社会。所以说，农村贫困人口脱贫是我国全面建成小康社会“最突出的短板”。\n（2） 赤溪村脱贫致富之路，丰富了扶贫脱贫的途径，为进一步实现全面建成小康社会，进一步保障和改善民生提供了有益的探索。脱贫致富要充分发挥政治优势和制度优势，推进精准扶贫脱贫，创新扶贫工作机制和模式，采取超常规措施，加大扶贫攻坚力度，坚决打赢扶贫攻坚战；扶贫机制要进一步完善兜底措施，在医保、新农合方面给予更多的支持；要脱贫也要致富，产业扶贫至关重要，赤溪村大力发展生态旅游业，这是产业扶贫的体现；要做好教育扶贫，不能让孩子输在起跑线上。移民搬迁也是扶贫攻坚的一种有效方式。扶贫脱贫要在党的领导下有序的进行，充分发挥党的领导核心作用。要发挥群众的首创精神，推进扶贫攻坚工程的实施。扶贫攻坚工程的实施是一个循序渐进的过程。\n",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2017-35-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "公开整理分析题参考",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201612/t20161224_1478784.shtml",
+        "year": 2017,
+        "locator": "第 35 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-36",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 36
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2017/Q36-1.png",
+          "alt": "2017 年政治第 36 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2017/Q36-2.png",
+          "alt": "2017 年政治第 36 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "\n（1）我们党领导红军，以非凡的智慧和大无畏的英雄气概，战胜千难万险，付出巨大牺牲，胜利完成震撼世界、彪炳史册的长征，宣告了国民党反动派消灭中国共产党和红军的图谋彻底失败，宣告了中国共产党和红军肩负着民族希望胜利实现了北上抗日的战略转移，实现了中国共产党和中国革命事业从挫折走向胜利的伟大转折，开启了中国共产党为实现民族独立、人民解放而斗争的新的伟大进军。\n长征途中，我们党通过艰苦卓绝的实践探索，成功把解决生存危机同拯救民族危亡联系在一起，把长征的大方向同建立抗日前进阵地联系在一起，实现了国内革命战争向抗日民族战争的转变，为夺取中国人民抗日战争胜利、进而夺取新民主主义革命胜利打下了坚实基础。\n长征的胜利，不仅保存了革命力量，而且使我们党找到了中国革命力量生存发展新的落脚点，找到了中国革命事业胜利前进新的出发点。长征的胜利，使我们党以陕甘宁革命根据地为中心，推动一大批革命根据地如雨后春笋般建立和发展起来，革命的火种在神州大地渐成燎原之势，有力推动了新的革命高潮到来。\n（2）长征永远在路上。不论我们的事业发展到哪一步，不论我们取得了多大成就，我们都要大力弘扬伟大长征精神，在新的长征路上继续奋勇前进。第一，必须坚定共产主义远大理想和中国特色社会主义共同理想，为崇高理想信念而矢志奋斗。第二，必须坚定中国特色社会主义道路自信、理论自信、制度自信、文化自信，为夺取中国特色社会主义伟大事业新胜利而矢志奋斗。第三，必须把人民放在心中最高位置，坚持一切为了人民、一切依靠人民，为人民过上更加美好生活而矢志奋斗。第四，必须把握方向、统揽大局、统筹全局，为实现我们的总任务、总布局、总目标而矢志奋斗。第五，必须建设同我国国际地位相称、同国家安全和发展利益相适应的巩固国防和强大军队，为维护国家安全和世界和平而矢志奋斗。第六，必须加强党的领导，坚持全面从严治党，为推进党的建设新的伟大工程而矢志奋斗。\n",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2017-36-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "公开整理分析题参考",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201612/t20161224_1478784.shtml",
+        "year": 2017,
+        "locator": "第 36 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-37",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 37
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2017/Q37-1.png",
+          "alt": "2017 年政治第 37 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2017/Q37-2.png",
+          "alt": "2017 年政治第 37 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "\n（1）一是敬业，就是对所从事的职业有一种敬畏之心，视职业为自己的生命；二是精业，就是精通自己所从事的职业；三是奉献，就是对所从事的职业有一种担当精神，牺牲精神，耐得住寂寞，守得住清贫，不急功近利，不贪图名利。敬业反映的是职业精神，是前提；精业反应的是职业水准是核心；奉献放映的是个人品德，是保障。新时期的工匠精神，是劳模精神，劳动精神的重要体现\n（2）爱岗敬业是从业人员对待自己职业的一种态度，也是一种内在道德需要。它体现的是从业者热爱自己的工作岗位、对自己工作极端负责、敬重自己所从事的职业道德操守，是从业者对工作勤奋努力、恪尽职守的表现。工匠精神体现的就是要干一行爱一行，爱一行钻一行，精益求精，尽职尽责。奉献社会，这是社会主义职业道德最高层次要求，体现了社会主义职业道德的最高目标指向，奉献社会就是要求从业人员在自己的岗位上树立奉献社会的职业精神，兢兢业业地为社会和他人作贡献。\n",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2017-37-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "公开整理分析题参考",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201612/t20161224_1478784.shtml",
+        "year": 2017,
+        "locator": "第 37 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2017-38",
+    "exam": {
+      "subject": "politics",
+      "paper": "2017 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2017,
+      "question_number": 38
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2017/Q38-1.png",
+          "alt": "2017 年政治第 38 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2017/Q38-2.png",
+          "alt": "2017 年政治第 38 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "\n（1）国际金融危机至今已经8年，但世界经济仍未重回正轨，旧问题尚未解决，新挑战不断涌现。在世界经济增长乏力、国际金融市场波动，大宗商品价格震荡、贸易投资低迷的表象之下，增长模式、动力来源、治理结构等深层次、结构性问题亟待解决，来自全球化进程中被边缘化的国家与弱势群体的呼声值得重视。面对世界经济迷局，面对市场弥漫的无力感，杭州峰会，习近平提出了解决世界经济增长所面临根本问题的中国方案，杭州峰会“构建创新、活力、联动、包容的世界经济”的主题，抓住了当前世界经济的要害，如果能够落到实处，不仅是对世界经济未来发展的一种指导，也是促进未来5到10年间世界经济增长比较务实的路线图。当前世界经济增长乏力，亟需创新经济的引领。创新增长方式，为世界经济注入新动力；联动是指首先要进行各国基础设施的互联互通，并在此基础上，实现体制和政策的互联互通，这样才能极大地缩减经济的成本，实现效益最大化的经济增长。包容是指让世界经济的增长，惠及到各种各样的国家，惠及到各个层面的人民大众，促进公平公正和经济的可持续发展。\n（2）习近平用“友谊之桥”“合作之桥”“未来之桥”比喻G20，表达的是中国与世界同命运、共患难、谋共赢的至诚。中国坚定不移奉行独立自主的和平外交政策，始终不渝走和平发展道路，始终不渝奉行互利共赢的开放战略，坚持在和平共处五项原则基础上全面发展同各国的友好合作，推动建设持久和平、共同繁荣的和谐世界，并提出平等互信、包容互鉴、合作共赢的“12字精神”，其中突出了“共赢”的重要性和必要性。这体现我们为了更紧密的伙伴关系而来，要秉持共赢理念，不断增进理解，扩大共识，凝聚合力。我们为了人类命运共同体的愿景而来，要引领世界前进步伐，带动全球发展潮流，为实现人类共同繁荣和进步作出更大贡献。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2017-38-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "公开整理分析题参考",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201612/t20161224_1478784.shtml",
+        "year": 2017,
+        "locator": "第 38 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  }
+]

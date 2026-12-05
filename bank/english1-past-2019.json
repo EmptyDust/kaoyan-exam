@@ -1,0 +1,4372 @@
+[
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-01",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 1,
+      "material_group": "english1-2019-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Some"
+            },
+            {
+              "id": "B",
+              "content": "Most"
+            },
+            {
+              "id": "C",
+              "content": "Few"
+            },
+            {
+              "id": "D",
+              "content": "All"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/cloze-1.png",
+          "alt": "2019 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 1 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-02",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 2,
+      "material_group": "english1-2019-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "put"
+            },
+            {
+              "id": "B",
+              "content": "take"
+            },
+            {
+              "id": "C",
+              "content": "run"
+            },
+            {
+              "id": "D",
+              "content": "come"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/cloze-1.png",
+          "alt": "2019 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 2 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-03",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 3,
+      "material_group": "english1-2019-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Since"
+            },
+            {
+              "id": "B",
+              "content": "If"
+            },
+            {
+              "id": "C",
+              "content": "Though"
+            },
+            {
+              "id": "D",
+              "content": "Until"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/cloze-1.png",
+          "alt": "2019 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 3 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-04",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 4,
+      "material_group": "english1-2019-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "formally"
+            },
+            {
+              "id": "B",
+              "content": "relatively"
+            },
+            {
+              "id": "C",
+              "content": "gradually"
+            },
+            {
+              "id": "D",
+              "content": "literally"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/cloze-1.png",
+          "alt": "2019 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 4 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-05",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 5,
+      "material_group": "english1-2019-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "back"
+            },
+            {
+              "id": "B",
+              "content": "next"
+            },
+            {
+              "id": "C",
+              "content": "around"
+            },
+            {
+              "id": "D",
+              "content": "away"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/cloze-1.png",
+          "alt": "2019 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 5 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-06",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 6,
+      "material_group": "english1-2019-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "onto"
+            },
+            {
+              "id": "B",
+              "content": "off"
+            },
+            {
+              "id": "C",
+              "content": "across"
+            },
+            {
+              "id": "D",
+              "content": "alone"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/cloze-1.png",
+          "alt": "2019 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 6 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-07",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 7,
+      "material_group": "english1-2019-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "unattractive"
+            },
+            {
+              "id": "B",
+              "content": "uncrowded"
+            },
+            {
+              "id": "C",
+              "content": "unchanged"
+            },
+            {
+              "id": "D",
+              "content": "unfamiliar"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/cloze-1.png",
+          "alt": "2019 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 7 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-08",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 8,
+      "material_group": "english1-2019-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "site"
+            },
+            {
+              "id": "B",
+              "content": "point"
+            },
+            {
+              "id": "C",
+              "content": "way"
+            },
+            {
+              "id": "D",
+              "content": "place"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/cloze-1.png",
+          "alt": "2019 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 8 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-09",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 9,
+      "material_group": "english1-2019-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "So"
+            },
+            {
+              "id": "B",
+              "content": "Yet"
+            },
+            {
+              "id": "C",
+              "content": "Instead"
+            },
+            {
+              "id": "D",
+              "content": "Besides"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/cloze-1.png",
+          "alt": "2019 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 9 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-10",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 10,
+      "material_group": "english1-2019-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "immediately"
+            },
+            {
+              "id": "B",
+              "content": "intentionally"
+            },
+            {
+              "id": "C",
+              "content": "unexpectedly"
+            },
+            {
+              "id": "D",
+              "content": "eventually"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/cloze-1.png",
+          "alt": "2019 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 10 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-11",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 11,
+      "material_group": "english1-2019-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "surprised"
+            },
+            {
+              "id": "B",
+              "content": "annoyed"
+            },
+            {
+              "id": "C",
+              "content": "frightened"
+            },
+            {
+              "id": "D",
+              "content": "confused"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/cloze-1.png",
+          "alt": "2019 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 11 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-12",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 12,
+      "material_group": "english1-2019-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "problem"
+            },
+            {
+              "id": "B",
+              "content": "option"
+            },
+            {
+              "id": "C",
+              "content": "view"
+            },
+            {
+              "id": "D",
+              "content": "result"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/cloze-1.png",
+          "alt": "2019 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 12 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-13",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 13,
+      "material_group": "english1-2019-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Above all"
+            },
+            {
+              "id": "B",
+              "content": "In contrast"
+            },
+            {
+              "id": "C",
+              "content": "On average"
+            },
+            {
+              "id": "D",
+              "content": "For example"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/cloze-1.png",
+          "alt": "2019 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 13 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-14",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 14,
+      "material_group": "english1-2019-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "bridge"
+            },
+            {
+              "id": "B",
+              "content": "avoid"
+            },
+            {
+              "id": "C",
+              "content": "spot"
+            },
+            {
+              "id": "D",
+              "content": "separate"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/cloze-1.png",
+          "alt": "2019 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 14 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-15",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 15,
+      "material_group": "english1-2019-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "from"
+            },
+            {
+              "id": "B",
+              "content": "through"
+            },
+            {
+              "id": "C",
+              "content": "beyond"
+            },
+            {
+              "id": "D",
+              "content": "under"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/cloze-1.png",
+          "alt": "2019 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 15 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-16",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 16,
+      "material_group": "english1-2019-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "posts"
+            },
+            {
+              "id": "B",
+              "content": "links"
+            },
+            {
+              "id": "C",
+              "content": "shades"
+            },
+            {
+              "id": "D",
+              "content": "breaks"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/cloze-1.png",
+          "alt": "2019 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 16 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-17",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 17,
+      "material_group": "english1-2019-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "artificial"
+            },
+            {
+              "id": "B",
+              "content": "mysterious"
+            },
+            {
+              "id": "C",
+              "content": "hidden"
+            },
+            {
+              "id": "D",
+              "content": "limited"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/cloze-1.png",
+          "alt": "2019 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 17 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-18",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 18,
+      "material_group": "english1-2019-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Finally"
+            },
+            {
+              "id": "B",
+              "content": "Consequently"
+            },
+            {
+              "id": "C",
+              "content": "Incidentally"
+            },
+            {
+              "id": "D",
+              "content": "Generally"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/cloze-1.png",
+          "alt": "2019 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 18 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-19",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 19,
+      "material_group": "english1-2019-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "memories"
+            },
+            {
+              "id": "B",
+              "content": "marks"
+            },
+            {
+              "id": "C",
+              "content": "notes"
+            },
+            {
+              "id": "D",
+              "content": "belongings"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/cloze-1.png",
+          "alt": "2019 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 19 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-20",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 20,
+      "material_group": "english1-2019-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "restrict"
+            },
+            {
+              "id": "B",
+              "content": "adopt"
+            },
+            {
+              "id": "C",
+              "content": "lead"
+            },
+            {
+              "id": "D",
+              "content": "expose"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/cloze-1.png",
+          "alt": "2019 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 20 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-21",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 21,
+      "material_group": "english1-2019-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "According to Paragraph 1, one motive in imposing the new rule is to____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "enhance bankers' sense of responsibility."
+            },
+            {
+              "id": "B",
+              "content": "help corporations achieve larger profits."
+            },
+            {
+              "id": "C",
+              "content": "build a new system of financial regulation."
+            },
+            {
+              "id": "D",
+              "content": "guarantee the bonuses of top executives."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/reading1-3.png",
+          "alt": "2019 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 21 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-22",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 22,
+      "material_group": "english1-2019-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Alfred Marshall is quoted to indicate____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "the conditions for generating quick profits."
+            },
+            {
+              "id": "B",
+              "content": "governments' impatience in decision-making."
+            },
+            {
+              "id": "C",
+              "content": "the solid structure of publicly traded companies."
+            },
+            {
+              "id": "D",
+              "content": "\"short-termism\" in economic activities."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/reading1-3.png",
+          "alt": "2019 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 22 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-23",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 23,
+      "material_group": "english1-2019-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "It is argued that the influence of transient investment on public companies can be____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "indirect."
+            },
+            {
+              "id": "B",
+              "content": "adverse."
+            },
+            {
+              "id": "C",
+              "content": "minimal."
+            },
+            {
+              "id": "D",
+              "content": "temporary."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/reading1-3.png",
+          "alt": "2019 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 23 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-24",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 24,
+      "material_group": "english1-2019-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The US and France examples are used to illustrate____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "the obstacles to preventing \"short-termism\"."
+            },
+            {
+              "id": "B",
+              "content": "the significance of long-term thinking."
+            },
+            {
+              "id": "C",
+              "content": "the approaches to promoting \"long-termism\"."
+            },
+            {
+              "id": "D",
+              "content": "the prevalence of short-term thinking."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/reading1-3.png",
+          "alt": "2019 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 24 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-25",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 25,
+      "material_group": "english1-2019-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Which of the following would be the best title for the text?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Failure of Quarterly Capitalism"
+            },
+            {
+              "id": "B",
+              "content": "Patience as a Corporate Virtue"
+            },
+            {
+              "id": "C",
+              "content": "Decisiveness Required of Top Executives"
+            },
+            {
+              "id": "D",
+              "content": "Frustration of Risk-taking Bankers"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/reading1-3.png",
+          "alt": "2019 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 25 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-26",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 26,
+      "material_group": "english1-2019-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "What is commonly regarded as the cause of grade inflation?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "The change of course catalogs."
+            },
+            {
+              "id": "B",
+              "content": "Students' indifference to GPAs."
+            },
+            {
+              "id": "C",
+              "content": "Colleges' neglect of GPAs."
+            },
+            {
+              "id": "D",
+              "content": "The influence of consumer culture."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/reading2-5.png",
+          "alt": "2019 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 26 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-27",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 27,
+      "material_group": "english1-2019-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "What was the original purpose of grade forgiveness?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "To help freshmen adapt to college learning."
+            },
+            {
+              "id": "B",
+              "content": "To maintain colleges' graduation rates."
+            },
+            {
+              "id": "C",
+              "content": "To prepare graduates for a challenging future."
+            },
+            {
+              "id": "D",
+              "content": "To increase universities' income from tuition."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/reading2-5.png",
+          "alt": "2019 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 27 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-28",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 28,
+      "material_group": "english1-2019-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "According to Paragraph 5, grade forgiveness enables colleges to____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "obtain more financial support."
+            },
+            {
+              "id": "B",
+              "content": "boost their student enrollments."
+            },
+            {
+              "id": "C",
+              "content": "improve their teaching quality."
+            },
+            {
+              "id": "D",
+              "content": "meet local governments' needs."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/reading2-5.png",
+          "alt": "2019 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 28 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-29",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 29,
+      "material_group": "english1-2019-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "What does the phrase \"to be aligned\" (Line 5, Para. 6) most probably mean?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "To counterbalance each other."
+            },
+            {
+              "id": "B",
+              "content": "To complement each other."
+            },
+            {
+              "id": "C",
+              "content": "To be identical with each other."
+            },
+            {
+              "id": "D",
+              "content": "To be contradictory to each other."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/reading2-5.png",
+          "alt": "2019 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 29 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-30",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 30,
+      "material_group": "english1-2019-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The author examines the practice of grade forgiveness by____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "assessing its feasibility."
+            },
+            {
+              "id": "B",
+              "content": "analyzing the causes behind it."
+            },
+            {
+              "id": "C",
+              "content": "comparing different views on it."
+            },
+            {
+              "id": "D",
+              "content": "listing its long-run effects."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/reading2-5.png",
+          "alt": "2019 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 30 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-31",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 31,
+      "material_group": "english1-2019-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Mary Shelley's novel Frankenstein is mentioned because it____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "fascinates AI scientists all over the world."
+            },
+            {
+              "id": "B",
+              "content": "has remained popular for as long as 200 years."
+            },
+            {
+              "id": "C",
+              "content": "involves some concerns raised by AI today."
+            },
+            {
+              "id": "D",
+              "content": "has sparked serious ethical controversies."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/reading3-7.png",
+          "alt": "2019 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 31 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-32",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 32,
+      "material_group": "english1-2019-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "In David Eagleman's opinion, our current knowledge of consciousness____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "helps explain artificial intelligence."
+            },
+            {
+              "id": "B",
+              "content": "can be misleading to robot making."
+            },
+            {
+              "id": "C",
+              "content": "inspires popular sci-fi TV series."
+            },
+            {
+              "id": "D",
+              "content": "is too limited for us to reproduce it."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/reading3-7.png",
+          "alt": "2019 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 32 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-33",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 33,
+      "material_group": "english1-2019-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The solution to the ethical issues brought by autonomous vehicles____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "can hardly ever be found."
+            },
+            {
+              "id": "B",
+              "content": "is still beyond our capacity."
+            },
+            {
+              "id": "C",
+              "content": "causes little public concern."
+            },
+            {
+              "id": "D",
+              "content": "has aroused much curiosity."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/reading3-7.png",
+          "alt": "2019 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 33 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-34",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 34,
+      "material_group": "english1-2019-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The author's attitude toward Google's pledges is one of____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "affirmation."
+            },
+            {
+              "id": "B",
+              "content": "skepticism."
+            },
+            {
+              "id": "C",
+              "content": "contempt."
+            },
+            {
+              "id": "D",
+              "content": "respect."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/reading3-7.png",
+          "alt": "2019 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 34 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-35",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 35,
+      "material_group": "english1-2019-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Which of the following would be the best title for the text?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "AI's Future: In the Hands of Tech Giants"
+            },
+            {
+              "id": "B",
+              "content": "Frankenstein, the Novel Predicting the Age of AI"
+            },
+            {
+              "id": "C",
+              "content": "The Conscience of AI: Complex But Inevitable"
+            },
+            {
+              "id": "D",
+              "content": "AI Shall Be Killers Once Out of Control"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/reading3-7.png",
+          "alt": "2019 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 35 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-36",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 36,
+      "material_group": "english1-2019-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The Supreme Court decision Thursday will____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "better businesses' relations with states."
+            },
+            {
+              "id": "B",
+              "content": "put most online businesses in a dilemma."
+            },
+            {
+              "id": "C",
+              "content": "make more online shoppers pay sales tax."
+            },
+            {
+              "id": "D",
+              "content": "force some states to cut sales tax."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/reading4-9.png",
+          "alt": "2019 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 36 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-37",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 37,
+      "material_group": "english1-2019-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "It can be learned from paragraphs 2 and 3 that the overruled decisions____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "have led to the dominance of e-commerce."
+            },
+            {
+              "id": "B",
+              "content": "have cost consumers a lot over the years."
+            },
+            {
+              "id": "C",
+              "content": "were widely criticized by online purchasers."
+            },
+            {
+              "id": "D",
+              "content": "were considered unfavorable by states."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/reading4-9.png",
+          "alt": "2019 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 37 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-38",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 38,
+      "material_group": "english1-2019-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "According to Justice Anthony Kennedy, the physical presence rule has____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "hindered economic development."
+            },
+            {
+              "id": "B",
+              "content": "brought prosperity to the country."
+            },
+            {
+              "id": "C",
+              "content": "harmed fair market competition."
+            },
+            {
+              "id": "D",
+              "content": "boosted growth in states' revenue."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/reading4-9.png",
+          "alt": "2019 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 38 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-39",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 39,
+      "material_group": "english1-2019-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Who are most likely to welcome the Supreme Court ruling?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Internet entrepreneurs."
+            },
+            {
+              "id": "B",
+              "content": "Big-chain owners."
+            },
+            {
+              "id": "C",
+              "content": "Third-party sellers."
+            },
+            {
+              "id": "D",
+              "content": "Small retailers."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/reading4-9.png",
+          "alt": "2019 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 39 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-40",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 40,
+      "material_group": "english1-2019-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "In dealing with the Supreme Court decision Thursday, the author____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "gives a factual account of it and discusses its consequences."
+            },
+            {
+              "id": "B",
+              "content": "describes the long and complicated process of its making."
+            },
+            {
+              "id": "C",
+              "content": "presents its main points with conflicting views on them."
+            },
+            {
+              "id": "D",
+              "content": "cites some cases related to it and analyzes their implications."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/reading4-9.png",
+          "alt": "2019 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 40 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-41",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 41,
+      "material_group": "english1-2019-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 41 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/newtype-11.png",
+          "alt": "2019 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/newtype-12.png",
+          "alt": "2019 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "E",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "E"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 41 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-42",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 42,
+      "material_group": "english1-2019-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 42 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/newtype-11.png",
+          "alt": "2019 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/newtype-12.png",
+          "alt": "2019 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 42 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-43",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 43,
+      "material_group": "english1-2019-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 43 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/newtype-11.png",
+          "alt": "2019 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/newtype-12.png",
+          "alt": "2019 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "G",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "G"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 43 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-44",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 44,
+      "material_group": "english1-2019-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 44 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/newtype-11.png",
+          "alt": "2019 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/newtype-12.png",
+          "alt": "2019 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 44 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-45",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 45,
+      "material_group": "english1-2019-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 45 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/newtype-11.png",
+          "alt": "2019 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/newtype-12.png",
+          "alt": "2019 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 45 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-46",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 46
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（46）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/translation.png",
+          "alt": "2019 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 46 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-47",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 47
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（47）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/translation.png",
+          "alt": "2019 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 47 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-48",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 48
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（48）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/translation.png",
+          "alt": "2019 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 48 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-49",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 49
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（49）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/translation.png",
+          "alt": "2019 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 49 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-50",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 50
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（50）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/translation.png",
+          "alt": "2019 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 50 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-51",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "五、写作 Part A",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 51
+    },
+    "knowledge_points": [
+      "五、写作 Part A"
+    ],
+    "score": 10,
+    "suggested_minutes": 12,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/writing-51.png",
+          "alt": "2019 英语一 第 51 题 写作原题材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 10,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 51 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2019-52",
+    "exam": {
+      "subject": "english1",
+      "paper": "2019 年 英语一 真题",
+      "section": "六、写作 Part B",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2019,
+      "question_number": 52
+    },
+    "knowledge_points": [
+      "六、写作 Part B"
+    ],
+    "score": 20,
+    "suggested_minutes": 12,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2019/writing-52.png",
+          "alt": "2019 英语一 第 52 题 写作原题材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 20,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+    "references": [
+      {
+        "id": "english1-2019-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2019 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2019-english-one/",
+        "year": 2019,
+        "locator": "第 52 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  }
+]

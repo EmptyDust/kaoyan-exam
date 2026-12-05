@@ -1218,7 +1218,7 @@ document.querySelectorAll(".view-toggle").forEach(button => button.addEventListe
 async function init() {
   [state.allQuestions, state.sources, state.catalog] = await Promise.all([
     api("/api/questions"), api("/api/sources"),
-    api("/assets/metadata/paper-catalog.json").catch(() => null)
+    api("/assets/metadata/paper-catalog.json").catch(() => api("/assets/metadata/past-paper-catalog.json").catch(() => null))
   ]);
   const papers = [...new Set(state.allQuestions.map(item => item.exam.paper))];
   renderSources();

@@ -1,0 +1,2922 @@
+[
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-01",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 1
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "物质和意识的对立只有在非常有限的范围内才有绝对的意义，超过这个范围便是相对的了，这个范围是指（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "物质和意识何者为第一性"
+            },
+            {
+              "id": "B",
+              "content": "物质和意识是否具有统一性"
+            },
+            {
+              "id": "C",
+              "content": "物质和意识何者更为重要"
+            },
+            {
+              "id": "D",
+              "content": "物质和意识何者与社会生活的关系更密切"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】A\n【解析】物质与意识对立的绝对性只有一点，即思维与存在何者为第一性，超出这个范围，物质可以转化为意识，二者之间的对立只有相对而言的意义。所以，本题的正确选项为A。",
+    "references": [
+      {
+        "id": "politics-2009-1-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 1 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-02",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 2
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "1978年关于真理标准大讨论是一场新的思想解放运动。实践之所以成为检验真理的唯一标准是由（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "真理的主观性和实践的客观性所要求的"
+            },
+            {
+              "id": "B",
+              "content": "真理的相对性和实践的决定性所预设的"
+            },
+            {
+              "id": "C",
+              "content": "真理的属性和实践的功能所规定的"
+            },
+            {
+              "id": "D",
+              "content": "真理的本性和实践的特点所决定的"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】D\n【解析】实践是检验真理的唯一标准，这是由真理的本性和实践的特点决定的，真理的本性是主观和客观的一致，符合。实践的特点是直接现实性，即实践是直接改造客观世界的活生生的物质活动，是主观见之于客观的物质活动，它能给人们直接提供看得见、摸得着的现实成果。这是实践的特点，也是实践的优点。只有实践才能把主观认识和客观实在联系起来加以对照，从而判明主观和客观是否一致，判明认识是否具有真理性。所以，本题正确答案是D选项。",
+    "references": [
+      {
+        "id": "politics-2009-2-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 2 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-03",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 3
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "近年来马克思的《资本论》在西方一些国家销量大增。列宁曾说，马克思的《资本论》的成就之所以如此之大，是由于这本书使读者看到整个资本主义社会形态是个活生生的形态，既有“骨骼”，又有“血肉”。人类社会作为一种活的有机体，其“骨骼”系统是指（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "地理环境、人口因素和生产方式等社会物质生活条件"
+            },
+            {
+              "id": "B",
+              "content": "与一定的生产力相适应的生产关系"
+            },
+            {
+              "id": "C",
+              "content": "建立在一定经济基础之上的政治法律制度及设施"
+            },
+            {
+              "id": "D",
+              "content": "由政治法律思想、道德、宗教、哲学等构成的社会意识形态"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】B\n【解析】社会经济结构是指同生产力发展的一定阶段相适应的生产关系的总和。经济结构所反映的内容是生产关系,表现为一定的社会经济制度。社会经济结构是社会有机体的骨骼系统,是全部社会关系的基础。所以正确答案是B选项。",
+    "references": [
+      {
+        "id": "politics-2009-3-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 3 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-04",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 4
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "卢梭在《论人类不平等的起源和基础》中说道：“我认为，在人类的一切知识中，最有用但也最不完善的知识就是关于人的知识。”马克思的唯物史观破解了人是什么这一“司芬克斯之谜”，马克思在《关于费尔巴哈的提纲》中指出，人的本质在其现实性上是（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "自然属性和社会属性的内在统一"
+            },
+            {
+              "id": "B",
+              "content": "所有人共同属性的概括"
+            },
+            {
+              "id": "C",
+              "content": "一切社会关系的总和"
+            },
+            {
+              "id": "D",
+              "content": "自由理性的外化"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】C\n【解析】马克思主义哲学唯物史观认为，人的本质在于人的社会性质，从人与动物相区别的层次上，人的本质在于社会劳动；从人与人相区别的层次上，人的本质在于社会关系。马克思指出：人的本质不是单个人所固有的抽象物，在其现实性上，它是一切社会关系的总和。因此，本题正确答案是C选项。",
+    "references": [
+      {
+        "id": "politics-2009-4-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 4 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-05",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 5
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "流通中的货币需要量是考察经济生活运行的重要指标，假设某国去年的商品价格总额为24万亿元，流通需要量为3亿元，若今年该国商品价格总额增长10%，其他条件不变，今年流通中需要的货币量为（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "4.2亿元"
+            },
+            {
+              "id": "B",
+              "content": "3.5亿元"
+            },
+            {
+              "id": "C",
+              "content": "3.3亿元"
+            },
+            {
+              "id": "D",
+              "content": "2.4亿元"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】C\n【解析】本题考查的是第二章货币流通规律的公式。一定时期内流通中所需要的货币量=待实现的商品价格总额/货币流通速度。题干中给出商品价格总额24万亿，货币量为3亿元，所以可求出当年货币流通速度为8次/年。根据题干，今年的商品价格总额为24+24×10%=26.4，在其他条件不变的情况下，今年流通中的货币量为26.4/8=3.3次。所以，正确答案是C选项。",
+    "references": [
+      {
+        "id": "politics-2009-5-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 5 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-06",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 6
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "国家垄断资本主义条件下，政府对经济生活进行干预和调节的实质是（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "维护垄断资产阶级的整体利益和长远利益"
+            },
+            {
+              "id": "B",
+              "content": "维持资本主义经济稳定增长"
+            },
+            {
+              "id": "C",
+              "content": "消除或防止经济危机的爆发"
+            },
+            {
+              "id": "D",
+              "content": "提高资本主义社会的整体福利水平"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】A\n【解析】本题考查的是马克思主义政治经济学第四章中的垄断阶段的资本运行中国家对经济活动的调节和干预这一知识点。在垄断资本主义条件下，垄断资产阶级利用国家机器干预经济生活，主要是为了暂时缓和资本主义基本矛盾引发的各种问题。其根本目的是为了维护垄断资产阶级的长远利益和整体利益。所以，正确答案是A选项。",
+    "references": [
+      {
+        "id": "politics-2009-6-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 6 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-07",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 7
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "某钢铁厂因铁矿石价格上涨，增加了该厂的预付资本数量，这使得该厂的资本构成发生了变化，所变化的资本构成是（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "资本技术构成"
+            },
+            {
+              "id": "B",
+              "content": "资本价值构成"
+            },
+            {
+              "id": "C",
+              "content": "资本物质构成"
+            },
+            {
+              "id": "D",
+              "content": "资本有机构成"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】B\n【解析】本题考查的知识点是马克思主义政治经济学第三章中的资本构成。资本的构成可以从物质形式和价值形式两个方面考察。从物质形式上看，由生产技术水平决定的生产资料和劳动力之间的量的比例，叫做资本的技术构成。另一方面，从价值形式上看，不变资本和可变资本之间的比例，叫做资本的价值构成。马克思把由资本技术构成决定并且反映资本技术构成变化的资本的价值构成，叫做资本的有机构成，通常用c:v表示。题干中只涉及到预付资本的价值总量由于价格的涨落发生了变化，并未涉及到资本的技术构成发生变化，所以也不会影响到有机构成。因此，本题正确答案是B选项。",
+    "references": [
+      {
+        "id": "politics-2009-7-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 7 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-08",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 8
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "1925年毛泽东在《中国社会各阶级的分析》中指出，中国过去一切革命斗争成效甚少的主要原因（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "没有找到革命的新道路"
+            },
+            {
+              "id": "B",
+              "content": "没有扩大民主主义宣传"
+            },
+            {
+              "id": "C",
+              "content": "没有到群众中做实际的调查"
+            },
+            {
+              "id": "D",
+              "content": "没有团结真正的朋友以攻击真正的敌人"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】D\n【解析】1925年，毛泽东在《中国社会各阶级的分析》中指出：“谁是我们的敌人？谁是我们的朋友？这个问题是革命的首要问题。中国过去一切革命斗争成效甚少，其基本原因就是因为不能团结真正的朋友，以攻击真正的敌人。”ABC选项不符合题意，应予排除。因此，本题正确答案是D选项。",
+    "references": [
+      {
+        "id": "politics-2009-8-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 8 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-09",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 9
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "延安时期，毛泽东写下了著名的《实践论》、《矛盾论》，主要是为了克服党内严重的（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "经验主义"
+            },
+            {
+              "id": "B",
+              "content": "冒险主义"
+            },
+            {
+              "id": "C",
+              "content": "机会主义"
+            },
+            {
+              "id": "D",
+              "content": "教条主义"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】D\n【解析】《矛盾论》和《实践论》是毛泽东哲学思想的两篇代表性著作，是毛泽东哲学思想形成的主要标志，都是为了克服党内严重的教条主义而作，给党的思想路线奠定正确的哲学基础。《实践论》阐述了以实践为基础的马克思主义的认识论，揭露教条主义轻视实践的错误。《矛盾论》阐述了以对立统一规律为核心的马克思主义的唯物辩证法，揭露教条主义不懂唯物辩证法的错误。\n教条主义者片面夸大书本知识的作用，轻视感性经验，轻视实践，只看到矛盾的普遍性而忽视矛盾的特殊性，把马克思主义当作一般性结论，当作僵死的教条到处生搬硬套。\n经验主义者片面夸大感性经验的作用，轻视科学理论的一般指导作用，把局部经验当作普遍真理，处理一切问题都超不出自己狭隘经验的眼光。\n冒险主义是“左”倾机会主义的一种表现，特点是不顾客观条件，不顾群众觉悟程度和实际可能性,盲目地采取冒险行动,硬干硬拼，急于求成。\n机会主义是指工人运动或无产阶级政党内部出现的违背马克思主义根本原则的思潮、路线。它是资产阶级或小资产阶级思想的反映。机会主义有两种表现形式：一是右倾机会主义，表现为思想落后于实际，不能随着变化了的情况前进，企图开倒车；另一种是“左”倾机会主义，表现为思想超越客观过程的一定阶段，离开了当时大多数人的实践，离开了当时的现实性，堕入空想和盲动。\n因此，本题正确答案是D选项。",
+    "references": [
+      {
+        "id": "politics-2009-9-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 9 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-10",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 10
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "中共七届二中全会，党制定和执行新民主主义经济建设的方针是（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "既反保守又反冒进，在综合平衡中稳步前进"
+            },
+            {
+              "id": "B",
+              "content": "公私兼顾、劳资两利、城乡互助、内外交流"
+            },
+            {
+              "id": "C",
+              "content": "调整、巩固、充实、提高"
+            },
+            {
+              "id": "D",
+              "content": "实现速度、结构、质量的统一"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】B\n【解析】在中共七届二中全会后，党制定和实行了“公私兼顾、劳资两利、城乡互助、内外交流”的新民主主义经济建设的方针政策，简称“四面八方”政策。既反保守又反冒进，在综合平衡中稳步前进的方针是1956年5月中央提出的我国经济建设的指导方针。“调整、巩固、充实、提高”是1961年1月中共八届九中全会提出的对国民经济实行的方针。实现速度、结构、质量的统一是党的十六大提出的经济工作的指导思想。因此，本题正确答案是B选项。",
+    "references": [
+      {
+        "id": "politics-2009-10-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 10 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-11",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 11
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "科学发展观的根本方法是（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "把发展作为第一要义"
+            },
+            {
+              "id": "B",
+              "content": "以人为本"
+            },
+            {
+              "id": "C",
+              "content": "统筹兼顾"
+            },
+            {
+              "id": "D",
+              "content": "全面协调发展"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】C\n【解析】科学发展观，第一要义是发展，核心是以人为本，基本要求是全面协调可持续，根本方法是统筹兼顾。因此，本题正确答案是C选项。",
+    "references": [
+      {
+        "id": "politics-2009-11-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 11 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-12",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 12
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "社会主义新农村建设的中心环节是（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "生产发展"
+            },
+            {
+              "id": "B",
+              "content": "生活宽裕"
+            },
+            {
+              "id": "C",
+              "content": "乡风文明"
+            },
+            {
+              "id": "D",
+              "content": "管理民主"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】A\n【解析】中央提出的建设社会主义新农村的总要求是：生产发展、生活宽裕、乡风文明、村容整洁、管理民主。生产发展，是新农村建设的中心环节，是实现其他目标的物质基础。生活宽裕，是新农村建设的目的，也是衡量我们工作的基本尺度。乡风文明，是农村素质的反映，体现农村精神文明建设的要求。村容整洁，是展现农村面貌的窗口，是实现人与环境和谐发展的必然要求。管理民主，是新农村建设的政治保证，显示了对农民群众政治权利的尊重和维护。因此，本题正确答案是A选项。",
+    "references": [
+      {
+        "id": "politics-2009-12-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 12 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-13",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 13
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "马克思主义中国化理论成果的精髓是（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "理论联系实际"
+            },
+            {
+              "id": "B",
+              "content": "解放思想"
+            },
+            {
+              "id": "C",
+              "content": "实事求是"
+            },
+            {
+              "id": "D",
+              "content": "与时俱进"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】C\n【解析】马克思主义中国化理论成果包括毛泽东思想、邓小平理论、“三个代表”重要思想和科学发展观。\n实事求是是马克思列宁主义、毛泽东思想的精髓，也是中国特色社会主义理论体系即邓小平理论、“三个代表”重要思想和科学发展观的精髓，是我们党的思想路线。党的这一思想在实践中不断得到丰富和发展。邓小平把实事求是发展为解放思想、实事求是；江泽民又把解放思想、实事求是发展为解放思想、实事求是、与时俱进。因此，毛泽东思想的精髓只是实事求是，不包括解放思想和与时俱进，故只有实事求是是马克思主义中国化理论成果中所有理论的精髓，不能选A、B、D选项。因此，本题正确答案是C选项。",
+    "references": [
+      {
+        "id": "politics-2009-13-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 13 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-14",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 14
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "2008年5月28日，中共中央总书记胡锦涛和中国国民党主席吴伯雄在北京人民大会堂举行了两党在新形势下的首次会谈，此次会议（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "就促进两岸关系改善和发展达成广泛共识"
+            },
+            {
+              "id": "B",
+              "content": "开启了国共两党对话先声"
+            },
+            {
+              "id": "C",
+              "content": "发布了《两岸和平发展共同远景》"
+            },
+            {
+              "id": "D",
+              "content": "签署了《海峡两岸包机会谈纪要》"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】A",
+    "references": [
+      {
+        "id": "politics-2009-14-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 14 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-15",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 15
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "2008年9月25日，我国神舟七号航天飞船成功飞入太空实现的是（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "载人飞行"
+            },
+            {
+              "id": "B",
+              "content": "绕月探测"
+            },
+            {
+              "id": "C",
+              "content": "天地对话"
+            },
+            {
+              "id": "D",
+              "content": "出舱活动"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】D",
+    "references": [
+      {
+        "id": "politics-2009-15-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 15 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-16",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 16
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "在2008年4月中旬举行的尼泊尔制宪会议选举上，一举成为第一大党的是（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "尼泊尔共产党（联合马列）"
+            },
+            {
+              "id": "B",
+              "content": "尼泊尔共产党（毛主义）"
+            },
+            {
+              "id": "C",
+              "content": "尼泊尔大会党"
+            },
+            {
+              "id": "D",
+              "content": "尼泊尔民族主义党"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】B\n二、多项选择题：17～33题，每小题2分，共34分。下列每题给出的四个选项中，至少有两个选项是符合题目要求的。请在答题卡上将所选项的字母涂黑。多选或少选均不得分。",
+    "references": [
+      {
+        "id": "politics-2009-16-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 16 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-17",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 17
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "近一年多来由美国次贷危机引发的金融危机迅速在全球蔓延，在危机面前，人们应该积极主动应对，化危为机。下列名言中符合意识能动性原理的是（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "信心比黄金更重要"
+            },
+            {
+              "id": "B",
+              "content": "我们唯一恐惧的就是恐惧本身"
+            },
+            {
+              "id": "C",
+              "content": "问题与解决问题的方法是同时产生的"
+            },
+            {
+              "id": "D",
+              "content": "事不必难，知难不难"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】ABD\n【解析】本题考查马克思主义哲学的辩证唯物论知识，物质决定意识，意识对于物质具有能动的反作用，本题强调意识的能动作用，A选项突出信心的重要性，B选项突出恐惧作为一种感觉对主体的影响作用，C选项本身表述存在错误，问题与解决问题的方法并不是同时产生的，D选项突出知难则不难，意识具有能动的反作用。因此，本题正确答案是ABD选项。",
+    "references": [
+      {
+        "id": "politics-2009-17-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 17 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-18",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 18
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "邓小平说：“农村搞家庭联产承包这个发明权是农民的，农村改革中的好多东西都是基层创造出来的，我们把它拿来加工提高作为全国的指导。”这对我们实现思想理论创新具有普遍指导意义，它要求我们（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "要以解放思想为先导"
+            },
+            {
+              "id": "B",
+              "content": "打破一切理论的约束"
+            },
+            {
+              "id": "C",
+              "content": "关注生活实践的需要"
+            },
+            {
+              "id": "D",
+              "content": "尊重人民群众的诉求"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ACD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】ACD\n【解析】本题题干说明我们在实现思想理论创新过程中，必须要坚持以解放思想为先导，农村家庭联产承包责任制的确立就是解放思想，实事求是的产物，解放思想，不是打破一切理论的约束，而是打破一切僵化的，教条的理论的约束，是对于理论的批判继承的过程，在实践的过程中还需要科学理论的指导，并且要求我们要关注民生，关注基层群众需求，就是关注基层群众生活实践的需要，尊重人民群众的诉求。因此，本题正确答案是ACD选项。",
+    "references": [
+      {
+        "id": "politics-2009-18-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 18 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-19",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 19
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "“随着新生产力的获得……人们也就会改变自己的一切社会关系，手推磨产生的是封建主义的社会，蒸汽磨产生的是工业资本家的社会。”这段话表明科学技术是（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "历史上起推动作用的革命力量"
+            },
+            {
+              "id": "B",
+              "content": "历史变革中的唯一决定性力量"
+            },
+            {
+              "id": "C",
+              "content": "推动生产方式变革的重要力量"
+            },
+            {
+              "id": "D",
+              "content": "一切社会变革中的自主性力量"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "AC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】AC\n【解析】本题考查科学技术的作用，先进的生产工具是人们先进的科学技术的物化，它运用于生产过程就会加快生产发展的速度，提高生产的效率。科技革命推动生产方式的变革，进而推动社会制度的变革。在本题中，手推磨、蒸汽磨是先进的生产工具，是科学技术的物化，由于它们的广泛应用，推动了生产方式的变革，分别产生了封建主义的社会和工业资本家的社会，所以，AC正确，B选项明显错误，科学技术不是历史变革中的唯一决定性力量。科学技术是间接的生产力，不是自主性力量，自主性力量只能是运用科技的劳动者，D选项错误。因此，本题正确答案为AC选项。",
+    "references": [
+      {
+        "id": "politics-2009-19-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 19 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-20",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 20
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "华罗庚生前曾说：“我们最好把自己的生命看作是前人生命的延续，是现在人类共同的生命的一部分，同时也是后人生命的开端。如此延续下去，科学就会一天比一天更灿烂，社会就会一天比一天更美好。”这段话对我们如何实现人的个人价值的教益是（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "个人价值的实现与社会价值的实现是统一的"
+            },
+            {
+              "id": "B",
+              "content": "个人价值的实现是一个历史过程"
+            },
+            {
+              "id": "C",
+              "content": "个人价值的实现是社会价值实现的归宿"
+            },
+            {
+              "id": "D",
+              "content": "个人价值的实现和个人生命的长短相一致"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】ABC\n【解析】华罗庚这句话的意思是：个人的发展是社会发展历史长河中的一个环节和链条，个人只有融入社会才能实现个人价值，同时，个人社会价值的实现又推动了社会的发展。所以，可以推出正确答案是A选项“个人价值的实现与社会价值的实现是统一的”和B选项“个人价值的实现是一个历史过程”。\n社会价值体现为个人为社会的责任和贡献，个人价值体现为社会对个人的尊重和满足，个人对社会的责任和贡献推动了社会的发展，而社会发展的最终目的和归宿，是为了每个人的全面而自由的发展，即个人需要的满足，也就是个人价值的实现。所以，个人价值的实现是社会价值实现的归宿，这里的归宿是最终目的的意思，因而C选项正确。D选项“个人价值的实现和个人生命的长短相一致”明显错误，应排除。因此，本题的正确答案是ABC选项。",
+    "references": [
+      {
+        "id": "politics-2009-20-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 20 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-21",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 21
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "“信用制度加速了生产力的物质上的发展和世界市场的形成；使这二者作为新生产形式的物质基础发展到一定的高度，是资本主义生产方式的历史使命。同时信用制度加速了这种矛盾的爆发，即危机，因而加强了旧生产方式的解体的各种因素。”马克思的这一论述表明，资本主义信用制度（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "已成为资本主义经济危机爆发的深层原因"
+            },
+            {
+              "id": "B",
+              "content": "促进了建立社会主义生产方式的物质基础的形成"
+            },
+            {
+              "id": "C",
+              "content": "加速了资本主义生产方式内部矛盾发展和解体要素的形成"
+            },
+            {
+              "id": "D",
+              "content": "推动商品经济的发展，又加深了商品经济运行中的矛盾"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】BCD\n【解析】信用制度加速了生产力的物质上的发展和世界市场的形成，由此推动了商品经济的发展并且为社会主义生产方式的建立奠定了物质基础，同时信用制度加速了经济危机的爆发，加强了旧生产方式解体的各种因素，但信用制度不是资本主义经济危机爆发的深层原因。因此，本题正确答案是BCD选项。",
+    "references": [
+      {
+        "id": "politics-2009-21-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 21 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-22",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 22
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "劳动力是任何社会生产的基本要素，在特定的社会发展阶段和特定的历史条件下，劳动力作为一种特殊商品，其价值的构成包括（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "维持劳动者自身生存所必需的生活资料的价值"
+            },
+            {
+              "id": "B",
+              "content": "劳动者在必要时间内创造的价值"
+            },
+            {
+              "id": "C",
+              "content": "劳动者繁育后代所必须的生活资料的价值"
+            },
+            {
+              "id": "D",
+              "content": "培养和训练劳动者所需要的费用"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ACD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】ACD\n【解析】劳动力价值包括三个部分：一是维持劳动者自身生存所必需的生活资料的价值，用于生产其劳动力；二是劳动者繁育后代所必需的生活资料的价值，用于延续劳动力的供给；三是劳动者为掌握一定的文化知识和生产技术而接受教育和训练所支出的费用，用于提供适合资本主义生产所需要的劳动力。B选项是劳动力商品的价值是在什么时间创造出来的，不是其价值构成。因此，本题正确答案是ACD选项。",
+    "references": [
+      {
+        "id": "politics-2009-22-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 22 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-23",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 23
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "党的十七届三中全会通过的《中共中央关于推进农村改革发展若干重大问题的决定》指出：“建立健全土地承包经营权流转，按照依法自愿有偿原则，允许农民以转包、出租、互换、转让、股份合作等形式流转土地承包经营权，发展多种形式的适度规模经营。” 上述决定有利于（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "调整农村土地所有制结构"
+            },
+            {
+              "id": "B",
+              "content": "完善土地承包经营权权能"
+            },
+            {
+              "id": "C",
+              "content": "进一步完善生产要素市场"
+            },
+            {
+              "id": "D",
+              "content": "促进土地资源的优化配置"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】BCD\n【解析】由材料可以看出允许农民以转包、出租、互换、转让、股份合作等形式流转土地承包经营权，完善了土地承包经营权权能的同时完善了土地市场，促进了土地资源的优化配置，但土地的所有制结构并没有改变，因此，本题正确答案是BCD选项。",
+    "references": [
+      {
+        "id": "politics-2009-23-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 23 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-24",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 24
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "合理的收入分配制度是社会公平的重要体现。在构建社会主义和谐社会过程中初次分配和再分配都要处理好效率和公平的关系，再分配更加注重公平，逐步提高居民收入在国民收入分配中的比重，提高劳动报酬在初次分配中的比重。这表明处理效率与公平的关系，就要（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "把效率和公平相互之间的矛盾协调统一起来"
+            },
+            {
+              "id": "B",
+              "content": "充分发挥市场机制对收入分配的调节作用"
+            },
+            {
+              "id": "C",
+              "content": "改革现有的收入分配制度，规范收入分配秩序"
+            },
+            {
+              "id": "D",
+              "content": "合理调节国民收入分配格局，加大收入分配调节力度"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】ABCD\n【解析】在构建社会主义和谐社会过程中要改革现有的收入分配制度，规范收入分配秩序，合理调节国民收入分配格局，加大收入分配调节力度，把效率和公平相互之间的矛盾协调统一起来，充分发挥市场机制对收入分配的调节作用，因此，本题正确答案是ABCD选项。",
+    "references": [
+      {
+        "id": "politics-2009-24-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 24 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-25",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 25
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "1921年中国共产党的成立，是中国革命历史上划时代的里程碑，中国革命从此焕然一新。从此中国革命有了（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "正确的革命道路"
+            },
+            {
+              "id": "B",
+              "content": "科学的指导思想"
+            },
+            {
+              "id": "C",
+              "content": "坚强的领导力量"
+            },
+            {
+              "id": "D",
+              "content": "崭新的奋斗目标"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】BCD\n【解析】中国共产党的成立，是近代中国革命历史上划时代的里程碑。自从有了中国共产党，灾难深重的中国人民有了可以信赖的组织者和领导者，中国革命有了坚强的领导力量。中国共产党的成立，使中国革命有了科学的指导思想。中国共产党在成立之时虽然在中国政治舞台上比较弱小，但拥有马克思主义这个最先进的思想武器。党所提出的纲领和奋斗目标，代表着中国社会发展的正确方向，代表着中国无产阶级和其他广大劳动人民的根本利益。因此，中国共产党从诞生时起，就充满着生机和活力，预示着中国的光明和希望，中国革命的面目从此焕然一新。但中国共产党的成立，并不意味着中国革命找到了一条正确的革命道路。在领导中国革命的过程中，以毛泽东为代表的中国共产党人，经过艰辛探索，把马克思主义的普遍原理与中国革命的具体实践相结合，找到了一条适合中国国情的以农村包围城市，武装夺取政权的革命道路。因此，本题正确答案是BCD选项。",
+    "references": [
+      {
+        "id": "politics-2009-25-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 25 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-26",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 26
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "新民主主义的文化，是民族的科学的大众的文化。其中“民族的”是指（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "反对外来的资本主义文化"
+            },
+            {
+              "id": "B",
+              "content": "反对帝国主义压迫，主张中华民族的尊严和独立"
+            },
+            {
+              "id": "C",
+              "content": "在形式和内容上有中国作风和中国气派"
+            },
+            {
+              "id": "D",
+              "content": "为全民族90%以上的工农大众服务"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】BC\n【解析】新民主主义的文化，就是无产阶级领导的人民大众的反帝反封建的文化，即民族的科学的大众的文化。所谓民族的文化，就是反对帝国主义的奴化思想，主张中华民族的尊严与独立。这种文化带有中华民族的特性，在形式和内容上有“中国作风和中国气派”，同本民族的历史、环境、语言、心理、风俗、习惯相适应。它同一切别的民族的社会主义文化相联合，建立互相吸引和互相发展的关系，共同形成世界的新文化，但决不能和任何别的民族的帝国主义反动文化相联合。这种文化决不排斥外国的进步文化，而是注意吸收外国的进步文化作为自己文化食粮的原料，但必须去其糟粕、取其精华，决不能生吞活剥地、毫无批判地吸收，更不能搞所谓的“全盘西化”。因此，本题正确答案是BC选项。",
+    "references": [
+      {
+        "id": "politics-2009-26-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 26 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-27",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 27
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "在民主革命和社会主义革命的关系问题上，中国共产党内曾经出现过不同的观点和主张，其中错误的有（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "“毕其功于一役”"
+            },
+            {
+              "id": "B",
+              "content": "二次革命论"
+            },
+            {
+              "id": "C",
+              "content": "“无间断革命”"
+            },
+            {
+              "id": "D",
+              "content": "中国革命分“两步走”"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】ABC\n【解析】中国共产党领导的中国革命，包括新民主主义革命和社会主义革命。毛泽东指出，中国革命必须分“两步走”，“第一步，改变这个殖民地、半殖民地、半封建的社会形态，使之变成一个独立的民主主义社会。第二步，使革命向前发展，建立一个社会主义社会。”只有认清新民主主义革命和社会主义革命的区别，又认清两者的联系，才能正确地领导中国革命。新民主主义革命和社会主义革命是性质不同的两个阶段，只有完成前一个阶段的革命任务，才能进行下一阶段的革命，不能“毕其功于一役”，搞所谓“无间断”的革命，混淆两个革命的界限，就会犯“左”倾错误；割裂两个革命之间的衔接，中间横插一个资本主义社会，即所谓“二次革命论”，就会犯右倾错误。新民主主义革命和社会主义革命又是紧密衔接的两个阶段，中国革命将经过新民主主义走向社会主义，而不经过资本主义阶段。民主主义革命是社会主义革命的必要准备，社会主义革命是民主主义革命的必然趋势。因此，本题的正确答案是ABC选项。",
+    "references": [
+      {
+        "id": "politics-2009-27-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 27 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-28",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 28
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "20世纪50年代中期，社会主义改造基本完成，标志着（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "社会主义制度在我国已经确立"
+            },
+            {
+              "id": "B",
+              "content": "我国进入了社会主义初级阶段"
+            },
+            {
+              "id": "C",
+              "content": "我国步入了社会主义改革时期"
+            },
+            {
+              "id": "D",
+              "content": "我国实现了新民主主义向社会主义过渡"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】ABD\n【解析】20世纪50年代中国进行的生产资料所有制的社会主义改造取得了伟大的历史性胜利，中国社会的经济结构发生了根本的变化，社会主义全民所有制和集体所有制经济在国民经济中占了绝对优势，成为中国的经济基础。社会主义改造的胜利，解放了被束缚的社会生产力，促进了社会生产力的发展，伴随着社会经济结构的变化，中国社会的阶级关系也发生了根本变化，广大劳动人民从此摆脱了受剥削的境遇，成为掌握国家生产资料的主人，实现了真正的当家作主。因此，社会主义改造的基本完成，标志着我国完成了新民主主义向社会主于的过渡，标志着社会主义制度在中国的确立，标志着我国已经进入了社会主义初级阶段。因此，本题的正确答案是ABD选项。",
+    "references": [
+      {
+        "id": "politics-2009-28-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 28 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-29",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 29
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "我们所要建设的社会主义和谐社会，应该是民主法制、公平主义、诚信友爱、充满活力、安定有序，人与自然和谐相处的社会，其中“诚信友爱”的内涵包括（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "全社会管理完善，秩序良好"
+            },
+            {
+              "id": "B",
+              "content": "全社会互帮互助，诚实守信"
+            },
+            {
+              "id": "C",
+              "content": "全体人民生活富裕，安居乐业"
+            },
+            {
+              "id": "D",
+              "content": "全体人民平等友爱，融洽相处"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】BD\n【解析】2005年2月19日，胡锦涛指出我们所要建设的社会主义和谐社会，应该是民主法治、公平正义、诚信友爱、充满活力、安定有序、人与自然和谐相处的社会。民主法治，就是社会主义民主得到充分发扬，依法治国基本方略得到切实落实，各方面积极因素得到广泛调动。公平正义，就是社会各方面的利益关系得到妥善协调，人民内部矛盾和其他社会矛盾得到正确处理，社会公平和正义得到切实维护和实现。诚信友爱，就是全社会互帮互助、诚实守信，全体人民平等友爱、融洽相处。充满活力，就是能够使一切有利于社会进步的创造愿望得到尊重，创造活动得到支持，创造才能得到发挥，创造成果得到肯定。安定有序，就是社会组织机制健全，社会管理完善，社会秩序良好，人民群众安居乐业，社会保持安定团结。人与自然和谐相处，就是生产发展，生活富裕，生态良好。因此，本题正确答案是BD选项。",
+    "references": [
+      {
+        "id": "politics-2009-29-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 29 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-30",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 30
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "基层群众自治制度是我国政治制度体系中的重要组成部分，其主要内容有（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "农村村民委员会"
+            },
+            {
+              "id": "B",
+              "content": "城市居民委员会"
+            },
+            {
+              "id": "C",
+              "content": "企业职工代表大会"
+            },
+            {
+              "id": "D",
+              "content": "妇女联合会"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】ABC\n【解析】党的十七大首次把坚持基层群众自治制度纳入中国特色社会主义民主政治制度的基本范畴,明确指出：“人民依法直接行使民主权利，管理基层公共事务和公共事业，实行自我管理、自我服务、自我教育、自我监督，对干部实行民主监督，是人民当家作主最有效、最广泛的途径，必须作为发展社会主义民主政治的基础性工程重点推进。”目前，中国已经建立了以农村村民委员会、城市居民委员会和企业职工代表大会为主要内容的基层民主自治体系。因此，本题正确答案是ABC选项。",
+    "references": [
+      {
+        "id": "politics-2009-30-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 30 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-31",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 31
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "2008年发生了汶川大地震，中国政府做了各种努力，84017人被抢救出来，140万被解救，430万被救治，1万伤员转到20个城市地区，被375所医院及时救治，这个事实表现了（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "我国社会主义制度珍爱生命，保护人民的性质"
+            },
+            {
+              "id": "B",
+              "content": "中华民族关爱生命，崇尚理性的民族品格"
+            },
+            {
+              "id": "C",
+              "content": "党和政府为人民服务的根本宗旨"
+            },
+            {
+              "id": "D",
+              "content": "社会主义核心价值体系建设的显著成效"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】ABCD\n【解析】2008年发生了汶川大地震，中国政府做了各种努力，取得了抗震救灾斗争的重大胜利。2008年10月8日，全国抗震救灾总结表彰大会召开。胡锦涛指出，抗震救灾斗争重大胜利，展现了全心全意为人民服务的中国共产党和中国社会主义国家政权的伟大力量。伟大抗震救灾精神，集中体现和进一步发展了爱国主义、集体主义、社会主义精神，集中体现和进一步发展了我们党和军队的光荣传统和优良作用，集中体现和进一步发展了中华民族的伟大民族精神和当代中国人民的时代精神，是党和人民极为宝贵的精神财富。这说明我国社会主义核心价值体系建设取得显著成效。同时，胡锦涛说，在同特大地震灾害的艰苦搏斗中，我们的党、我们的军队、我们的人民坚持以人为本、尊重科学，充分展现了中华民族关爱生命、崇尚理性的民族品格。人的生命高于一切、先于一切、重于一切。在抗震救灾的全过程中，我们和时间赛跑、同死神抗争，充分体现了我国社会主义制度珍爱生命、保护人民的本质。因此，本题正确答案是ABCD选项。",
+    "references": [
+      {
+        "id": "politics-2009-31-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 31 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-32",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 32
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "2008年6月20号，胡锦涛在《人民日报》社视察工作，在线与网民进行了交流，最近有很多的政府官员，利用网上跟百姓沟通，这种网络表达体现了（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "公民政治参与的新途径"
+            },
+            {
+              "id": "B",
+              "content": "反腐倡廉的新通道"
+            },
+            {
+              "id": "C",
+              "content": "民主政治体制的新形势"
+            },
+            {
+              "id": "D",
+              "content": "密切干群关系的新方式"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】ABCD",
+    "references": [
+      {
+        "id": "politics-2009-32-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 32 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-33",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 33
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "8月22号成功举办完奥运会，彰显了我国和世界共同进步而遵守的梦想，奥运理念是（ ）"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "平安奥运"
+            },
+            {
+              "id": "B",
+              "content": "绿色奥运"
+            },
+            {
+              "id": "C",
+              "content": "科技奥运"
+            },
+            {
+              "id": "D",
+              "content": "人文奥运"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【答案】BCD\n三、分析题：34～38小题，每小题10分，共50分。要求结合所学知识分析材料并回答问题。将答案写在答题纸指定位置上。",
+    "references": [
+      {
+        "id": "politics-2009-33-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 33 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-34",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 34
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "结合材料回答问题\n\n华佗是我国东汉名医。一次，府吏倪寻和李延俩人均头痛发热。一同去请华佗诊治，华佗经过仔细的望色、诊脉，开出两付不同的处方。给倪寻开的是泻药，给李延开的是解表发散药。二人不解：我俩患的是同一症状，为何开的药方却不同呢？是不是华佗弄错了？于是，他们向华佗请教。华佗解释道：倪寻的病是由于饮食过多引起的，病在内，应当服泻药，将积滞泻去，病就好了。李延的病是受凉感冒引起的，病在外，应当吃解表药，风寒之邪随汗而去，头痛也就好了。你们病症相似，但病因相异，所以治之宜殊。二人拜服，回家后各自将药熬好服下，很快都痊愈了。\n\n中医是我国宝贵的医学遗产，强调辩证施治。华佗对症下药治头痛发热的故事含蕴丰富的辩证法思想。\n\n（1）指出其中所涉及的唯物辩证法基本范畴并分析其内涵。（6分）\n\n（2）这个故事对我们理解“具体问题具体分析”有何启示？（4分）"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n（1）①材料体现了现象和本质的辩证关系。现象是事物的外部联系和表面特征，是事物本质的表现。本质是事物的根本性质，是事物内在的、稳定的、必然的联系。现象与本质的辩证关系即现象与本质既对立又统一，两者的对立表现在：现象可以为人的感觉器官所感知，本质必须借助人的思维才能认识。二者的同一表现在他们互相依存，现象表现本质，本质决定现象。在本题中，两个病患的症状表现的基本相似为现象，但是病因不同才是事物的本质，华佗对症下药正是透过了现象看到事物的本质。\n②材料体现了联系的普遍性，联系既是客观的，又是普遍的，在本题中华佗看到了病症和病因的联系，成功地寻找到治疗的最佳方法。\n③材料体现矛盾的特殊性原理。矛盾的特殊性是指具体事物在其运动中的矛盾及每一矛盾的各个方面都有其特点。这就要求我们具体问题具体分析，材料中虽然二人症状相同但根本病因是不同的，华佗正确认识到了病原的根本并做到了对症下药。正是正确的认识到了问题。华佗为不同的人开不同的药正是具体分析了他们的不同问题，充分运用了矛盾特殊性的方法论，即具体问题具体分析。\n④材料体现了原因和结果的关系，原因和结果的关系就是引起和被引起的关系，在本题中，州官倪寻因为饮食过多引起头疼发烧，州官李延因为受凉感冒引起头疼发烧，而华佗正是因为两者的不同病因，所以采取不同的治疗方法，并取得良好的治疗效果。\n（2）具体问题具体分析是马克思主义的活的灵魂。对我们正确认识世界和改造世界具有重要的方法论意义。\n①具体问题具体分析是人们正确认识事物的基础——世界上的事物之所以千差万别,就在于它们各有其特殊矛盾,这种特殊矛盾规定了一事物区别于他事物的特殊本质。只有从实际出发，具体分析矛盾的特殊性，才有可能区分事物，认识事物发展的特殊规律。\n②具体问题具体分析是正确解决矛盾的关键——不同质的矛盾，只有用不同质的方法才能解决，只有对具体情况进行分析，把握事物矛盾的特殊性，才能找到解决矛盾的正确方法。\n③做到具体问题具体分析，就要注意研究事物的特点、本质以及该事物存在的具体条件。不同事物具有不同的特点，同一事物在不同的条件下表现出不同的特点。只有研究这些特点，才能把不同的事物区分开。\n④做到具体问题具体分析，要求在运动中把握事物的矛盾。一切事物都在变化发展，同一事物的矛盾在不同的发展阶段表现出不同的特点。只有在运动中把握事物，才能做到主观与客观的具体的历史的统一。\n综上，只有做到对症下药，才能药到病除，只有做到具体问题具体分析，才能找到正确认识问题和解决问题的方法。在以后的工作、学习和生活中，我们要一切从实际出发，针对不同的情况采取不同的方法和步骤，真正做到具体问题具体分析。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2009-34-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 34 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-35",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 35
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "阅读下列材料\n\n\n\n材料1\n\n\n\n我国2007年4月－2008年11月CPI及PPI增长趋势图"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2009/cpi-ppi.png",
+          "alt": "2009 年政治第 35 题原图 1"
+        },
+        {
+          "type": "markdown",
+          "content": "注：CPI（消费价格指数）是反映一定时期内城乡居民家庭购买的生活消费品的价格和服务项目价格变动趋势和程度的相对数，一般认为CPI 的增幅大于3％时，就存在通货膨胀的压力。PPI（生产价格指数）是衡量工业企业产品价格变动趋势和变动程度的指标。\n\n\n\n资料来源：国家统计局公布数据\n\n\n\n材料2\n\n\n\n我国经济自2003年进入新一轮上升期，经济增长速度从2003年的10%一路上涨，2006年突破11%，并于2007达到11.9%。然而经济偏快增长也带来一系列影响经济社会可持续发展的重大问题，经济增长有可能由偏快转为过热。2007年12月初召开的中央经济工作会议确定的宏观调控任务是：“防止经济增长由偏快转为过热，防止价格由结构性上涨演变为明显通货膨胀”。\n\n\n\n2008年随着国际经济金融危机的不断加深，国内许多外向型出口企业经营出现困难，出口持续出现下滑势头。上半年经济增长开始放缓，GDP同比增长10.4%，比去年同期回落1.8%，上半年居民消费价格水平上涨7.9%，这表明“防过热”已见效，但物价涨幅较高 仍未得到有效控制。2008年7月25日召开的中央政治局会议明确了下半年经济工作的任务：把保持经济平稳较快发展，控制物价过快上涨放在突出的位置，即“一保一控”。财政部等部门宣布自2008年8月1日起提高部分出口商品的退税率，央行8月初调整了商业银行信贷规模，9月16日起又下调了人民币贷款基准利率和中小金融机构人民币存款准备金率，以缓解中小企业融资难、担保难以及流动资金短缺等问题。\n\n\n\n2008年前三季度，我国经济增速同比回落了2.3个百分点，经济增长五年多首次低于10%，随着国际经济金融危机对我国实体经济影响日益显现，国内经济的下行风险逐步加大，中国已经从持续升温转入降温状态。11月9日国务院宣布实行积极的财政政策和货币政策，特别是拉动内需十项新举措的公布。释放出“保增长”的强烈信号，四万亿的投资将对经济产生最直接的拉动。十二月中央经济工作会议进一步明确指出必须把保持经济平稳较快发展作为明年经济工作的首要任务。要着力在保增长上下功夫，把扩大内需作为保增长的根本途径，把加快发展方式转变和结构调整作为保增长的主攻方向。把深化重点领域和关键环节改革 ，提高对外开放水平作为保增长的强大动力，把改善民生作为保增长的出发点和落脚点。\n\n\n\n资料来源：财政部网站、新浪财经等\n\n\n\n问题：\n\n\n\n（1）CPI与PPI的走势及其变化反映我国经济运行出现了什么问题？结合材料分析导致这些变化的主要原因。(4分)\n\n\n\n（2）结合材料分析我国政府根据国内外经济形势的变化，运用财政政策和货币政策来实施宏观调控。(6分)"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n（1）从材料中我们可以看出，从07年6月以来，一直到2008年上半年，我国经济发展中的主要问题是CPI和PPI都呈现持续上升状态，这是整个经济发展状态呈现出偏快甚至过热的表现。而到了2008年下半年以来，受全球金融危机的影响，产业结构不合理、内需不足等内部经济发展问题日益暴露，导致经济增速出现下滑，CPI和PPI均呈现下降趋势。\n出现CPI和PPI先上升后下降的主要原因有：\n①由于能源、食品、住房等价格上扬带动了我国物价从07年6月到08年上半年的结构性上涨。\n②CPI指数从2007年4月一直保持增长势头，给经济发展造成较大的通货膨胀的压力。我国政府因此连续出台了各项宏观调控措施如提高利率、存款准备金率等在经济调控中取得了很好的效果。08年下半年以来，物价消费指数得到控制。\n③受全球性金融危机逐步蔓延的影响，对我国实体经济，尤其是对出口造成了严重影响。\n④而我国产业结构不合理，发展不均衡，国内需求不足等内部原因也是经济下滑的重要原因。综合表现为CPI和PPI均呈现下降趋势。\n（2）财政政策：通过财政支出与税收政策来调节总需求。货币政策：就是中央银行通过调整货币供给来调整总需求。由信贷政策、利率等政策组成。如利率，银行准备金率，公开市场业务等。货币政策的基本目标是稳定币值和发展经济。根据材料，目前我国应该采取积极的财政政策和适度宽松货币政策。\n①积极的财政政策：\n一是扩大政府公共投资，大力促进消费需求。二是推进税费改革，实行结构性减税，减轻企业和居民负担。三是增加财政补助规模，提高低收入群体收入。四是进一步优化财政支出结构，保障和改善民生。五是大力支持科技创新和节能减排，推动经济结构调整和发展方式转变。同时，加强基础设施建设，支持有利于增强经济发展后劲的城乡基础设施建设。\n②适度宽松的货币政策：\n国家运用货币政策调节经济，其中心是调节货币供应量。当前我国应采取适度宽松的货币政策，增加货币供应量，降低利率，刺激投资和消费，促进经济增长；降低中央银行再贴现率(指商业银行用票据向中央银行办理贴现的贴现率)；降低商业银行法定存款准备金率，从而影响货币供应的扩张；推行中央银行买进债券放出货币，从而增加货币供应量，刺激总需求。同时，我们还要积极为中小企业提供贷款，降低房贷门槛，为国家大量的投资项目提供贷款。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2009-35-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 35 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-36",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 36
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "材料1\n\n矛盾是普遍存在的，不过按事物的性质不同，矛盾的性质也就不同。\n\n社会主义社会的矛盾同旧社会的矛盾，例如同资本主义社会的矛盾，是根本不相同的。资本主义社会的矛盾表现为剧烈的对抗和冲突，表现为剧烈的阶级斗争，那种矛盾不可能由资本主义制度本身来解决，而只有社会主义革命才能够加以解决。社会主义社会的矛盾是另一回事，恰恰相反，它不是对抗性的矛盾，它可以经过社会主义制度本身，不断地得到解决。\n\n在社会主义社会中，基本的矛盾仍然是生产关系和生产力之间的矛盾，上层建筑和经济基础之间的矛盾。不过社会主义社会的这些矛盾，同旧社会的生产关系和生产力的矛盾、上层建筑和经济基础的矛盾，具有根本不同的性质和情况罢了。\n\n社会主义生产关系已经建立起来，它是和生产力的发展相适应的；但是，它又还很不完善，这些不完善的方面和生产力的发展又是相矛盾的。除了生产关系和生产力发展的这种又相适应又相矛盾的情况以外，还有上层建筑和经济基础的又相适应又相矛盾的情况。\n\n——1957年2月27《正确处理人民内部矛盾》\n\n材料2\n\n社会主义社会的基本矛盾和目前时期的主要矛盾。关于基本矛盾，我想现在还是按照毛泽东同志在《关于正确处理人民内部矛盾的问题》一文中的提法比较好。毛泽东同志说：“在社会主义社会中，基本的矛盾仍然是生产关系和生产力之间的矛盾，上层建筑和经济基础之间的矛盾。”他在这里说了很长的一段话，现在不重复。当然，指出这些基本矛盾，并不就完全解决了问题，还需要就此作深入的具体的研究。但是从二十多年的实践看来，这个提法比其他的一些提法妥当。至于什么是目前时期的主要矛盾，也就是目前时期全党和全国人民所必须解决的主要问题或中心任务，由于三中全会决定把工作重点转移到社会主义现代化建设方面来，实际上已经解决了。我们的生产力发展水平很低，远远不能满足人民和国家的需要，这就是我们目前时期的主要矛盾，解决这个主要矛盾就是我们的中心任务。\n\n——1979年3月30《坚持四项基本原则》\n\n结合材料回答问题：\n\n（1）毛泽东提出社会主义社会基本矛盾的历史背景及这一理论的重大意义（6分）\n\n（2）邓小平关于社会主义基本矛盾“深入的具体的研究”所取得的理论成果主要有哪些？（4分）"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n（1）①背景：\n第一，1949年我们党领导中国人民，已经完成了资产阶级民主革命，并且基本取得了社会主义革命的胜利。\n第二，20世纪50年代中国进行的生产资料所有制的社会主义改造取得了伟大的历史性胜利，标志着社会主义制度基本确立，这就使我国出现了一种全新的社会面貌。\n第三，1956年，中共八大对我国社会主义条件下的主要矛盾和党的中心任务的进行了分析，指出：我们国内的主要矛盾，已经是人民对于建立先进的工业国的要求同落后的农业国的现实之间的矛盾，已经是人民对于经济文化建设迅速发展的需要同当前经济文化不能满足人民需要的状况之间的矛盾。\n第四，关于社会主义社会还存在不存在矛盾，马克思、恩格斯、列宁、斯大林都没有直接明了地回答。直到1952年斯大林才勉强承认，如果搞得不好，社会主义的生产关系和生产力之间也会发生冲突。\n第五，毛泽东在考察苏联的正反两方面历史经验和中国自己的社会主义建设实践经验的基础上，从马克思主义的唯物辩证法关于对立统一规律是宇宙的根本规律这一命题出发，在马克思主义发展史上，第一次系统阐述了社会主义社会的基本矛盾，形成了完整的、科学的社会主义社会基本矛盾学说。1957年2月，毛泽东发表《关于正确处理人民内部矛盾的问题》的重要讲话，提出社会主义社会的基本矛盾学说和社会主义社会两类不同性质的社会矛盾学说。\n②意义：\n第一，毛泽东关于社会主义社会基本矛盾的学说，是对马克思列宁主义的新发展。\n第二，它对社会主义社会基本矛盾及其存在状态、性质、解决途径等的深刻论述，引导人们正确认识和分析社会主义社会客观存在的基本矛盾。\n第三，引导人们在实践中努力探寻正确、有效的方式方法去处理和解决这些矛盾。\n第四，揭示了社会主义社会发展的一般规律，为社会主义改革奠定了哲学基础、提供了理论依据。\n（2）邓小平对社会主义基本矛盾的理论成果：\n第一，随着实践的不断发展，邓小平对社会主义社会基本矛盾状况作了深入具体的分析，实事求是地指出社会主义生产关系和上层建筑的具体实现形式完全有可能与生产力的发展不相适应，是对社会主义基本矛盾理论作出的第一个具有实质性意义的推进。\n第二，邓小平进一步提出把社会主义社会的生产关系和上层建筑区分为基本制度和具体体制，从而对社会主义基本矛盾理论作出了又一重要发展。他认为，社会主义生产关系和上层建筑的基本制度是好的，但它们的具体体制，包括已经形成的经济体制和政治体制已经阻碍了生产力的发展，必须对其进行改革。把社会主义的生产关系和上层建筑区分为基本制度和具体体制之所以非常重要，因为通过这种区分对社会主义社会基本矛盾的状况作出了中肯和科学的分析，极大地深化了对社会主义基本矛盾的认识。\n第三，邓小平提出在坚持社会主义基本制度的前提下以革命性的改革解决生产关系和上层建筑严重束缚生产力发展的矛盾，这是邓小平对社会主义基本矛盾理论的第三项重大贡献。\n邓小平根据马克思和毛泽东关于社会主义基本矛盾的思想，提出了在社会主义制度建立以后，我们建立起来的经济关系和上层建筑在某种历史条件下，也可能产生对生产力的束缚的观点，因而改革生产关系和上层建筑中不适应生产力发展的内容，以更好地推动生产力的发展，是人类社会基本矛盾运动的具体表现。因此，改革是社会主义社会发展的直接动力。邓小平强调：“革命是解放生产力，改革也是解放生产力。邓小平在一开始提出改革的时候就紧密地把它与解决社会主义基本矛盾联系在一起，极为明确地提出了改革是解决社会主义基本矛盾的根本方法和途径的理论。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2009-36-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 36 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-37",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 37
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "材料1\n\n从1978年到2007年，我国国内生产总值由3645亿元增长到24.95万亿元，平均实际增长9.8%，是同期世界经济平均增长率的3倍多，我国经济总量上升为世界第四。\n\n从1978年到2007年，我国进出口总额从206亿美元提高到21737亿美元，跃居世界第三位。\n\n外汇储备从长期没有达到10亿美元，提高到2007年的1.5万亿美元左右，成为世界上拥有外汇储备最多的国家。\n\n从1978年到2007年，全国城镇居民人均可支配收入由343元增加到13786元，实际增长6.5倍。农民人均纯收入则由134元增加到4140元，实际增长6.3倍；农村贫困人口从2.5亿减少到1400多万。\n\n——摘自胡锦涛在纪念十一届三中全会30周年大会上的讲话\n\n材料2\n\n改革开放以来我们取得一切的成绩和进步的根本原因，归结起来就是：开辟了中国特色社会主义道路，形成了中国特色社会主义理论体系。高举中国特色社会主义伟大旗帜，最根本的是要坚持中国特色社会主义道路和中国特色社会主义理论体系。\n\n——摘自中共十七大报告\n\n回答问题：\n\n（1）改革开放30年来，我国经济体制进行了哪些改革创新才带来了上述变化（5分）\n\n（2）简述中国特色社会主义理论体系的组成部分及其所要回答的基本问题（5分）"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n（1）中国经济体制转轨是伴随着对旧体制的改革而展开的。因此，中国经济体制的转轨道路实际上与中国经济体制的改革道路是一致的。党的十六届三中全会作出的《中共中央关于完善社会主义市场经济体制若干问题的决定》是进一步深化经济体制改革，促进经济和社会全面发展的纲领性文件，将为我们全面建设小康社会提供强有力的体制保证，其重大突破和创新将对今后一系列改革的推动具有重要的指导意义。\n①提出大力发展混合所有制经济，实现投资主体多元化，使股份制成为公有制的主要实现形式。\n②提出允许非公有资本进入法律法规未禁入的基础设施、公用事业及其他行业和领域。这种对非公有资本非禁即入的提法，写在党的文件里面还是第一次。这一政策的实施，将使很多行业加快对非公有制企业的开放，通过吸收民间资金和非公企业进入，对加快我国基础设施、公用事业的建设将起到积极的促进作用。\n③提出建立现代企业制度和现代产权制度。建立现代企业制度，是发展社会化大生产和市场经济的必然要求，是我国国有企业改革的方向。建立健全归属清晰、权责明确、保护严格、流转顺畅的现代产权制度，是对产权清晰、权责明确、政企分开、管理科学的现代企业制度的重大创新和突破，是构建现代企业制度的重要基础。\n④提出大力发展资本和其他要素市场。从提出建立统一的市场体系到提出建立现代市场体系，这是经济改革深化的必然结果。\n⑤提出要形成以道德为支撑、产权为基础、法律为保障的社会信用制度。市场经济既是法治经济，又是信用经济，在严格法律制度的制约下，市场主体必须讲信用，这样才能做到公平竞争，等价交换，那些低成本、高质量的产品才能有市场，企业才能有高效益。\n（2）中国特色社会主义理论体系的组成部分包括邓小平理论、“三个代表”重要思想和科学发展观。\n①邓小平理论回答的基本问题是“什么是社会主义、怎样建设社会主义”的这个根本问题，这个问题就是建设中国特色社会主义首要的基本理论问题。\n②“三个代表”重要思想回答的基本问题是“建设什么样的党、怎样建设党的问题”。 “三个代表”重要思想，在邓小平理论的基础上，进一步回答了什么是社会主义、怎样建设社会主义的问题，创造性地回答了建设什么样的党、怎样建设党的问题，集中起来就是深化了对中国特色社会主义的认识。\n③科学发展观回答的基本问题是“实现什么样的发展、怎样发展的问题”，赋予马克思主义关于发展的理论以新的时代内涵和实践要求，进一步丰富了中国特色社会主义理论，是与时俱进的马克思主义发展观。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2009-37-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 37 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2009-38",
+    "exam": {
+      "subject": "politics",
+      "paper": "2009 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2009,
+      "question_number": 38
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "本题为选做题，请在Ⅰ、Ⅱ两道试题中选取其中一道作答，若两题都回答，只按第Ⅰ道试题的成绩记入总分。\n\n选做题Ⅰ：\n\n材料1\n\n如果美国不援助欧洲，它们在经济、政治和社会关系各方面都将有窒息之虞，美国这次“援欧”不同与以往，不是向个别国家提供零星援助。我们的政策不是反对任何国家，任何主义，而是反对饥饿，贫穷，悲惨，混乱。我们的任务是唤起合理经济的再生，促进政治社会的结构容纳自由制度存在。任何企图阻碍别国复兴的政府都不会得到我们的帮助。任何政府、党派为图政治私利或其他打算，不惜延续人类痛苦的，必会遭到美国的反对。\n\n摘编自马歇尔在哈佛大学的演讲（1947年6月5日）\n\n材料2\n\n2002年1月，美国国务卿鲍威尔访问尼泊尔，主要讨论反恐合作问题，此后，美国每年向尼泊尔提供4000万美元的“经济援助”。2003年11月3日美国国会批准了向伊拉克和阿富汗提供875亿美元的军事行动及重建援助的拨款法案。西方把这些经济援助和重建计划成为“新马歇尔计划”。\n\n伊拉克已探明拥有1100亿桶的石油储藏，远景储量达2200亿桶，开采成本每桶仅3-4美元。2003年12月，美国国防部公布了伊拉克重建项目中总价值达186亿美元的26个重大工程合同，同时以维护美国的“基本安全利益”为由，决定剥夺包括德国、法国、俄罗斯、加拿大等在内的100多个曾经反对美国发动伊拉克战争以及拒绝向伊拉克派兵的国家参与上述合同的竞标资格。首批约9亿美元的伊拉克重建合同均在暗盘交易下完成，中标的是清一色的美国公司，而这些公司无不与美国政府有着紧密的联系。\n\n摘编自人民网\n\n材料3\n\n法国前情报员达尼埃尔.雷米在其所著《谁欲杀死法兰西》一书中认为美国已经发动了一场看不见的“经济战争”，旨在征服欧洲。1995年至1999年间，美国每年立案的反倾销和反补贴调查中，有1/4是针对欧盟的。德国和法国不赞成美国对伊拉克动武，惹怒了美国，美前国防部长拉姆斯菲尔德抨击两国“有问题”；时任美国总统国家安全事务助理的赖斯，把包括法国与德国在内的反战政府比作是二战前法国队纳粹德国的“姑息主义”，引起德法等国不满，美前国务卿基辛格认为，在伊拉克问题上的分歧，已经在大西洋联盟中产生了自他50年前成立以来最为严重的危机。\n\n摘编自中国网\n\n结合材料回答问题：\n\n（1）结合材料一、二比较“马歇尔计划”和“新马歇尔计划”的异同（5分）\n\n（2）结合材料一、三，剖析近些年来美、欧在处理国际事务中，显现的分歧和原因（5分）"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n（1）差异：\n①两者提出的背景不同，马歇尔计划是在二战后美国称霸世界的背景下提出的，“新马歇尔计划”则是世界政治格局向多极化方向发展的背景下提出的。\n②两者的目的不同，马歇尔计划是为了帮助其欧洲盟国恢复因世界大战而濒临崩溃的经济体系，并同时抗衡苏联和共产主义势力在欧洲的进一步渗透和扩张。“新马歇尔计划”则是为了控制中东地区，并将重建的包袱甩给欧盟，阻止欧盟走强的步伐。\n③两者的任务不同，马歇尔计划的任务是“唤起合理经济的再生，促进政治社会的结构容纳自由制度存在”，而“新马歇尔计划”的任务是反恐合作。\n④两者援助的对象不同，马歇尔计划主要援助欧洲国家，而“新马歇尔计划”则主要援助伊拉克、阿富汗、尼泊尔等中东和亚洲国家。\n相同点：\n①美国在两者中都居于主导地位。不管是马歇尔计划，还是“新马歇尔”计划，都是由美国发起和主导的。\n②两者的实质一样。马歇尔计划和“新马歇尔计划”实质上都是为了维护美国的霸权，以美国自身的国家利益为基础，以经济援助为手段，使受援国依赖于美国，在国际事务上保持与美国战略的一致性。\n（2）近些年来，美国和欧洲在处理国际事务中显现的分歧不断，主要表现在外交战略、经济贸易和伊拉克问题上的冲突。这标志着欧美矛盾由经贸等方面的一般磨擦上升到战略层面，互为对手一面在扩大，相互碰撞具有一定对抗性。\n欧美分歧由来已久，但分歧的加剧主要是由于双方力量对比消长和国际格局的变化。其主要原因有：\n①力量对比发生了有利于欧洲的变化，欧洲的实力能够与美国相抗衡，欧洲独立意识增强。\n②冷战后，苏联解体，共同敌人消失，欧洲对美防务依赖减少，欧美关系凝聚力下降，双方战略和经济利益分歧凸显。\n③欧美的战略目标迥异，美国在处理国际事务中仍然推行霸权主义，企图重构以美为首的单极世界，而欧洲则期望在国际舞台上与美国平起平坐，不是屈于美国之下。它们之间的深层次矛盾难以调和。\n④由于战略目标不同，欧美对国际形势的分析和对策严重分歧。\n选做题Ⅱ：阅读下列材料：\n材料1\n近年来，越来越多的国家和国际知名人士开始热议“中国贡献”，关于中国在地区和全球事物中发挥重要建设性作用的话语频现于国际社会。\n阿拉伯国家联盟负责政治事务的副秘书长本?哈拉2007年4月14日介绍，在会见中国驻阿联盟全权代表吴恩科大使时说，阿盟高度赞誉中国在解决苏丹达尔富尔问题上发挥的积极作用，中国关于解决该问题的立场是公正积极和平衡的，所发挥的作用是建设性的，有深远的影响力。第一届东盟秘书长、泰国前外长素林2008年1月7日在回答记者提问时表示，中国积极支持东盟组织的发展，同时积极参与解决本地区以及国际事务，中国为提升整个东亚地区自信力做出了很大贡献，中国在东亚地区所做的贡献，对地区发展给予的大力支持以及所发挥的建设性作用让东盟信服。\n摘自《理论热点面对面?2008》\n材料2\n改革开放以来，中国政府和人民高举和平、发展、合作的旗帜，加强与世界各国的联系和交往，积极参与国际事务，在谋求自身发展的同时，以实际行动在世界上发挥着重要建设性作用。中国认真落实联合国千年发展目标，迄今已向120多个国家和区域组织提供了2000多个援助项目，已累计对49个不发达国家免除到期政府债务374笔。中国已签署了300多个国际公约，参加了130多个国际组织，并在军备控制，贸易投资等国际机制中扮演重要角色。有了中国的参与，许多国际热点问题呈现出积极的变化态势。迄今为止，中国共参与了22项联合国维和行动，累计派出维和人员上万人次，现正在执行维和任务的有1900多人。中国自1990年首次参加联合国维和行动以来，累计新建、修复道路7300多公里，桥梁200多座，排除地雷及各类未爆炸物7600多枚，运送人员12万多人次、物资26万多吨，接诊病人3.6万多人次，先后有3名军官和5名士兵在执行维和任务中牺牲。\n摘自《理论热点面对面?2008》\n结合材料回答问题：\n（1）中国在国际事务中的贡献主要表现在哪些方面?（6分）\n（2）中国在当今国际事务中能够做出“中国贡献”的原因何在？（4分）\n【参考答案】\n（1）中国是当今世界重要的政治力量，中国不仅是地区性的也是具有全球性影响的大国，在国际事务中发挥了重要的作用。具体表现在：\n①在外交上，中国始终坚持和平共处五项基本原则，积极调整和改善与美、俄等大国关系，发展与周边国家的外交关系，协调地区冲突。实践证明，和平共处五项原则成为国际社会普遍接受的解决争端的重要原则。在多极化进程中，中国是推动世界政治格局多极化进程和反对霸权主义和强权政治的重要力量，为维护世界和平和促进世界共同发展做出了重要贡献。\n②在经济上，中国积极推动南南合作，加强发展中国家之间的交流与合作。\n③推动建设和谐世界的理念与外交实践，在外交理念上以一种包容精神尊重各国不同的社会制度和发展模式，支持和促进广大发展中国家加快发展，努力减少和消除贫困。\n（2）就中国在国际社会中所作出的贡献而言，至少包括两层含义：一是坚持自己的原则立场，致力于解决现有的矛盾冲突和各类争端，合理、规范地运用国际社会公认的制度、规则来发展自己、保护自己，为自身发展创造良好的国际环境；二是着眼长远，提升国际认同，积极参与国际各种规则的制订，主动承担相应的国际义务，以负责任的大国身份参与改革和完善现行国际制度和各种运行机制的工作，推动地区和全球的和平、合作与发展，推动构建和谐世界。\n①中国之所以能够在国际社会中作出贡献，是基于我们和平发展的宝贵经验。改革开放30年来，我国已经胜利实现了现代化建设“三步走”战略目标的第一步和第二步，进入了全面建设小康社会、加快推进社会主义现代化新的发展阶段。在此基础上，中国人民十分珍惜和平发展环境，中国的繁荣发展是推动人类和平与发展事业重要的积极因素。\n②中国之所以能够在国际社会中作出贡献，缘于我们对世界经济的贡献和国际影响力的不断提升。中国的发展繁荣带动了周边及各贸易伙伴国家与地区的繁荣复苏，中国对外贸易的扩大提高了贸易伙伴国家和地区居民的实际收入水平。\n③中国之所以能够在国际社会中作出贡献，还在于中国在联合国的重要地位。作为安理会的常任理事国，中国充分意识到自己所肩负的重大国际责任。在联合国的各个领域中发挥着重要的建设性作用。\n④中国之所以能够在国际社会中作出贡献，关键在于始终如一地坚持独立自主和平外交政策。坚持从我国人民和世界人民的根本利益出发，对于一切国际事务，都根据事情本身的是非曲直来决定自己的立场和政策，不屈从于任何外来压力；坚持以和平共处五项原则作为指导国家间关系的基本准则，不以社会制度和意识形态的异同决定国家关系的亲疏。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2009-38-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+        "year": 2009,
+        "locator": "第 38 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  }
+]

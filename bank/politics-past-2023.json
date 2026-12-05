@@ -1,0 +1,2911 @@
+[
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-01",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 1
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "习近平总书记在为《复兴文库》所写的序言中指出：“修史立典，存史启智，以文化人，这是中华民族延续几千年的一个传统。”“编纂出版《复兴文库》大型历史文献丛书，就是要对近代以来重要思想文献的选编，述录先人的开拓，启迪来者的奋斗。”“历史是最好的教科书，一切向前走都不忘记走过的路；走的再远，走到再辉煌的未来，也不能忘记走过的过去。”这表明："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "历史、现实、未来是相通的"
+            },
+            {
+              "id": "B",
+              "content": "一切历史都是当代史"
+            },
+            {
+              "id": "C",
+              "content": "历史过程不包含任何偶然的因素"
+            },
+            {
+              "id": "D",
+              "content": "历史事件往往可以完整重复和再配"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>题干中强调了历史的重要作用以及未来如何发展也不能忘记过去，体现了历史现实、未来是相通的。选项B说法片面，C说法错误，历史过程既有偶然因素也有历史的必然，选项D说法错误，历史事件中反映出的规律可能再现，但是不是完整的重复和再现。故本题正确选项为A。</p>",
+    "references": [
+      {
+        "id": "politics-2023-1-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 1 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-02",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 2
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "社会形态是关于社会运动的具体形式、发展阶段和不同质态的范畴。是同生产力发展一定阶段相适应的经济基础同上层建筑的统一体。人类社会历史划分为原始社会、奴隶社会、封建社会、资本主义社会和共产主义社会(社会主义社会是其第一阶段)五种社会形态，其依据是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "生产工具的质量和数量"
+            },
+            {
+              "id": "B",
+              "content": "统治集团的阶级和政治属性"
+            },
+            {
+              "id": "C",
+              "content": "经济基础特别是生产关系的性质"
+            },
+            {
+              "id": "D",
+              "content": "人们社会交往和分工的范围和水平"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查社会形态更替的必然性。社会形态更替的客观必然性，主要是指社会形态依次更替的过程和规律是客观的，其发展的基本趋势是确定不移的。社会形态更替归根结底是社会基本矛盾运动的结果。其中，生产力的发展具有最终的决定意义。生产力与生产关系矛盾运动的规律性，从根本上规定了社会形态更替的客观必然性。故本题正确选项为C</p>",
+    "references": [
+      {
+        "id": "politics-2023-2-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 2 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-03",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 3
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "马克思在《资本论》中指出：“不管生产力发生了什么变化，同一劳动在同样的时间内提供的价值量总是相同的。但它在同样的时间内提供的使用价值量会是不同的：生产力提高时就多些，生产力降低时就少些。”这段话表明，生产力的变化"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "不影响同一劳动在同样的时间内生产的商品数量"
+            },
+            {
+              "id": "B",
+              "content": "不改变同一劳动在同样的时间内的生产效率"
+            },
+            {
+              "id": "C",
+              "content": "影响同一劳动在同样的时间内生产的单个商品价值量"
+            },
+            {
+              "id": "D",
+              "content": "改变同一劳动在同样的时间内提供的价值总量"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查商品的价值量。商品价值的量是由生产商品所耗费的劳动量决定的而劳动量则是按劳动时间来计量的。生产力的变化会影响劳动生产率，商品的价值量与生产商品所耗费的劳动时间成正比，与劳动生产率成反比。故正确选项为C。</p>",
+    "references": [
+      {
+        "id": "politics-2023-3-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 3 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-04",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 4
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "垄断组织通过制定垄断价格来获得垄断利润。在市场交易过程中，垄断组织获利高低实际上受到很多因素的影响。为了避免遭受净亏损，垄断组织所能接受的最低价格是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "成本价格"
+            },
+            {
+              "id": "B",
+              "content": "生产价格"
+            },
+            {
+              "id": "C",
+              "content": "垄断低价"
+            },
+            {
+              "id": "D",
+              "content": "垄断高价"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p><span style=\"color: #111111;\">垄断利润主要是通过垄断组织制定的垄断价格来实现的。垄断价格是垄断组织在销售或购买商品时，凭借其垄断地位规定的、旨在保证获取最大限度利润的市场价格。垄断价格包括垄断高价和垄断低价两种形式。垄断高价是指垄断组织出售商品时规定的高于生产价格的价格;垄断低价是指垄断组织在购买非垄断企业所生产的原材料等生产资料时规定的低于生产价格的价格。本题首先可以排除 C、D(断低价和断高价)。</span></p>\n<p><span style=\"color: #111111;\">在垄断资本主义条件下，垄断组织操纵价格带来的结果是抑制了市场上价格的自由波动，垄断价格一定时期内背离生产价格和价值，价值规律是通过垄断价格的变动来实现的。由于垄断地位产生的垄断价格，不能长期地过分高于产品的价值或生产价格，它也会受到产品成本和商品供求的制约。垄断利润是垄断价格与生产成本之间的差额。由于市场波动，垄断价格也是会低于生产价格的，<strong>为了避免遭受净亏损，垄断组织所能接受的最低价格是成本价格(</strong>生产成本是由生产中实际耗费的不变资本和可变资本所构成的)。A 正确。生产价格是成本价格加平均利润，若以生产价格出售，垄断组织还是可以获得平均利润的，这与题干所设定的为了避免遭受&ldquo;净亏损&rdquo;不符，B 错误。</span></p>",
+    "references": [
+      {
+        "id": "politics-2023-4-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 4 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-05",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 5
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "什么是社会主义，怎样建设社会主义，是邓小平在改革开放和现代化建设过程中不断提出和反复思考的首要的基本的理论问题，搞清这一基本理论问题，关键是要"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "科学分析我国社会主要矛盾"
+            },
+            {
+              "id": "B",
+              "content": "廓清不合乎时代进步和社会发展规律的模糊观念"
+            },
+            {
+              "id": "C",
+              "content": "系统总结社会主义社会发展的经验"
+            },
+            {
+              "id": "D",
+              "content": "在坚持社会主义基本制度基础上进一步认识社会主义本质"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查邓小平理论回答的基本问题。搞清楚什么是社会主义、怎样建设社会主义，关键是要在坚持社会主义基本制度的基础上进一步认清社会主义的本质。故本题正确选项为D</p>",
+    "references": [
+      {
+        "id": "politics-2023-5-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 5 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-06",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 6
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "共同富裕是中国特色社会主义的本质要求。分配制度是促进共同富裕的基础性制度。坚持按劳分配、多种分配方式并存，构建初次分配、再分配、第三次分配协调配套的制度体系，对于处理效率和公平关系，逐步缩小差距具有非常重要的意义。在这一制度体系中，除了健全完善初次分配、再分配机制外，还要重视发挥第三次分配的作用。当前，要做好第三次分配的作用，需要做的是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "提高劳动报酬在分配中比重"
+            },
+            {
+              "id": "B",
+              "content": "加大税收、社保、转移支付等的调节力度"
+            },
+            {
+              "id": "C",
+              "content": "引导、支持有意愿的有能力的企业、社会组织和个人积极参与公益慈善事业"
+            },
+            {
+              "id": "D",
+              "content": "健全劳动、资本、土地等生产要素按贡献决定报酬机制"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查收入分配制度。&ldquo;第三次分配&rdquo;的内涵与特征，主要包括以下四个方面:第一，第三次分配的动力机制是基于社会机制的爱心驱动，区别于第一次分配是基于市场机制的利益分配，第二次分配是基于行政机制的强制性调节。慈善是以捐赠财产或者提供服务等方式自愿开展的公益活动，是第三次分配的主要形式。故本题正确选项为C</p>",
+    "references": [
+      {
+        "id": "politics-2023-6-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 6 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-07",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 7
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "坚持总体国家安全观归根到底是为了"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "顺应世界变化发展的新趋势"
+            },
+            {
+              "id": "B",
+              "content": "增强全民国家安全意识"
+            },
+            {
+              "id": "C",
+              "content": "破解国家发展中遇到的安全难题"
+            },
+            {
+              "id": "D",
+              "content": "确保中华民族伟大复兴进程不被迟滞甚至中断"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查坚持总体国家安全观。坚持总体国家安全观，适应了通行具有许多新的历史 特点的伟大斗争的新要求。当前，我国迎来了大有可为的历史机遇期，前景十分光明但风 险挑战也十分严峻。在新的历史起点上，必须时刻准备应对各种风险考验。坚持总体国家安全观，归根到底是为了更好维护我国发展的历史机遇期，确保中华民族伟大复兴进程不被迟滞或打断。故本题正确选项为D。</p>",
+    "references": [
+      {
+        "id": "politics-2023-7-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 7 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-08",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 8
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "作为无产阶级政党，如何永远得到人民的拥护与支持，如何长期执政，是中国共产党必须回答好、解决好的问题。对于这一历史之问、时代之问，毛泽东在延安窑洞时给了一个答案,“只有让人民来监督政府，政府不松懈，只有人人起来负责，才不会人亡政息。”经过党十八大以来的不懈努力，我党找到了第二个答案，这就是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "坚定理想"
+            },
+            {
+              "id": "B",
+              "content": "自我革命"
+            },
+            {
+              "id": "C",
+              "content": "把权力关进制度的笼子"
+            },
+            {
+              "id": "D",
+              "content": "增强忧患意识"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查党的建设。中国共产党立志于中华民族千秋伟业，要把新时代坚持和发展中国特色社会主义这场伟大社会革命进行好，党必须勇于进行自我革命，全面增强党的执政本领，以领导人民进行的伟大社会革命。故正确选项为B。</p>",
+    "references": [
+      {
+        "id": "politics-2023-8-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 8 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-09",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 9
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "中国是一个文明古国，为人类文明作出了不可磨灭的贡献。经过工业革命，到19世纪中叶，西方资本主义强国的经济和技术飞速发展。中国错失了工业革命的机遇，大幅落后于时代的原因是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "中国的封建统治者夜郎自大、闭关锁国"
+            },
+            {
+              "id": "B",
+              "content": "资本-帝国主义国家对华进行资本输出"
+            },
+            {
+              "id": "C",
+              "content": "中国社会阶级关系发生深刻变动"
+            },
+            {
+              "id": "D",
+              "content": "中国被纳入资本主义世界体系"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查中国封建社会的衰落。17世纪下半叶至18世纪，清朝康熙、雍正乾隆年间是中国封建社会后期的鼎盛时期，但同时也开始走向了封建社会的末世，潜伏着许多危机，而且闭关自守，故步自封。到了鸦片战争前夜，它已经哀相尽显，与新兴的西方资本主义国家拉开了很大的差距，故正确选项为A。</p>",
+    "references": [
+      {
+        "id": "politics-2023-9-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 9 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-10",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 10
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "大革命失败后，社会被白色恐怖笼罩着，于是中共中央1927年8月7日在汉口召开了八七会议。这次会议"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "批评了大革命后期的左倾倾向"
+            },
+            {
+              "id": "B",
+              "content": "提出了党的工作重心由城市向乡村转移的必要性"
+            },
+            {
+              "id": "C",
+              "content": "提出了组织湘鄂粤赣农民秋收起义"
+            },
+            {
+              "id": "D",
+              "content": "确立了土地革命和武装起义方针"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查八七会议。八七会议会议确定了土地革命和武装起义的方针。出席这次会议 的毛泽东在发言中突出地强调:&ldquo;以后要非常注意军事。须知政权是由枪杆子中取得的。&rdquo;八七会议给正处在思想混乱和组织涣散中的中国共产党指明了新的出路，这是由大革命失败到土地革命战争兴起的历史性转变。故本题正确选项为D。</p>",
+    "references": [
+      {
+        "id": "politics-2023-10-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 10 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-11",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 11
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "延安是中国革命的圣地。从1935年到1948年，党中央和毛泽东等老一辈革命家在延安生活和战斗了13年，领导中国革命事业从低潮走向高潮、实现历史性转折，扭转了中国的前途和命运。2022年10月27日，习大大带领中共中央政治局常委专程从北京前往延安，瞻仰延安革命纪念地，宣示新一届中央领导集体将继承和发扬延安时期党形成的优良革命传统和作风。延安精神最主要体现了党的宗旨是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "全心全意为人民服务"
+            },
+            {
+              "id": "B",
+              "content": "坚定正确的政治方向"
+            },
+            {
+              "id": "C",
+              "content": "解放思想实事求是"
+            },
+            {
+              "id": "D",
+              "content": "自力更生艰苦奋斗"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查延安精神。延安精神体现党的宗旨是全心全意为人民服务。故本题正确选项为A。</p>",
+    "references": [
+      {
+        "id": "politics-2023-11-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 11 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-12",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 12
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "社会主义革命和建设时期，党面临的主要任务是，实现从新民主主义到社会主义的转变，进行社会主义革命，推进社会主义建设，为实现中华民族伟大复兴奠定根本政治前提和制度基础。中国社会步入社会主义社会的标志是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "社会主义政治制度的确立"
+            },
+            {
+              "id": "B",
+              "content": "社会主义经济制度的确立"
+            },
+            {
+              "id": "C",
+              "content": "民主革命遗留任务的完成"
+            },
+            {
+              "id": "D",
+              "content": "人民民主专政政权的建立"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查社会主义基本制度的确立。随着社会主义改造的完成，以生产资料公有制按劳分配和计划经济体制为特征的社会主义经济制度建立起来这是中国进入社会主义社会最主要的标志。故本题正确选项为B</p>",
+    "references": [
+      {
+        "id": "politics-2023-12-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 12 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-13",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 13
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "公民道德建设对提高人民思想觉悟、道德水准、文明素养，提高全社会文明程度具有至关重要的作用。适应新时代新要求，党中央根据变化了的形势和公民道德建设的新需要，于2019年颁布了《新时代公民道德建设实施纲要》，明确强调新时代公民道德建设的着力点是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "弘扬民族精神和时代精神"
+            },
+            {
+              "id": "B",
+              "content": "推动理想信念教育常态化制度化"
+            },
+            {
+              "id": "C",
+              "content": "推进社会公德、职业道德、家庭美德、个人品德建设"
+            },
+            {
+              "id": "D",
+              "content": "传承孝老爱亲、扶危济困、见义勇为等中华美德"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查公民道德建设。新时代公民道德建设的着力点是推进社会公德、职业道德.家庭美德、个人品德建设。故本题正确选项为C</p>",
+    "references": [
+      {
+        "id": "politics-2023-13-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 13 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-14",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 14
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "党的二十大报告指出，我们要坚持走中国特色社会主义法治道路建设，中国特色社会主义法治体系建设社会主义法治国家围绕保障和促进社会公平正义坚持依法治国，依法执政依法行政，共同推进坚持法治，国家法制政府法制社会一体建设，全面推进科学立法，严格执法，公正，司法全民守法，全面推进国家各个方面工作法治化，坚持全面依法治国首先要"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "坚持依宪治国"
+            },
+            {
+              "id": "B",
+              "content": "坚持依法行政"
+            },
+            {
+              "id": "C",
+              "content": "坚持依法执政"
+            },
+            {
+              "id": "D",
+              "content": "坚持公正司法"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查坚持全面依法治国。坚持全面依法治国首先要依宪治国。故正确选项为A。</p>",
+    "references": [
+      {
+        "id": "politics-2023-14-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 14 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-15",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 15
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "2022年4月8日，北京冬奥会、冬残奥会总结表彰大会在北京举行。习近平总书记强调，伟大事业孕育伟大精神，伟大精神推进伟大事业。我国广大参与者珍惜伟大时代赋予的机遇，在冬奥申办、筹办、举办的过程中，共同创造了北京冬奥精神。北京冬奥精神是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "更快、更高、更强"
+            },
+            {
+              "id": "B",
+              "content": "胸怀大局、自信开放、迎难而上、追求卓越、共创未来"
+            },
+            {
+              "id": "C",
+              "content": "勇气、决心、激励、平等"
+            },
+            {
+              "id": "D",
+              "content": "一起向未来"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>时政题。冬奥精神是胸怀大局、自信开放、迎难而上、追求卓越、共创未来。故本题正确选项为B。</p>",
+    "references": [
+      {
+        "id": "politics-2023-15-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 15 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-16",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 16
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "2022年11月11日，第二十五次中国-东盟领导人会议在柬埔寨金边举行，发表了中国-东盟国家就南海问题达成的又一份重要文件。这份重要文件是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "《中国和东盟国家外交部长关于全面有效落实<南海各方行为宣言>联合声明》"
+            },
+            {
+              "id": "B",
+              "content": "落实《南海各方行为宣言》指导方针"
+            },
+            {
+              "id": "C",
+              "content": "纪念《南海各方行为宣言》签署十周年声明"
+            },
+            {
+              "id": "D",
+              "content": "纪念《南海各方行为宣言》签署二十周年声明"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>时政题。2022年11月11日，第二十五次中国-东盟领导人会议在柬埔寨首都金边举行。会议通过了《纪念<南海各方行为宣言>签署二十周年联合声明》。故本题正确选项为D</p>",
+    "references": [
+      {
+        "id": "politics-2023-16-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 16 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-17",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 17
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "马克思、恩格斯在领导无产阶级斗争的实践中，始终强调领袖权威的必要性和重要性。马克思说过，\"一个单独的提琴手是自己指挥自己，一个乐队就需要一个乐队指挥。”恩格斯也指出，“没有权威，就不可能有任何的一致行动”，并以大海航行的例子说明权威的重要性。在总结巴黎公社失败的经验教训时，马克思深刻指出，革命胜利后组织新政权、维护新政权、建设新政权都需要权威。恩格斯则明确指出，“巴黎公社遭到灭亡，就是由于缺乏集中和权威”。这表明，无产阶级领袖在历史上能够"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "引领社会发展的方向"
+            },
+            {
+              "id": "B",
+              "content": "影响历史事件的进程"
+            },
+            {
+              "id": "C",
+              "content": "凝聚人民群众的力量"
+            },
+            {
+              "id": "D",
+              "content": "创建人类社会的历史"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查个人在社会历史中的作用。无产阶级领袖在历史上所提出的思想能够成为社会变革的先导，引领社会发展的方向。能够影响历史事件的进程，凝聚人民群众的力量，但是，不能创造人类社会的历史，不管什么样的历史人物，在历史上发挥什么样的作用，都要受到社会发展客观规律的制约，而不能决定和改变历史发展的总进程和总方向，所以不能创造人类社会的历史。故选项D说法错误，本题正确选项为ABC。</p>",
+    "references": [
+      {
+        "id": "politics-2023-17-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 17 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-18",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 18
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "苏轼在《题西林壁》 中写到：“横看成岭侧成峰，远近高低各不同，不识庐山真面目， 只缘身在此山中”人们对于同一个事物之所以会有横、侧、远、近、高、低等评价差异是因为"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "评价客体没有自身固有的本质和特性"
+            },
+            {
+              "id": "B",
+              "content": "评价过程与评价主体有着直接的关系"
+            },
+            {
+              "id": "C",
+              "content": "评价没有正确与错误、善与恶的区别"
+            },
+            {
+              "id": "D",
+              "content": "评价结果随主客体的相互关系而变化"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查价值评价及其特点。评价结果取决于人对客体和主体的双重认识，这种认识不仅包括对客体属性和规律的认识，也包括对主体的规定性和需要的认识。只有对主体和客体都有了正确认识，才能对主客体间的价值关系作出正确评价。因此选项D说法正确。A说法错误。选项B正确，评价结果与评价主体直接相关。知识性认识是人的主观反映客观的过程，认识结果不以主体意志为转移;而价值评价则要揭示和表达客体对于主体的意义。因而主体的存在状态作为价值关系的构成要素必然会对评价结果产生影响，使评价结果受到主体意志的影响。选项C说法错误，评价结果有正确与错误之分，价值评价也有科学与非科学之别。</p>",
+    "references": [
+      {
+        "id": "politics-2023-18-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 18 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-19",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 19
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "马克思的平均利润理论深刻阐明了资本主义社会利润转化为平均利润以及剩余价值被进一步分割的原理，在利润率平均化的过程中，仍然能获得平均利润的资本有"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "产业资本"
+            },
+            {
+              "id": "B",
+              "content": "农业资本"
+            },
+            {
+              "id": "C",
+              "content": "商业资本"
+            },
+            {
+              "id": "D",
+              "content": "借贷资本"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查平均利润的形成。在利润平均化规律作用下，产业资本家获得产业利润，商业资本家获得商业利润;银行资本家获得银行利润，农业资本家获得农业利润。利润平均化规律，反映了在瓜分剩余价值上，资本家之间存在竞争和矛盾，但在加强对工人阶级的剥削以榨取更大量的剩余价值这一点上，资本家之间有着共同的阶级利益。按等量资本取得等量利润的原则前提是资本产生的剩余价值转化为利润。借贷资本不属于等量获得平均利润的资本，借贷资本的提供者不参与生产过程，实际上是借贷资本的使用者使用借贷资本实现了剩余价值，剩余价值转化为利润，所以借贷资本的利息率不等于平均利润率</p>",
+    "references": [
+      {
+        "id": "politics-2023-19-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 19 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-20",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 20
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "自 20 世纪 70 年代由美国主导的布雷顿森林体系崩溃以来，资本主义国家金融垄断资 本获得了快速发展。金融垄断资本得以形成和壮大的重要制度条件是"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "金融创新"
+            },
+            {
+              "id": "B",
+              "content": "金融市场管理加强"
+            },
+            {
+              "id": "C",
+              "content": "金融自由化"
+            },
+            {
+              "id": "D",
+              "content": "金融危机频繁发生"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "AC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查金融垄断资本的发展。金融自由化与金融创新是金融垄断资本得以形成和壮大的重要制度条件，推动着资本主义经济的金融化程度不断提高。故本题正确选项为AC</p>",
+    "references": [
+      {
+        "id": "politics-2023-20-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 20 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-21",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 21
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "十月革命胜利后，为捍卫年轻的苏维埃政权，列宁领导的苏维埃政权从1918年夏到1921年春实行了战时共产主义政策。战时共产主义是苏俄在帝国主义武装干涉和国内战争爆发时期，为适应战争需要而采取的一种临时措施。战时共产主义政策的主要内容有"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "余粮收集制"
+            },
+            {
+              "id": "B",
+              "content": "取消商品货币关系"
+            },
+            {
+              "id": "C",
+              "content": "发展多种所有制"
+            },
+            {
+              "id": "D",
+              "content": "支持农民耕种自留地"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "AB",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查社会主义在苏联一国的实践。从1918年夏到1921年春，列宁领导的苏维埃政权实行了以取消商品货币关系为主要特征的战时共产主义政策在经济上采取一系列非常的、特殊的又带有强制性的措施。选项AB说法正确。选项CD说法错误，战时共产主义政策取消了自由贸易，CD不符合题意。</p>",
+    "references": [
+      {
+        "id": "politics-2023-21-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 21 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-22",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 22
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "中国共产党的历史，是一部马克思主义中国化时代化的历史，是一部不断推进理论创 新、进行理论创造的历史。在这一历程中，毛泽东是马克思主义中国化的伟大开拓者和毛泽东思想的主要创立者，其主要贡献有"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "第一次明确提出“马克思主义中国化”的科学命题和重大任务"
+            },
+            {
+              "id": "B",
+              "content": "深刻论证了马克思主义中国化的必要性和重要性"
+            },
+            {
+              "id": "C",
+              "content": "系统阐述了马克思主义中国化的内涵"
+            },
+            {
+              "id": "D",
+              "content": "全面清除了马克思主义中国化认识上的各种障碍"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查毛泽东思想的历史地位。在中国共产党的历史上，毛泽东第一个明确提出了&ldquo;马克思主义中国化&rdquo;的命题，深刻论证了马克思主义中国化的必要性和极端重要性，系统阐述了马克思主义中国化的科学内涵和实现马克思主义中国化的正确途径开辟了马克思主义在中国发展的道路。故本题正确选项为ABC。选项D说法错误。</p>",
+    "references": [
+      {
+        "id": "politics-2023-22-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 22 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-23",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 23
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "资本是社会主义市场经济的重要生产要素，党的十八大以来，我们对资本性质的理解逐步深化，对资本作用的认识更趋全面，对资本规律的把握更加深入，对资本运行的治理能力不断提高，对社会主义市场经济下的资本，已经形成的认识有"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "资本是劳动各类生产要素集聚配置的重要纽带，是促进社会生产力发展的重要力量"
+            },
+            {
+              "id": "B",
+              "content": "规范和约束资本的逐利性，防止对社会经济发展带来不可估量的危害"
+            },
+            {
+              "id": "C",
+              "content": "完善我国资本市场基础制度，为各类资本发展释放出更大空间"
+            },
+            {
+              "id": "D",
+              "content": "既注重保障资本参与社会分配获得增值和发展，更注重维护按劳分配的主体地位"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查社会主义市场经济。习近平总书记在主持学习时强调，资本是社会主义市场经济的重要生产要素，在社会主义市场经济条件下规范和引导资本发展，既是一个重大经济问题、也是一个重大政治问题，既是一个重大实践问题、也是一个重大理论问题。资本和土地、劳动力、技术、数据等生产要素共同为社会主义市场经济繁荣发展做出了贡献，其起到的积极作用应该得到充分肯定。因此，要用科学、客观的态度对待资本，要正确认识和把握资本的历史意义，注重激发包括非公有资本在内的各类资本活力，发挥其促进科技进步、繁荣市场经济、便利人民生活、参与国际竞争的积极作用，使之始终服务于人民和国家利益.应该承认，资本具有逐利本性，如不加以规范和约束，就会给经济社会发展带来危害。&ldquo;要正确认识和把据资本的特性和行为规律。社会主义市场经济是一个伟大创造，社会主义市场经济中必然会有各种形态的资本，要发挥资本作为生产要素的积极作用，同时有效控制其消极作用。&rdquo;选项ABCD说法都正确。</p>",
+    "references": [
+      {
+        "id": "politics-2023-23-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 23 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-24",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 24
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "开放是人类文明进步的重要动力，是世界繁荣发展的必由之路，面对世界范围内保护主义抬头，逆全球化趋势加剧的现实。中国于2018—2022年连续举办了五届世界上首个以进口为主题的国家设国际进口博览会，前四届有120多家世界500强及行业龙头企业连续参展，累计意向成交额735.2亿美元。中国国际进口博览会的成功举办充分说明，它已成为"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "世界经济增长的引擎"
+            },
+            {
+              "id": "B",
+              "content": "我国构建新发展格局的窗口"
+            },
+            {
+              "id": "C",
+              "content": "我国推进高水平对外开放的平台"
+            },
+            {
+              "id": "D",
+              "content": "全球共享的国际公共产品"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查进博会的积极意义。在中国国际进口博览会开幕式上习近平指出，5年前我宣布举办进博会，就是要扩大开放，让中国大市场成为世界大机遇。现在，进博会已经成为中国构建新发展格局的窗口、推动高水平开放的平台、全球共享的国际公共产品。故本题正确选项为BCD。</p>",
+    "references": [
+      {
+        "id": "politics-2023-24-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 24 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-25",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 25
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "湿地保护是生态文明建设的重要内容，古往今来，人类逐水而居，文明伴水而生，目前，我国湿地面积5635万公顷，在《湿地公约》认定43个国际湿地城市中，我国13个城市入选，是全球入选最多的国家。湿地保护有利于"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "促进人与自然和谐共生"
+            },
+            {
+              "id": "B",
+              "content": "推行草原森林河流湖泊湿地休养生息"
+            },
+            {
+              "id": "C",
+              "content": "提升生态系统多样性 稳定性 持续性"
+            },
+            {
+              "id": "D",
+              "content": "发挥湿地功能 推进可持续发展 应对气候变化"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查湿地保护的意义。湿地保护有利于(促进人与自然和谐共生，推行草原、森林、河流、湖泊、湿地休养生息，提升生态系统多样性、稳定性、持续性，发挥湿地功能推进可持续发展，应对气候变化。故本题正确选项为ABCD。</p>",
+    "references": [
+      {
+        "id": "politics-2023-25-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 25 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-26",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 26
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "坚持和发展马克思主义必须同中华传统文化相结合。中华优秀传统文化源远流长博大精深，是中华文明的智慧结晶，蕴含着天下为公民为邦本、为政以德、革故鼎新、任人唯贤、天人合一、自强不息、厚德载物、讲信修睦、亲仁善邻等思想观念，这些思想观念"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "与马克思理论一脉相承"
+            },
+            {
+              "id": "B",
+              "content": "同科学社会主义价值观主张具有高度契合性"
+            },
+            {
+              "id": "C",
+              "content": "完整体现了马克思主义的立场观点和方法"
+            },
+            {
+              "id": "D",
+              "content": "体现着中国人民的宇宙观 天下观 社会观 道德观"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查坚持和发展马克思主义。中华优秀传统文化源远流长、博大精深，是中华文明的智慧结晶，其中蕴含的天下为公、民为邦本、为政以德、革故鼎新、任人唯贤、天人合一、自强不息、厚德载物、讲信修睦、亲仁善邻等，是中国人民在长期生产生活中积累的宇宙观、天下观、社会观、道德观的重要体现，同科学社会主义价值观主张具有高度契合性.故本题正确选项为BD。选项A一脉相承不能用来描述中国传统文化和马克思主义之间的关系。选项C错在不是完整体现，应该是部分体现。故本题正确选项为BD。</p>",
+    "references": [
+      {
+        "id": "politics-2023-26-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 26 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-27",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 27
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "1905年至1907年间，围绕中国社会变革问题，资产阶级革命派与改良派分别以《民报》《新民丛报》为主要舆论阵地，展开了一场论战，这场论战"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "聚焦要不要以革命手段推翻清王朝"
+            },
+            {
+              "id": "B",
+              "content": "实际上是资产阶级思想和封建主义思想的交锋"
+            },
+            {
+              "id": "C",
+              "content": "传播了民主革命思想，促进了革命形势的发展"
+            },
+            {
+              "id": "D",
+              "content": "暴露了革命派思想理论方面的弱点"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ACD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查资产阶级革命派与改良派的论战。革命派与改良派论战的焦点是要不要以革命手段推翻清王朝，选项A正确。通过这场论战，划清了革命与改良的界限，传播了民主革命思想，促进了革命形势的发展，选项C正确。但是这场论战也暴露了革命派在思想理论方面的弱点，选项D正确。选项B指的是维新派和守旧派的论战，不符合题意，不选。故本题正确选项为ACD</p>",
+    "references": [
+      {
+        "id": "politics-2023-27-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 27 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-28",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 28
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "《反对本本主义》是毛泽东在土地革命战争时期为反对红军中的教条主义思想写出的重要著作，毛泽东在这篇著作中提出的重要思想有"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "关心群众生活 注意工作方法"
+            },
+            {
+              "id": "B",
+              "content": "把城市工作和根据地工作提到同等重要的地位"
+            },
+            {
+              "id": "C",
+              "content": "没有调查 没有发言权"
+            },
+            {
+              "id": "D",
+              "content": "中国革命斗争的胜利要靠中国同志了解中国情况"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "CD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查对中国革命新道路的探索，1930年5月，毛泽东在《反对本本主义》一文中，阐明了坚持辩证唯物主义的思想路线即坚持理论与实际相结合的原则的极端重要性，提出了&ldquo;没有调查，没有发言权&rdquo;和&ldquo;中国革命斗争的胜利要靠中国同志了解中国情况&rdquo;的重要思想，表现了毛泽东开辟新道路、创造新理论的革命首创精神。故本题正确选项为CD.</p>",
+    "references": [
+      {
+        "id": "politics-2023-28-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 28 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-29",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 29
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "党的十一届三中全会标志着中国共产党重新确定了社会主义的思想路线、政治路线、组织路线，实现了新中国成立以来的历史上具有深远意义的伟大转折，开启了我国改革开放和社会主义现代化建设的新时期，全会"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "对党和国家前途命运的深刻把握"
+            },
+            {
+              "id": "B",
+              "content": "对社会主义革命和建设实践路径的深刻总结"
+            },
+            {
+              "id": "C",
+              "content": "对时代潮流的深刻洞察"
+            },
+            {
+              "id": "D",
+              "content": "对人民群众期盼和需要的深刻体悟"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查十一届三中全会。党的十一届三中全会的胜利召开，标志着粉碎&ldquo;四人帮&ldquo;后党和国家工作在徘徊中前进的局面的结束。全会作出实行改革开放的历史性决策，是基于对党和国家前途命运的深刻把握，是基于对社会主义革命和建设实践的深刻总结，是基于对时代潮流的深刻洞察，是基于对人民群众期盼和需要的深刻体悟。改革开放是中国共产党的一次伟大觉醒，正是这个伟大觉醒，孕育了党从理论到实践的伟大创造。故本题正确选项为ABCD。</p>",
+    "references": [
+      {
+        "id": "politics-2023-29-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 29 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-30",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 30
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "社会主义道德是崭新类型的道德，与以往社会的道德形态相比，社会主义道德具有显著的先进性的特征，社会主义道德的先进性主要体现在"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "它是对人类优秀道德资源的批判继承和创新发展"
+            },
+            {
+              "id": "B",
+              "content": "它克服了以往阶级道德的片面性和局限性"
+            },
+            {
+              "id": "C",
+              "content": "它是调节社会一切行为规范的准则"
+            },
+            {
+              "id": "D",
+              "content": "它是社会主义经济基础的反映"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查社会主义道德是崭新类型的道德。与以往社会的道德形态相比，社会主义道德具有显著的先进性特征。这种先进性主要体现在:首先，社会主义道德是社会主义经济基础的反映。其次，社会主义道德是对人类优秀道德资源的批判继承和创新发展。最后，社会主义道德克服了以往阶级社会道德的片面性和局限性，坚持以为人民服务为核心，坚持以集体主义为原则，展现出真实而强大的道义力量，选项C说法不正确。故正确选项为ABD.</p>",
+    "references": [
+      {
+        "id": "politics-2023-30-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 30 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-31",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 31
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "法律义务是指由一定的社会物质生活条件所制约的。社会责任是保证法律所规定的义务人在按照权利人要求从事一定行为或不以一定行为满足权利人利益的法律手段，以下关于法律义务的表述，正确的有"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "法律义务必须依法设定"
+            },
+            {
+              "id": "B",
+              "content": "法律义务是一成不变的"
+            },
+            {
+              "id": "C",
+              "content": "法律义务源于现实需要"
+            },
+            {
+              "id": "D",
+              "content": "法律义务是义务人自主实施的行为"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "AC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查法律义务。法律义务具有以下四个特点:其一，法律义务是历史的。其内容和履行方式是随着经济社会的发展和人权保障的进步而不断调整和变化的。其二，法律义务源于现实需要。其三，法律义务必须依法设定。其四，法律义务可能发生变化。故本题正确选项为AC</p>",
+    "references": [
+      {
+        "id": "politics-2023-31-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 31 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-32",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 32
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "2022年8月10日，国务院台湾事务办公室、国务院新闻办公室发表《台湾问题与新时代中国统一事业》白皮书，该白皮书的发表有益于"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "揭批台独势力和外部势利勾连挑衅，企图损害中国主权和领土完整，阻挠和破坏中国统一进程的恶劣言行"
+            },
+            {
+              "id": "B",
+              "content": "最大限度的争取两岸同胞特别是台湾同胞与国际社会的理解和支持"
+            },
+            {
+              "id": "C",
+              "content": "展现中国共产党和中国政府愿继续以最大诚意尽最大努力争取和平统一的立场和态度"
+            },
+            {
+              "id": "D",
+              "content": "提振全党和全国各族人民矢志追求国家统一的精气神，增强岛内和海外反对台独促统力量的信心和勇气"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>时政题。选项ABCD都符合白皮书的意义，全选</p>",
+    "references": [
+      {
+        "id": "politics-2023-32-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 32 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-33",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 33
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "国家主席习近平出席并发表题为《共迎时代挑战，共建美好未来》的重要讲话，倡议推动"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "更具竞争的全球发展"
+            },
+            {
+              "id": "B",
+              "content": "更加包容的全球发展"
+            },
+            {
+              "id": "C",
+              "content": "更加普惠的全球发展"
+            },
+            {
+              "id": "D",
+              "content": "更有韧性的全球发展"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>时政题。2022年11月15日二十国集团领导人第十七次峰会在印度尼西亚巴厘岛举行，习近平主席出席并发表重要讲话。习近平强调，第一，我们要推动更加包容的全球发展。第二，我们要推动更加普惠的全球发展。第三，我们要推动更有韧性的全球发展。故本题正确选项为BCD。</p>",
+    "references": [
+      {
+        "id": "politics-2023-33-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2023,
+        "locator": "第 33 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-34",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 34
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "结合材料回答问题：材料：\n\n党的二十大报告指出：“全面建设社会主义现代化国家最艰巨最繁重的任务仍然在农\n\n村。”建设农业强国是一项长期而艰巨的历史任务，要确保中国人的饭碗牢牢端在自己手\n\n中，就要深入实施“藏粮于地，藏粮于技”战略，加强高标准农田建设和中低产田改造，\n\n综合利用盐碱地。\n\n盐碱地改良是世界性的难题和复杂的系统工程，必须坚持系统观念。土壤结构、盐分、\n\n微生物群落、作物品种、水利等众多因素交织在一起，互相影响，只有将它们全部调整到\n\n最佳状态，作物才能健康生长，盐碱地才能变成生态良田。\n\n盐碱土壤颗粒细，无正常土壤的团粒结构，板结、干硬、不透水、不透气，盐碱难以\n\n随水洗掉，于是科学家从改变土壤团粒结构出发，发明一种生物基的“粘结剂”，将细小\n\n的盐碱土壤颗粒粘结成大颗粒，人造一种\"团粒结构\"，土壤通透性提高了，盐碱就能被快\n\n速地淋洗掉，促进土壤团聚体的形成。科学家发现，如果工程设施和土壤改良不配套，缺\n\n少整体系统化的治理方案，不仅作物不具备生长条件，还会不断重复“脱盐、返盐”的问\n\n题，改良周期长。为了解决这一问题，科学家把实验室建在田间地头，优化各种技术参数，\n\n在各盐碱区域建立起不同治理模式。\n\n在天津、江苏、山东，针对土壤易受到海潮侵蚀，改良过的土壤容易重新返盐，科学\n\n家就筑堤建闸，控制地下水位，防止返盐，改良土壤；在山西、内蒙古，针对矿化水灌溉、\n\n渠道渗慢抬高地下水位，造成盐化土壤带，导致盐碱与干旱并存，科学家就建立灌排系统，\n\n控制地下水位，将盐分导出，重塑上壤结构、快速脱除土壤耕作层盐分，保持土壤水分。\n\n科学家还针对盐碱土壤的组成和肥力，开发出专用功能性材料，抗盐碱种子处理剂和抗逆\n\n材料，解决盐碱土微生物群落结构单一问题，开展到盐品种筛选等，最终创建了以\"重塑土\n\n壤，高效脱盐，疏堵结合，垦造良田\"为原则的生态修复盐碱地系统工程技术体系。\n\n——摘编自《人民日报》（2022 年7 月4 日，10 月26 日）\n\n（1）从实践与认识的辩证运动角度，说明科学家将“盐碱荒地”改造成\"生态良田\"所体现\n\n认识论原理。（6 分）\n\n（2）为什么盐碱地改良“必须坚持系统观念”？（4 分）"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n（1）考查认识运动的基本规律。从实践到认识、从认识到实践，实践、认识、再实践、\n再认识，认识运动不断反复和无限发展，这是人类认识运动的基本规律。\n（2）考查系统思维能力。运用系统观念是提高系统思维能力的要求。系统思维能力就\n是从事物相互联系的各个方面及其结构和功能进行系统思考的能力，就是全面系统地分析\n和处理问题的能力。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2023-34-75",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "聚创考研公开整理分析题",
+        "url": "https://github.com/TsekaLuk/Kaoyan-Politics-Papers/tree/main/solutions/2023",
+        "year": 2023,
+        "locator": "第 34 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-35",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 35
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "结合材料回答问题：\n\n材料1\n\n党的十八大以来，以习近平同志为核心的党中央统筹推进“五位一体”总体布局、协\n\n调推进“四个全面”战略布局，采取一系列战略性举措，推进一系列变革性实践，实现一\n\n系列突破性进展，取得一系列标志性成果，经受住了来自政治、经济、意识形态、自然界\n\n等方面的风险挑战考验，党和国家事业取得历史性成就、发生历史性变革。十年来，我们\n\n全面建成小康社会、实现第一个百年奋斗目标，国家经济实力、科技实力、综合国力、国\n\n际影响力持续增强。国内生产总值从五十四万亿元增长到一百一十四万亿元，我国经济总\n\n量占世界经济的比重达百分之十八点五，提高七点二个百分点，稳居世界第二位；人均国\n\n内生产总值从三万九千八百元增加到八万一千元。城镇化率提高十一点六个百分点，达到\n\n百分之六十四点七。制造业规模、外汇储备稳居世界第一。我们加快推进科技自立自强，\n\n全社会研发经费支出从一万亿元增加到二万八千亿元，居世界第二位，研发人员总量居世\n\n界首位。基础研究和原始创新不断加强，一些关键核心技术实现突破，战略性新兴产业发\n\n展壮大，载人航天、探月探火、深海深地探测、超级计算机、卫星导航、量子信息、核电\n\n技术、新能源技术、大飞机制造、生物医药等取得重大成果，进入创新型国家行列。我国\n\n成为一百四十多个国家和地区的主要贸易伙伴，货物贸易总额居世界第一，吸引外资和对\n\n外投资居世界前列，形成更大范围、更宽领域、更深层次对外开放格局。人民生活全方位\n\n改善。人均预期寿命增长到七十八点二岁。居民人均可支配收入从一万六千五百元增加到\n\n三万五千一百元。城镇新增就业年均一千三百万人以上。建成世界上规模最大的教育体系、\n\n社会保障体系、医疗卫生体系，教育普及水平实现历史性跨越，基本养老保险覆盖十亿四\n\n千万人，基本医疗保险参保率稳定在百分之九十五。人民群众获得感、幸福感、安全感更\n\n加充实、更有保障、更可持续，共同富裕取得新成效。绿色、循环、低碳发展迈出坚实步\n\n伐，生态环境保护发生历史性、转折性、全局性变化。中国特色社会主义制度更加成熟更\n\n加定型，国家治理体系和治理能力现代化水平明显提高。\n\n摘编自《人民日报》（2022 年10 月17 日、10 月25 日）\n\n材料2\n\n从现在起，中国共产党的中心任务就是团结带领全国各族人民全面建成社会主义现代\n\n化强国、实现第二个百年奋斗目标，以中国式现代化全面推进中华民族伟大复兴，在新中\n\n国成立特别是改革开放以来长期探索和实践基础上，经过十八大以来在理论和实践上的创\n\n新突破，我们党成功推进和拓展了中国式现代化。\n\n中国式现代化，是中国共产党领导的社会主义现代化，既有各国现代化的共同特征，\n\n更有基于自己国情的中国特色，中国式现代化是人口规模巨大的现代化、全体人民共同富\n\n裕的现代化、物质文明核精神文明相协调的现代化、人与自然和谐共生的现代化、走和平\n\n发展道路的现代化，中国式现代化的本质要求是：坚持中国共产党领导，坚持中国特色社\n\n会主义，实现高质量发展，发展全过程人民民主，丰富人民精神世界，实现全体人民共同\n\n富裕，促进人与自然和谐共生，推动构建人类命运共同体，创造人类文明新形态。\n\n全面建成社会主义现代化强国，总的战略安排是分两步走：从二0 二0 年到二0 三五\n\n年基本实现社会主义现代化；从二0 三五年到本世纪中叶把我国建成富强民主文明和谐美\n\n丽的社会主义现代化强国。\n\n——摘自《中国共产党第二十次全国代表大会关于十九届中央委员会报告的决议》\n\n请回答：\n\n（1）分析新时代十年“党和国家事业取得历史性成就、发生历史性变革\"所体现的以人民\n\n为中心的发展思想。（5 分）\n\n（2）中国式现代化是中国共产党和中国人民长期实践探索的成果，是一项伟大而艰巨的事\n\n业。结合党的十八大以来的理论和实践创新突破，分析新时代党怎样“成功推进和拓展了\n\n中国式现代化”。（5 分）"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n（1）考查新时代十周年的热点，运用历史性成就和历史性变革，结合三件大事，坚持人民\n至上的中心思想。\n（2）以理论和实践创新的角度，结合党的理论是对人类社会发展规律、社会主义建设规律、\n共产党执政规律对理论的深化，说明推进中国式现代化的本质要求及基本原则及战略导向。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2023-35-75",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "聚创考研公开整理分析题",
+        "url": "https://github.com/TsekaLuk/Kaoyan-Politics-Papers/tree/main/solutions/2023",
+        "year": 2023,
+        "locator": "第 35 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-36",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 36
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "结合材料回答问题：\n\n材料1：\n\n1945 年4 月21 日，毛泽东在党的七大预备会议上的报告指出：\"我们大会的方针是什\n\n么呢？应该是：团结一致，争取胜利。简单讲，就是一个团结，一个胜利。胜利是指我们\n\n的目标，团结是指我们的阵线，我们的队伍。我们要有一个团结的队伍去打倒我们的敌人，\n\n争取胜利；而队伍中间最主要的、起领导作用的，是我们的党。没有我们的党，中国人民\n\n要胜利是不可能的。\"\n\n“过去常说，团结得像一个人一样，那是写文章的辞藻。我们这回说，团结得像一个\n\n和睦的家庭一样。要知道，一个队伍经常是不大整齐的，所以就要常常喊看齐，向左看齐，\n\n向右看齐，向中间看齐。我们要向中央基准看齐，向大会基准看齐。看齐是原则，有偏差\n\n是实际生活，有了偏差，就喊看齐\"\"在党内，在革命队伍内，我们有一条方针，就是团结，\n\n在原则基础上的团结\"。\n\n——摘自《毛泽东文集》第三卷\n\n材料2\n\n1978 年12 月13 日，邓小平在中央工作会议上的讲话指出：“这次会议开了一个多月\n\n了，就要结束了。中央提出了把全党工作的重心转到实现四个现代化上来的根本指导方针，\n\n解决了过去遗留下来的一系列重大问题，必将使全党、全军和全国各族人民提高斗志，增\n\n强信心，加强团结。”\n\n“加强全国各族人民的团结，首先要加强全党的团结，特别是要加强党的领导核心的\n\n团结。我们党的团结，是建立在马列主义、毛泽东思想基础上的团结。党内要分清理论是\n\n非、路线是非，要开展批评和自我批评，互相帮助，互相监督，克服各种错误思想。\"\n\n“只要我们大家团结一致，同心同德，解放思想，开动脑筋，学会原来不懂的东西，\n\n我们就一定能够加快新长征的步伐。让我们在党中央和国务院的领导下，为改变我国的落\n\n后面貌，把我国建成现代化的社会主义强国而奋勇前进！”\n\n——摘自《邓小平文选》第二卷\n\n材料3：\n\n2022 年1 月30 日，习近平总书记在春节团拜会上的讲话中指出：“一百年来，党和人\n\n民取得的一切成就都是团结奋斗的结果，团结奋斗是中国共产党和中国人民最显著的精神\n\n标识。百年奋斗历史告诉我们，团结就是力量，奋斗开创未来：能团结奋斗的民族才有前\n\n途，能团结奋斗的政党才能立于不败之地。百年奋斗历史还告诉我们，围绕明确奋斗目标\n\n形成的团结才是最牢固的团结，依靠紧密团结进行的奋斗才是最有力的奋斗”\n\n2022 年10 月16 日，习近平总书记在党的二十大报告中指出：“全面建设社会主义现\n\n代化国家、全面推进中华民族伟大复兴，关键在党。\"\n\n“全党必须牢记，坚持党的全面领导是坚持和发展中国特色社会主义的必由之路，中\n\n国特色社会主义是实现中华民族伟大复兴的必由之路，团结奋斗是中国人民创造历史伟业\n\n的必由之路，贯彻新发展理念是新时代我国发展壮大的必由之路，全面从严治党是党永葆\n\n生机活力、走好新的赶考之路的必由之路。”\n\n“党用伟大奋斗创造了百年伟业，也一定能用新的伟大奋斗创造新的伟业。全党全军\n\n全国各族人民要紧密团结在党中央周围，牢记空谈误国、实干兴邦，坚定信心、同心同德，\n\n埋头苦干、奋勇前进，为全面建设社会主义现代化国家、全面推进中华民族伟大复兴而团\n\n结奋斗！”\n\n——摘自《习近平谈治国理政》第四卷、习近平《高举中国特色社会主义伟大旗帜，为全\n\n面建设社会主义现代化国家而团结奋斗——在中国共产党第二十次全国代表大会上的报\n\n告》\n\n请回答：\n\n（1）结合当时的形势和党的任务，如何理解毛泽东强调“有了偏差，就喊看齐”的重要性。\n\n（2）团结奋斗是中国共产党和中国人民最显著的精神标识。如何理解“一百年来，党和人\n\n民取得的一切成就都是团结奋斗的结果”。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n（1）抗战胜利前夕，即将彻底打败日本帝国主义，召开空前团结的大会，中共七大党的七\n大在党的历史上具有重要里程碑意义，标志着我们党在政治上思想上组织上走向了成熟。\n（2）结合团结奋斗是中国共产党和中国人民最显著的精神标识，结合党百年取得的重大成\n就，说明团结奋斗的重要性。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2023-36-75",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "聚创考研公开整理分析题",
+        "url": "https://github.com/TsekaLuk/Kaoyan-Politics-Papers/tree/main/solutions/2023",
+        "year": 2023,
+        "locator": "第 36 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-37",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 37
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "结合材料回答问题：材料1\n\n伟大的精神滋养伟大的事业。从“两弹一星”到载人航天，从杂交水稻到量子计算机，我\n\n国每一项举世瞩目科技成就的问世，都离不开一代代科技工作者的矢志报国、奋力攻关。\n\n改革开放以来，我国科技界涌现出的榜样既有铸造\"天眼\"的南仁东、探测深地的黄大\n\n年、扎根高原的钟扬等，还有依然砥砺前行的孙家栋、黄旭华、屠呦呦等，他们以科学报\n\n国的品行和攻坚克难的毅力生动诠释了以爱国主义为底色的科学家精神。\n\n习近平总书记指出：“在中华民族伟大复兴的征程上，一代又一代科学家心系祖国和\n\n人民，不畏艰难，无私奉献，为科学技术进步、人民生活改善，中华民族发展作出了重大\n\n贡献。新时代需要继承发扬以国家民族命运为己任的爱国主义精神，更需要继续发扬以爱\n\n国主义为底色的科学家精神。”\n\n——摘编自《光明日报》（2020 年9 月14 日），人民网（2022 年11 月16 日）\n\n材料2\n\n钱七虎是陆军工程大学救援，中国工程院首批院士，中国舰队防护工程理论的英基人、\n\n防护工程学科的创立者。\n\n防护工程被誉为一个国家的“地下钢铁长城”，也是钱七晚毕生钻研的课题，60 多年\n\n前，钱七虎从国外学成回国后，积极投身于国家的现代防护工程建设事业，60 多年来。钱\n\n七虎始终坚守爱党、报国、强军的赤子情怀，战斗在大山深处，戈壁荒漠、边形海岛等工\n\n程一线，克服了环境艰苦、条件不足、问题复杂的诸多困难，成功研制出裁阅首套爆炸压\n\n力模拟器，创建了我国防护工程学科和人才培养体系，建立了我国城市人防工程毁伤理论\n\n模型和分析方法。\n\n近年来，钱七虎带领团队勇攀科技高峰，建立了从浅埋工程到深埋工程防护，从草体\n\n工程到工程体系防护，从常规抗力到超高抗力防护等学术理论与技术体系，制定了我国首\n\n部人防工程防护标准，解决了核武器和常规武器工程防护一系列关键技术准题。为我国战\n\n略工程装上了“金钟军”，作为多个国家重大工程的专家组成员，钱七虎在港珠澳大桥，\n\n雄安新区、南水北调工程，西气东输工程，能源地下储备等方面提出了切实可行的重大建\n\n议，由于贡献突出，获得2018 年度国家最高科学技术奖，2022 年被授予\"八一勋章\"。\n\n创新决定未来，创造引领未来。现在，我国经济社会发展比过去任何时候都更加富要\n\n技术创新，更加需要把原始创新能力提升到突出的位置，当代青年生逢其时，越展才干的\n\n舞台无比广阔，要大力弘扬科学家精神，让青春在全面建设社会主义现代化国家的实践中\n\n绽放绚丽之花。\n\n——摘编自（人民日报》（2020 年9 月15 日）、《光明日报》（2022 年8 月1 日）\n\n请回答：\n\n（1）为什么新时代“更需要继续发扬以爱国主义为底色的科学家精神”？（6 分）\n\n（2）钱七虎为国铸盾的科学实践，对当代青年进行创新创造有何启示？（4 分）"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n（1）考查实现中国精神的内涵、实现中国梦必须弘扬中国精神。爱国主义是中国精神\n的重要内容，实现中国梦必须弘扬中国精神，中国精神是凝聚民族复兴的磅礴伟力，是凝\n聚中国力量的精神纽带、激发创新创造的精神动力、推进复兴伟业的精神支柱。\n（2）考查以改革创新为核心的时代精神、做改革创新的生力军。新时代好青年要以钱\n七虎为榜样，努力做改革创新的生力军。第一，要树立改革创新的自觉意识：增强改革创\n新的责任感；树立敢于突破陈规的意识；树立大胆探索未知领域的信心。第二，要增强改\n革创新的能力本领：夯实创新基础；培养创新思维：投身创新实践。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2023-37-75",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "聚创考研公开整理分析题",
+        "url": "https://github.com/TsekaLuk/Kaoyan-Politics-Papers/tree/main/solutions/2023",
+        "year": 2023,
+        "locator": "第 37 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2023-38",
+    "exam": {
+      "subject": "politics",
+      "paper": "2023 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2023,
+      "question_number": 38
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "结合材料回答问题：\n\n材料1\n\n在世界百年未有之大变局中，人类发展进入具有里程碑意义的时刻，2022 年11 月15\n\n日，在二十国集团领导人第十七次峰会开幕的当天，联合国宣布世界人口达到了80 亿，联\n\n合国秘书长古特雷斯在其发表的题为《80 亿人口，一个人类》署名文章中表示：人类发展\n\n抵达这一里程碑的时刻，是庆祝多样性和进步的胜利。他同时指出，人类大家庭在日益壮\n\n大的同时，不平等问题也愈发严重，世界正逐渐走向分裂，粮食、能源危机对发展中经济\n\n体冲击最大，这也是人类思考对地球负起共同责任的时刻。\n\n习近平总书记在党的二十大报告中指出：当前，世界之变、时代之变、历史之变正以\n\n前所未有的方式展开，人类社会面临前所未有的挑战，世界这一次站在历史的十字路口，\n\n何去何从取决于各国人民的抉择。\n\n——摘编自《人民日报》（2022 年10 月17 日）、新华社（2022 年11 月16 日）\n\n材料2\n\n当前世界经济面临衰退风险，发展中国家首当其中。作为全球80 亿人口的重要组成部分，\n\n中国始终把自身发展位置于人类发展的坐标系中，始终想着广大发展中国家的难处，照顾\n\n广大发展中国家，关切维护世界和平、促进共同发展。\n\n作为在全球范围内以发展促民生典范的共建“一带一路”倡议，截至2021 年底，中国\n\n在24 个沿线国家建设79 家境外经贸合作，累计投资430 亿美元，为当地创建了46 万个就\n\n业岗位，据世界银行研究评估：共建“一带一路”将使相关国家160 万人摆脱极端贫困，\n\n3200 万人口摆脱中度贫困，并将使参与过贸易增长2.8%至9.7%，全球贸易增长1.7%至6.2%，\n\n全球收入增加0.1%至2.9%。\n\n中国提出的全球发展倡议，得到联合国等国际组织和众多国家响应，目前已有100 多\n\n个国家表示支持，60 余国加入“全球发展倡议之友小组”，为动荡变革的世界注入稳定性\n\n和正能量。正如联合国秘书长古特雷斯所说：在帮助发展中国家共同发展方面，中国所做\n\n的努力无可比拟。\n\n针对人类发展面临的前所未有之挑战，习近平主席在二十国集团领导人峰会上发表重\n\n要讲话中强调，各国要树立人类命运共同体意识，让团结代替分裂，合作代替对抗，包容\n\n代替排他，这为“世界怎么了，我们怎么办”的时代课题提供了中国答案。\n\n——摘编自《光明日报》（2022 年6 月11 日）、新华网（2022 年9 月14 日、11 月22 日）\n\n请回答：\n\n（1）为什么说“世界又一次站在历史的十字路口”（5 分）\n\n（2）中国在帮助发展中国家共同发展方面所做的巨大贡献，体现出怎样的外交理念与大国\n\n担当？（5 分）"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n（1）结合当前国际背景中的机遇和挑战：当今世界正在经历百年未有之大变局，新冠\n肺炎疫情反复延宕，世界经济脆弱性更加突出，地缘政治局势紧张，全球治理严重缺失，\n粮食和能源等多重危机叠加，人类发展面临重大挑战。面对这些挑战，各国要树立人类命\n运共同体意识，倡导和平、发展、合作、共赢，让团结代替分裂、合作代替对抗、包容代\n替排他，共同破解“世界怎么了、我们怎么办”这一时代课题，共渡难关，共创未来。\n（2）中国将坚定不移走和平发展道路，坚定不移深化改革、扩大开放，坚定不移以中\n国式现代化全面推进中华民族伟大复兴。中国式现代化为人类实现现代化提供了新的选择，\n中国共产党和中国人民为解决人类面临的共同问题提供更多更好的中国智慧、中国方案、\n中国力量。中国始终是世界和平的建设者、全球发展的贡献的维护者、公共产品的提供者、\n地区热点的斡旋者。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2023-38-75",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "聚创考研公开整理分析题",
+        "url": "https://github.com/TsekaLuk/Kaoyan-Politics-Papers/tree/main/solutions/2023",
+        "year": 2023,
+        "locator": "第 38 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  }
+]

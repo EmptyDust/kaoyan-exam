@@ -1,4 +1,4 @@
-# Only reviewed source, generic tests, and bundled rendering dependencies are published.
+# Reviewed source, tests, rendering dependencies, and selected past-paper data are published.
 /*
 !/.github/
 /.github/*
@@ -132,3 +132,51 @@ __pycache__/
 *.log
 node_modules/
 .venv/
+
+# Selected past-paper data; every file must also be listed in the publication manifest.
+!/BANK-SOURCES.md
+!/tests/test_bundled_bank.py
+!/tests/test_publication.py
+!/bank/
+/bank/*
+!/bank/408-past-20??.json
+!/bank/english1-past-20??.json
+!/bank/math1-past-20??.json
+!/bank/politics-past-20??.json
+!/public/assets/
+/public/assets/*
+!/public/assets/metadata/
+/public/assets/metadata/*
+!/public/assets/metadata/past-paper-catalog.json
+!/public/assets/past-papers/
+/public/assets/past-papers/*
+!/public/assets/past-papers/20??/
+/public/assets/past-papers/20??/*
+!/public/assets/past-papers/20??/*.png
+!/resources/
+/resources/*
+!/resources/past-papers/
+/resources/past-papers/*
+!/resources/past-papers/math-english-2010-2026/
+/resources/past-papers/math-english-2010-2026/*
+!/resources/past-papers/math-english-2010-2026/question-images/
+/resources/past-papers/math-english-2010-2026/question-images/*
+!/resources/past-papers/math-english-2010-2026/question-images/english1/
+/resources/past-papers/math-english-2010-2026/question-images/english1/*
+!/resources/past-papers/math-english-2010-2026/question-images/english1/20??/
+/resources/past-papers/math-english-2010-2026/question-images/english1/20??/*
+!/resources/past-papers/math-english-2010-2026/question-images/english1/20??/*.png
+!/resources/past-papers/math-english-2010-2026/question-images/math1/
+/resources/past-papers/math-english-2010-2026/question-images/math1/*
+!/resources/past-papers/math-english-2010-2026/question-images/math1/20??/
+/resources/past-papers/math-english-2010-2026/question-images/math1/20??/*
+!/resources/past-papers/math-english-2010-2026/question-images/math1/20??/*.png
+!/resources/past-papers/politics-2009-2026/
+/resources/past-papers/politics-2009-2026/*
+!/resources/past-papers/politics-2009-2026/question-images/
+/resources/past-papers/politics-2009-2026/question-images/*
+!/resources/past-papers/politics-2009-2026/question-images/politics/
+/resources/past-papers/politics-2009-2026/question-images/politics/*
+!/resources/past-papers/politics-2009-2026/question-images/politics/20??/
+/resources/past-papers/politics-2009-2026/question-images/politics/20??/*
+!/resources/past-papers/politics-2009-2026/question-images/politics/20??/*.png

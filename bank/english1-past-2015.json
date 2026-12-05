@@ -1,0 +1,4372 @@
+[
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-01",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 1,
+      "material_group": "english1-2015-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "when"
+            },
+            {
+              "id": "B",
+              "content": "why"
+            },
+            {
+              "id": "C",
+              "content": "how"
+            },
+            {
+              "id": "D",
+              "content": "what"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/cloze-1.png",
+          "alt": "2015 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 1 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-02",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 2,
+      "material_group": "english1-2015-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "defended"
+            },
+            {
+              "id": "B",
+              "content": "concluded"
+            },
+            {
+              "id": "C",
+              "content": "withdrawn"
+            },
+            {
+              "id": "D",
+              "content": "advised"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/cloze-1.png",
+          "alt": "2015 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 2 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-03",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 3,
+      "material_group": "english1-2015-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "for"
+            },
+            {
+              "id": "B",
+              "content": "with"
+            },
+            {
+              "id": "C",
+              "content": "on"
+            },
+            {
+              "id": "D",
+              "content": "by"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/cloze-1.png",
+          "alt": "2015 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 3 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-04",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 4,
+      "material_group": "english1-2015-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "compared"
+            },
+            {
+              "id": "B",
+              "content": "sought"
+            },
+            {
+              "id": "C",
+              "content": "separated"
+            },
+            {
+              "id": "D",
+              "content": "connected"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/cloze-1.png",
+          "alt": "2015 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 4 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-05",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 5,
+      "material_group": "english1-2015-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "tests"
+            },
+            {
+              "id": "B",
+              "content": "objects"
+            },
+            {
+              "id": "C",
+              "content": "samples"
+            },
+            {
+              "id": "D",
+              "content": "examples"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/cloze-1.png",
+          "alt": "2015 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 5 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-06",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 6,
+      "material_group": "english1-2015-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "insignificant"
+            },
+            {
+              "id": "B",
+              "content": "unexpected"
+            },
+            {
+              "id": "C",
+              "content": "unreliable"
+            },
+            {
+              "id": "D",
+              "content": "incredible"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/cloze-1.png",
+          "alt": "2015 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 6 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-07",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 7,
+      "material_group": "english1-2015-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "visit"
+            },
+            {
+              "id": "B",
+              "content": "miss"
+            },
+            {
+              "id": "C",
+              "content": "seek"
+            },
+            {
+              "id": "D",
+              "content": "know"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/cloze-1.png",
+          "alt": "2015 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 7 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-08",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 8,
+      "material_group": "english1-2015-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "resemble"
+            },
+            {
+              "id": "B",
+              "content": "influence"
+            },
+            {
+              "id": "C",
+              "content": "favor"
+            },
+            {
+              "id": "D",
+              "content": "surpass"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/cloze-1.png",
+          "alt": "2015 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 8 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-09",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 9,
+      "material_group": "english1-2015-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "again"
+            },
+            {
+              "id": "B",
+              "content": "also"
+            },
+            {
+              "id": "C",
+              "content": "instead"
+            },
+            {
+              "id": "D",
+              "content": "thus"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/cloze-1.png",
+          "alt": "2015 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 9 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-10",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 10,
+      "material_group": "english1-2015-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Meanwhile"
+            },
+            {
+              "id": "B",
+              "content": "Furthermore"
+            },
+            {
+              "id": "C",
+              "content": "Likewise"
+            },
+            {
+              "id": "D",
+              "content": "Perhaps"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/cloze-1.png",
+          "alt": "2015 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 10 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-11",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 11,
+      "material_group": "english1-2015-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "about"
+            },
+            {
+              "id": "B",
+              "content": "to"
+            },
+            {
+              "id": "C",
+              "content": "from"
+            },
+            {
+              "id": "D",
+              "content": "like"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/cloze-1.png",
+          "alt": "2015 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 11 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-12",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 12,
+      "material_group": "english1-2015-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "drive"
+            },
+            {
+              "id": "B",
+              "content": "observe"
+            },
+            {
+              "id": "C",
+              "content": "confuse"
+            },
+            {
+              "id": "D",
+              "content": "limit"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/cloze-1.png",
+          "alt": "2015 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 12 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-13",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 13,
+      "material_group": "english1-2015-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "according to"
+            },
+            {
+              "id": "B",
+              "content": "rather than"
+            },
+            {
+              "id": "C",
+              "content": "regardless of"
+            },
+            {
+              "id": "D",
+              "content": "along with"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/cloze-1.png",
+          "alt": "2015 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 13 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-14",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 14,
+      "material_group": "english1-2015-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "chances"
+            },
+            {
+              "id": "B",
+              "content": "responses"
+            },
+            {
+              "id": "C",
+              "content": "missions"
+            },
+            {
+              "id": "D",
+              "content": "benefits"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/cloze-1.png",
+          "alt": "2015 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 14 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-15",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 15,
+      "material_group": "english1-2015-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "later"
+            },
+            {
+              "id": "B",
+              "content": "slower"
+            },
+            {
+              "id": "C",
+              "content": "faster"
+            },
+            {
+              "id": "D",
+              "content": "earlier"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/cloze-1.png",
+          "alt": "2015 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 15 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-16",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 16,
+      "material_group": "english1-2015-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "forecast"
+            },
+            {
+              "id": "B",
+              "content": "remember"
+            },
+            {
+              "id": "C",
+              "content": "understand"
+            },
+            {
+              "id": "D",
+              "content": "express"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/cloze-1.png",
+          "alt": "2015 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 16 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-17",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 17,
+      "material_group": "english1-2015-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "unpredictable"
+            },
+            {
+              "id": "B",
+              "content": "contributory"
+            },
+            {
+              "id": "C",
+              "content": "controllable"
+            },
+            {
+              "id": "D",
+              "content": "disruptive"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/cloze-1.png",
+          "alt": "2015 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 17 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-18",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 18,
+      "material_group": "english1-2015-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "endeavor"
+            },
+            {
+              "id": "B",
+              "content": "decision"
+            },
+            {
+              "id": "C",
+              "content": "arrangement"
+            },
+            {
+              "id": "D",
+              "content": "tendency"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/cloze-1.png",
+          "alt": "2015 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 18 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-19",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 19,
+      "material_group": "english1-2015-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "political"
+            },
+            {
+              "id": "B",
+              "content": "religious"
+            },
+            {
+              "id": "C",
+              "content": "ethnic"
+            },
+            {
+              "id": "D",
+              "content": "economic"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/cloze-1.png",
+          "alt": "2015 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 19 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-20",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 20,
+      "material_group": "english1-2015-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "see"
+            },
+            {
+              "id": "B",
+              "content": "show"
+            },
+            {
+              "id": "C",
+              "content": "prove"
+            },
+            {
+              "id": "D",
+              "content": "tell"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/cloze-1.png",
+          "alt": "2015 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 20 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-21",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 21,
+      "material_group": "english1-2015-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "According to the first two paragraphs, King Juan Carl of Spain____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "eased his relationship with his rivals."
+            },
+            {
+              "id": "B",
+              "content": "used to enjoy high public support."
+            },
+            {
+              "id": "C",
+              "content": "was unpopular among European royals."
+            },
+            {
+              "id": "D",
+              "content": "ended his reign in embarrassment."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/reading1-3.png",
+          "alt": "2015 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 21 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-22",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 22,
+      "material_group": "english1-2015-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Monarchs are kept as heads of state in Europe mostly____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "to give voters more public figures to look up to."
+            },
+            {
+              "id": "B",
+              "content": "to achieve a balance between tradition and reality."
+            },
+            {
+              "id": "C",
+              "content": "owing to their undoubted and respectable status."
+            },
+            {
+              "id": "D",
+              "content": "due to their everlasting political embodiment."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/reading1-3.png",
+          "alt": "2015 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 22 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-23",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 23,
+      "material_group": "english1-2015-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Which of the following is shown to be odd, according to Paragraph 4?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Aristocrats' excessive reliance on inherited wealth."
+            },
+            {
+              "id": "B",
+              "content": "The role of the nobility in modern democracies."
+            },
+            {
+              "id": "C",
+              "content": "The simple lifestyle of the aristocratic families."
+            },
+            {
+              "id": "D",
+              "content": "The nobility's adherence to their privileges."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/reading1-3.png",
+          "alt": "2015 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 23 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-24",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 24,
+      "material_group": "english1-2015-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The British royals \"have most to fear\" because Charles____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "fails to adapt himself to his future role."
+            },
+            {
+              "id": "B",
+              "content": "fails to change his lifestyle as advised."
+            },
+            {
+              "id": "C",
+              "content": "takes republicans as his potential allies."
+            },
+            {
+              "id": "D",
+              "content": "takes a tough line on political issues."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/reading1-3.png",
+          "alt": "2015 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 24 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-25",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 25,
+      "material_group": "english1-2015-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Which of the following is the best title of the text?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Carlos, Glory and Disgrace Combined"
+            },
+            {
+              "id": "B",
+              "content": "Charles, Anxious to Succeed to the Throne"
+            },
+            {
+              "id": "C",
+              "content": "Carlos, a Lesson for All European Monarchs"
+            },
+            {
+              "id": "D",
+              "content": "Charles, Slow to React to the Coming Threats"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/reading1-3.png",
+          "alt": "2015 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 25 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-26",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 26,
+      "material_group": "english1-2015-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The Supreme Court will work out whether, during an arrest, it is legitimate to____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "prevent suspects from deleting their phone contents."
+            },
+            {
+              "id": "B",
+              "content": "search for suspects' mobile phones without a warrant."
+            },
+            {
+              "id": "C",
+              "content": "check suspects' phone contents without being authorized."
+            },
+            {
+              "id": "D",
+              "content": "prohibit suspects from using their mobile phones."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/reading2-5.png",
+          "alt": "2015 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 26 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-27",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 27,
+      "material_group": "english1-2015-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The author's attitude toward California's argument is one of____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "disapproval."
+            },
+            {
+              "id": "B",
+              "content": "indifference."
+            },
+            {
+              "id": "C",
+              "content": "tolerance."
+            },
+            {
+              "id": "D",
+              "content": "cautiousness."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/reading2-5.png",
+          "alt": "2015 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 27 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-28",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 28,
+      "material_group": "english1-2015-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The author believes that exploring one's phone contents is comparable to____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "going through one's wallet."
+            },
+            {
+              "id": "B",
+              "content": "handling one's historical records."
+            },
+            {
+              "id": "C",
+              "content": "scanning one's correspondences."
+            },
+            {
+              "id": "D",
+              "content": "getting into one's residence."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/reading2-5.png",
+          "alt": "2015 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 28 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-29",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 29,
+      "material_group": "english1-2015-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "In Paragraphs 5 and 6, the author shows his concern that____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "principles are hard to be clearly expressed."
+            },
+            {
+              "id": "B",
+              "content": "the court is giving police less room for action."
+            },
+            {
+              "id": "C",
+              "content": "phones are used to store sensitive information."
+            },
+            {
+              "id": "D",
+              "content": "citizens' privacy is not effectively protected."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/reading2-5.png",
+          "alt": "2015 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 29 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-30",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 30,
+      "material_group": "english1-2015-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Orin Kerr's comparison is quoted to indicate that____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "the Constitution should be implemented flexibly."
+            },
+            {
+              "id": "B",
+              "content": "principles of the Constitution should never be altered."
+            },
+            {
+              "id": "C",
+              "content": "California's argument violates principles of the Constitution."
+            },
+            {
+              "id": "D",
+              "content": "new technology requires reinterpretation of the Constitution."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/reading2-5.png",
+          "alt": "2015 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 30 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-31",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 31,
+      "material_group": "english1-2015-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "It can be learned from Paragraph 1 that____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Science intends to simplify its peer-review process."
+            },
+            {
+              "id": "B",
+              "content": "journals are strengthening their statistical checks."
+            },
+            {
+              "id": "C",
+              "content": "few journals are blamed for mistakes in data analysis."
+            },
+            {
+              "id": "D",
+              "content": "lack of data analysis is common in research projects."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/reading3-7.png",
+          "alt": "2015 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 31 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-32",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 32,
+      "material_group": "english1-2015-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The phrase \"flagged up\" (Para. 2) is the closest in meaning to____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "found."
+            },
+            {
+              "id": "B",
+              "content": "revised."
+            },
+            {
+              "id": "C",
+              "content": "marked."
+            },
+            {
+              "id": "D",
+              "content": "stored."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/reading3-7.png",
+          "alt": "2015 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 32 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-33",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 33,
+      "material_group": "english1-2015-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Giovanni Parmigiani believes that the establishment of the SBoRE may____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "pose a threat to all its peers."
+            },
+            {
+              "id": "B",
+              "content": "meet with strong opposition."
+            },
+            {
+              "id": "C",
+              "content": "increase Science's circulation."
+            },
+            {
+              "id": "D",
+              "content": "set an example for other journals."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/reading3-7.png",
+          "alt": "2015 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 33 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-34",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 34,
+      "material_group": "english1-2015-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "David Vaux holds that what Science is doing now____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "adds to researchers' workload."
+            },
+            {
+              "id": "B",
+              "content": "diminishes the role of reviewers."
+            },
+            {
+              "id": "C",
+              "content": "has room for further improvement."
+            },
+            {
+              "id": "D",
+              "content": "is to fail in the foreseeable future."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/reading3-7.png",
+          "alt": "2015 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 34 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-35",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 35,
+      "material_group": "english1-2015-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Which of the following is the best title of the text?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Science Joins Push to Screen Statistics in Papers"
+            },
+            {
+              "id": "B",
+              "content": "Professional Statisticians Deserve More Respect"
+            },
+            {
+              "id": "C",
+              "content": "Data Analysis Finds Its Way onto Editors' Desks"
+            },
+            {
+              "id": "D",
+              "content": "Statisticians Are Coming Back with Science"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/reading3-7.png",
+          "alt": "2015 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 35 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-36",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 36,
+      "material_group": "english1-2015-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "According to the first two paragraphs, Elisabeth was upset by____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "the consequences of the current sorting mechanism."
+            },
+            {
+              "id": "B",
+              "content": "companies' financial loss due to immoral practices."
+            },
+            {
+              "id": "C",
+              "content": "governmental ineffectiveness on moral issues."
+            },
+            {
+              "id": "D",
+              "content": "the wide misuse of integrity among institutions."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/reading4-9.png",
+          "alt": "2015 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 36 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-37",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 37,
+      "material_group": "english1-2015-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "It can be inferred from Paragraph 3 that____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Glenn Mulcaire may deny phone hacking as a crime."
+            },
+            {
+              "id": "B",
+              "content": "more journalists may be found guilty of phone hacking."
+            },
+            {
+              "id": "C",
+              "content": "Andy Coulson should be held innocent of the charge."
+            },
+            {
+              "id": "D",
+              "content": "phone hacking will be accepted on certain occasions."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/reading4-9.png",
+          "alt": "2015 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 37 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-38",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 38,
+      "material_group": "english1-2015-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The author believes that Rebekah Brooks's defence____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "was hardly convincing."
+            },
+            {
+              "id": "B",
+              "content": "centered on trivial issues."
+            },
+            {
+              "id": "C",
+              "content": "revealed a cunning personality."
+            },
+            {
+              "id": "D",
+              "content": "was part of a conspiracy."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/reading4-9.png",
+          "alt": "2015 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 38 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-39",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 39,
+      "material_group": "english1-2015-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The author holds that the current collective doctrine shows"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "a marginalized lifestyle."
+            },
+            {
+              "id": "B",
+              "content": "unfair wealth distribution."
+            },
+            {
+              "id": "C",
+              "content": "generally distorted values."
+            },
+            {
+              "id": "D",
+              "content": "a rigid moral code."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/reading4-9.png",
+          "alt": "2015 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 39 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-40",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 40,
+      "material_group": "english1-2015-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Which of the following is suggested in the last paragraph?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "The quality of writings is of primary importance."
+            },
+            {
+              "id": "B",
+              "content": "Moral awareness matters in editing a newspaper."
+            },
+            {
+              "id": "C",
+              "content": "Common humanity is central to news reporting."
+            },
+            {
+              "id": "D",
+              "content": "Journalists need stricter industrial regulations."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/reading4-9.png",
+          "alt": "2015 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 40 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-41",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 41,
+      "material_group": "english1-2015-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 41 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/newtype-11.png",
+          "alt": "2015 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/newtype-12.png",
+          "alt": "2015 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 41 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-42",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 42,
+      "material_group": "english1-2015-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 42 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/newtype-11.png",
+          "alt": "2015 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/newtype-12.png",
+          "alt": "2015 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "E",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "E"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 42 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-43",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 43,
+      "material_group": "english1-2015-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 43 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/newtype-11.png",
+          "alt": "2015 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/newtype-12.png",
+          "alt": "2015 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "G",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "G"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 43 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-44",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 44,
+      "material_group": "english1-2015-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 44 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/newtype-11.png",
+          "alt": "2015 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/newtype-12.png",
+          "alt": "2015 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 44 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-45",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 45,
+      "material_group": "english1-2015-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 45 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/newtype-11.png",
+          "alt": "2015 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/newtype-12.png",
+          "alt": "2015 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 45 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-46",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 46
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（46）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/translation.png",
+          "alt": "2015 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 46 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-47",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 47
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（47）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/translation.png",
+          "alt": "2015 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 47 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-48",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 48
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（48）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/translation.png",
+          "alt": "2015 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 48 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-49",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 49
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（49）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/translation.png",
+          "alt": "2015 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 49 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-50",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 50
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（50）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/translation.png",
+          "alt": "2015 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 50 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-51",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "五、写作 Part A",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 51
+    },
+    "knowledge_points": [
+      "五、写作 Part A"
+    ],
+    "score": 10,
+    "suggested_minutes": 12,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/writing-51.png",
+          "alt": "2015 英语一 第 51 题 写作原题材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 10,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 51 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2015-52",
+    "exam": {
+      "subject": "english1",
+      "paper": "2015 年 英语一 真题",
+      "section": "六、写作 Part B",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2015,
+      "question_number": 52
+    },
+    "knowledge_points": [
+      "六、写作 Part B"
+    ],
+    "score": 20,
+    "suggested_minutes": 12,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2015/writing-52.png",
+          "alt": "2015 英语一 第 52 题 写作原题材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 20,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+    "references": [
+      {
+        "id": "english1-2015-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2015 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2015-english-one/",
+        "year": 2015,
+        "locator": "第 52 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  }
+]

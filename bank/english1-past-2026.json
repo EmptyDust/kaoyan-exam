@@ -1,0 +1,4372 @@
+[
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-01",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 1,
+      "material_group": "english1-2026-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Still"
+            },
+            {
+              "id": "B",
+              "content": "Therefore"
+            },
+            {
+              "id": "C",
+              "content": "Afterward"
+            },
+            {
+              "id": "D",
+              "content": "Instead"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/cloze-1.png",
+          "alt": "2026 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 1 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-02",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 2,
+      "material_group": "english1-2026-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "reviewing"
+            },
+            {
+              "id": "B",
+              "content": "narrating"
+            },
+            {
+              "id": "C",
+              "content": "ignoring"
+            },
+            {
+              "id": "D",
+              "content": "dominating"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/cloze-1.png",
+          "alt": "2026 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 2 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-03",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 3,
+      "material_group": "english1-2026-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "reason"
+            },
+            {
+              "id": "B",
+              "content": "area"
+            },
+            {
+              "id": "C",
+              "content": "clue"
+            },
+            {
+              "id": "D",
+              "content": "belief"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/cloze-1.png",
+          "alt": "2026 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 3 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-04",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 4,
+      "material_group": "english1-2026-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Balancing"
+            },
+            {
+              "id": "B",
+              "content": "Distinguishing"
+            },
+            {
+              "id": "C",
+              "content": "Combining"
+            },
+            {
+              "id": "D",
+              "content": "Introducing"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/cloze-1.png",
+          "alt": "2026 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 4 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-05",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 5,
+      "material_group": "english1-2026-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "prospects"
+            },
+            {
+              "id": "B",
+              "content": "outcomes"
+            },
+            {
+              "id": "C",
+              "content": "ambitions"
+            },
+            {
+              "id": "D",
+              "content": "sentiments"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/cloze-1.png",
+          "alt": "2026 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 5 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-06",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 6,
+      "material_group": "english1-2026-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "At first"
+            },
+            {
+              "id": "B",
+              "content": "By comparison"
+            },
+            {
+              "id": "C",
+              "content": "For instance"
+            },
+            {
+              "id": "D",
+              "content": "In general"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/cloze-1.png",
+          "alt": "2026 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 6 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-07",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 7,
+      "material_group": "english1-2026-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "test"
+            },
+            {
+              "id": "B",
+              "content": "copy"
+            },
+            {
+              "id": "C",
+              "content": "link"
+            },
+            {
+              "id": "D",
+              "content": "save"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/cloze-1.png",
+          "alt": "2026 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 7 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-08",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 8,
+      "material_group": "english1-2026-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "upon"
+            },
+            {
+              "id": "B",
+              "content": "beyond"
+            },
+            {
+              "id": "C",
+              "content": "through"
+            },
+            {
+              "id": "D",
+              "content": "before"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/cloze-1.png",
+          "alt": "2026 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 8 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-09",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 9,
+      "material_group": "english1-2026-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "explore"
+            },
+            {
+              "id": "B",
+              "content": "recall"
+            },
+            {
+              "id": "C",
+              "content": "simplify"
+            },
+            {
+              "id": "D",
+              "content": "cherish"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/cloze-1.png",
+          "alt": "2026 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 9 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-10",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 10,
+      "material_group": "english1-2026-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "recover"
+            },
+            {
+              "id": "B",
+              "content": "arrange"
+            },
+            {
+              "id": "C",
+              "content": "reserve"
+            },
+            {
+              "id": "D",
+              "content": "analyze"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/cloze-1.png",
+          "alt": "2026 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 10 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-11",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 11,
+      "material_group": "english1-2026-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "localized"
+            },
+            {
+              "id": "B",
+              "content": "normalized"
+            },
+            {
+              "id": "C",
+              "content": "randomized"
+            },
+            {
+              "id": "D",
+              "content": "customized"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/cloze-1.png",
+          "alt": "2026 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 11 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-12",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 12,
+      "material_group": "english1-2026-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "At best"
+            },
+            {
+              "id": "B",
+              "content": "To the contrary"
+            },
+            {
+              "id": "C",
+              "content": "By definition"
+            },
+            {
+              "id": "D",
+              "content": "In this way"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/cloze-1.png",
+          "alt": "2026 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 12 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-13",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 13,
+      "material_group": "english1-2026-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "divisions"
+            },
+            {
+              "id": "B",
+              "content": "expectations"
+            },
+            {
+              "id": "C",
+              "content": "concerns"
+            },
+            {
+              "id": "D",
+              "content": "values"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/cloze-1.png",
+          "alt": "2026 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 13 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-14",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 14,
+      "material_group": "english1-2026-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "pressures"
+            },
+            {
+              "id": "B",
+              "content": "mysteries"
+            },
+            {
+              "id": "C",
+              "content": "understandings"
+            },
+            {
+              "id": "D",
+              "content": "suspicions"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/cloze-1.png",
+          "alt": "2026 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 14 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-15",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 15,
+      "material_group": "english1-2026-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Approximately"
+            },
+            {
+              "id": "B",
+              "content": "Additionally"
+            },
+            {
+              "id": "C",
+              "content": "Alternatively"
+            },
+            {
+              "id": "D",
+              "content": "Accidentally"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/cloze-1.png",
+          "alt": "2026 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 15 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-16",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 16,
+      "material_group": "english1-2026-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "deal with"
+            },
+            {
+              "id": "B",
+              "content": "result from"
+            },
+            {
+              "id": "C",
+              "content": "contribute to"
+            },
+            {
+              "id": "D",
+              "content": "focus on"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/cloze-1.png",
+          "alt": "2026 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 16 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-17",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 17,
+      "material_group": "english1-2026-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "starting"
+            },
+            {
+              "id": "B",
+              "content": "checking"
+            },
+            {
+              "id": "C",
+              "content": "relying"
+            },
+            {
+              "id": "D",
+              "content": "working"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/cloze-1.png",
+          "alt": "2026 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 17 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-18",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 18,
+      "material_group": "english1-2026-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "apart from"
+            },
+            {
+              "id": "B",
+              "content": "such as"
+            },
+            {
+              "id": "C",
+              "content": "regardless of"
+            },
+            {
+              "id": "D",
+              "content": "prior to"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/cloze-1.png",
+          "alt": "2026 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 18 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-19",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 19,
+      "material_group": "english1-2026-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "imitation"
+            },
+            {
+              "id": "B",
+              "content": "appreciation"
+            },
+            {
+              "id": "C",
+              "content": "preservation"
+            },
+            {
+              "id": "D",
+              "content": "consumption"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/cloze-1.png",
+          "alt": "2026 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 19 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-20",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 20,
+      "material_group": "english1-2026-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "replace"
+            },
+            {
+              "id": "B",
+              "content": "seize"
+            },
+            {
+              "id": "C",
+              "content": "share"
+            },
+            {
+              "id": "D",
+              "content": "reflect"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/cloze-1.png",
+          "alt": "2026 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 20 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-21",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 21,
+      "material_group": "english1-2026-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "What can be learned about donkeys from Paragraph 1?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "They seemed mysterious to human ancestors."
+            },
+            {
+              "id": "B",
+              "content": "They underwent multiple domestication events."
+            },
+            {
+              "id": "C",
+              "content": "They were tamed at an earlier time than horses."
+            },
+            {
+              "id": "D",
+              "content": "They were vividly portrayed by ancient travelers."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/reading1-3.png",
+          "alt": "2026 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 21 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-22",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 22,
+      "material_group": "english1-2026-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "What message is conveyed in Brooks' statement?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "The earliest habitats of donkeys are hardly traceable."
+            },
+            {
+              "id": "B",
+              "content": "It is increasingly easy to read donkeys' DNA sequences."
+            },
+            {
+              "id": "C",
+              "content": "Written accounts contain vital clues for donkey research."
+            },
+            {
+              "id": "D",
+              "content": "Genetic analysis offers insight into the history of donkeys."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/reading1-3.png",
+          "alt": "2026 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 22 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-23",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 23,
+      "material_group": "english1-2026-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "In their study, the researchers investigated how donkeys ____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "dispersed widely in the world."
+            },
+            {
+              "id": "B",
+              "content": "survived with the help of herders."
+            },
+            {
+              "id": "C",
+              "content": "developed certain behavioral traits."
+            },
+            {
+              "id": "D",
+              "content": "adapted to the changing environment."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/reading1-3.png",
+          "alt": "2026 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 23 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-24",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 24,
+      "material_group": "english1-2026-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "As to why the original domestication of donkeys happened, Orlando ____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "challenges conventional ideas."
+            },
+            {
+              "id": "B",
+              "content": "provides a possible explanation."
+            },
+            {
+              "id": "C",
+              "content": "calls for evidence from the Sahara."
+            },
+            {
+              "id": "D",
+              "content": "holds a different view from Kreier."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/reading1-3.png",
+          "alt": "2026 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 24 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-25",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 25,
+      "material_group": "english1-2026-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The authors think that their research could help with ____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "greater protection of wildlife."
+            },
+            {
+              "id": "B",
+              "content": "better management of donkeys."
+            },
+            {
+              "id": "C",
+              "content": "recovering early types of donkeys."
+            },
+            {
+              "id": "D",
+              "content": "raising awareness of climate change."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/reading1-3.png",
+          "alt": "2026 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 25 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-26",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 26,
+      "material_group": "english1-2026-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The Art Directors Guild's statement reveals ____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "people's reduced interest in film."
+            },
+            {
+              "id": "B",
+              "content": "film workers' nostalgia for the past."
+            },
+            {
+              "id": "C",
+              "content": "the appeal of Southern California."
+            },
+            {
+              "id": "D",
+              "content": "the gloomy situation of Hollywood."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/reading2-5.png",
+          "alt": "2026 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 26 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-27",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 27,
+      "material_group": "english1-2026-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The example of Georgia is used to illustrate the efforts to ____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "lure production with tax incentives."
+            },
+            {
+              "id": "B",
+              "content": "drive improvements in film facilities."
+            },
+            {
+              "id": "C",
+              "content": "stimulate competition among states."
+            },
+            {
+              "id": "D",
+              "content": "collect funds for film and TV making."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/reading2-5.png",
+          "alt": "2026 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 27 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-28",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 28,
+      "material_group": "english1-2026-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Peak TV passed its peak as ____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "streamers lost their technical advantages."
+            },
+            {
+              "id": "B",
+              "content": "streamers changed their strategic priorities."
+            },
+            {
+              "id": "C",
+              "content": "subscribers grew wary of large platforms."
+            },
+            {
+              "id": "D",
+              "content": "subscribers were unhappy with new shows."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/reading2-5.png",
+          "alt": "2026 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 28 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-29",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 29,
+      "material_group": "english1-2026-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "According to Paragraph 6, California's entertainment industry might face ____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "a decline in product quality."
+            },
+            {
+              "id": "B",
+              "content": "a demand for foreign talent."
+            },
+            {
+              "id": "C",
+              "content": "a brain drain to other places."
+            },
+            {
+              "id": "D",
+              "content": "a dramatic rise in labor costs."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/reading2-5.png",
+          "alt": "2026 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 29 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-30",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 30,
+      "material_group": "english1-2026-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The author concludes the text by emphasizing that California should strive to ____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "maintain its position in the industry."
+            },
+            {
+              "id": "B",
+              "content": "attract more investment than it had."
+            },
+            {
+              "id": "C",
+              "content": "pursue a higher standard of production."
+            },
+            {
+              "id": "D",
+              "content": "strengthen coordination with other states."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/reading2-5.png",
+          "alt": "2026 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 30 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-31",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 31,
+      "material_group": "english1-2026-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "What can be learnt about wireless from Sir John Reith?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "It was accessible to everyone."
+            },
+            {
+              "id": "B",
+              "content": "It improved interpersonal relations."
+            },
+            {
+              "id": "C",
+              "content": "It was a miracle of human ingenuity."
+            },
+            {
+              "id": "D",
+              "content": "It led to a new era of isolating culture."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/reading3-7.png",
+          "alt": "2026 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 31 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-32",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 32,
+      "material_group": "english1-2026-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "What is the theme of the exhibition at the Bodleian in Oxford?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "The impact of radio on its early audience."
+            },
+            {
+              "id": "B",
+              "content": "The role of radio in public music education."
+            },
+            {
+              "id": "C",
+              "content": "The innovation process of radio technology."
+            },
+            {
+              "id": "D",
+              "content": "The eminent pioneers in radio broadcasting."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/reading3-7.png",
+          "alt": "2026 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 32 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-33",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 33,
+      "material_group": "english1-2026-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "It is indicated in Paragraph 4 that ____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "the research on radio used to be inadequate."
+            },
+            {
+              "id": "B",
+              "content": "the charm of radio remains in the digital age."
+            },
+            {
+              "id": "C",
+              "content": "radio listeners could make unexpected gains."
+            },
+            {
+              "id": "D",
+              "content": "radio shows have changed little over the years."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/reading3-7.png",
+          "alt": "2026 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 33 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-34",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 34,
+      "material_group": "english1-2026-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The expression \"talking on the brush handle\" in Paragraphs 3 and 6 refers to the act of ____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "making a loud noise."
+            },
+            {
+              "id": "B",
+              "content": "having a casual chat."
+            },
+            {
+              "id": "C",
+              "content": "starting a trivial quarrel."
+            },
+            {
+              "id": "D",
+              "content": "humming a popular song."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/reading3-7.png",
+          "alt": "2026 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 34 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-35",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 35,
+      "material_group": "english1-2026-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "In the last paragraph, the author intends to express the opinion that ____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "technology should be aimed at benefiting humans."
+            },
+            {
+              "id": "B",
+              "content": "actions should be taken to revive the art of listening."
+            },
+            {
+              "id": "C",
+              "content": "adolescents should form healthy social media habits."
+            },
+            {
+              "id": "D",
+              "content": "people should adopt a sensible attitude to innovations."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/reading3-7.png",
+          "alt": "2026 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 35 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-36",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 36,
+      "material_group": "english1-2026-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "According to Paragraph 1, Swetnam was surprised by ____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "the scarcity of tree-ring research in the U.S."
+            },
+            {
+              "id": "B",
+              "content": "the firefighting measures in ancient Europe."
+            },
+            {
+              "id": "C",
+              "content": "the forest management practices in the 1970s."
+            },
+            {
+              "id": "D",
+              "content": "the number of wildfires in precolonial times."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/reading4-9.png",
+          "alt": "2026 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 36 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-37",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 37,
+      "material_group": "english1-2026-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Paragraph 2 mainly focuses on ____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "the causes of previous burns."
+            },
+            {
+              "id": "B",
+              "content": "the treatment of diseased trees."
+            },
+            {
+              "id": "C",
+              "content": "the benefits of low-severity fires."
+            },
+            {
+              "id": "D",
+              "content": "the importance of forest ecosystems."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/reading4-9.png",
+          "alt": "2026 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 37 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-38",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 38,
+      "material_group": "english1-2026-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "What did the study find about the wildfires over the past few decades?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Their intensity has vastly fluctuated."
+            },
+            {
+              "id": "B",
+              "content": "Their frequency has markedly decreased."
+            },
+            {
+              "id": "C",
+              "content": "Their threats have been underestimated."
+            },
+            {
+              "id": "D",
+              "content": "Their records have been misinterpreted."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/reading4-9.png",
+          "alt": "2026 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 38 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-39",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 39,
+      "material_group": "english1-2026-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "What can be inferred about modern firefighting?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Its workforce needs more training."
+            },
+            {
+              "id": "B",
+              "content": "Its effectiveness is questioned by the public."
+            },
+            {
+              "id": "C",
+              "content": "It may render traditional tactics useless."
+            },
+            {
+              "id": "D",
+              "content": "It may make severe fires harder to put out."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/reading4-9.png",
+          "alt": "2026 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 39 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-40",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 40,
+      "material_group": "english1-2026-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Both Martin and Prichard would agree that ____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "it is challenging to predict large wildfires."
+            },
+            {
+              "id": "B",
+              "content": "it is urgent to assess the use of planned fires."
+            },
+            {
+              "id": "C",
+              "content": "it is necessary to introduce prescribed burns."
+            },
+            {
+              "id": "D",
+              "content": "it is rewarding to double fire detection efforts."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/reading4-9.png",
+          "alt": "2026 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 40 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-41",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 41,
+      "material_group": "english1-2026-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 41 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/newtype-11.png",
+          "alt": "2026 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/newtype-12.png",
+          "alt": "2026 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 41 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-42",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 42,
+      "material_group": "english1-2026-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 42 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/newtype-11.png",
+          "alt": "2026 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/newtype-12.png",
+          "alt": "2026 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "E",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "E"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 42 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-43",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 43,
+      "material_group": "english1-2026-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 43 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/newtype-11.png",
+          "alt": "2026 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/newtype-12.png",
+          "alt": "2026 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 43 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-44",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 44,
+      "material_group": "english1-2026-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 44 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/newtype-11.png",
+          "alt": "2026 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/newtype-12.png",
+          "alt": "2026 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "G",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "G"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 44 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-45",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 45,
+      "material_group": "english1-2026-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 45 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/newtype-11.png",
+          "alt": "2026 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/newtype-12.png",
+          "alt": "2026 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 45 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-46",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 46
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（46）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/translation.png",
+          "alt": "2026 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 46 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-47",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 47
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（47）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/translation.png",
+          "alt": "2026 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 47 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-48",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 48
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（48）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/translation.png",
+          "alt": "2026 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 48 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-49",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 49
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（49）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/translation.png",
+          "alt": "2026 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 49 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-50",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 50
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（50）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/translation.png",
+          "alt": "2026 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 50 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-51",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "五、写作 Part A",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 51
+    },
+    "knowledge_points": [
+      "五、写作 Part A"
+    ],
+    "score": 10,
+    "suggested_minutes": 12,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/writing-51.png",
+          "alt": "2026 英语一 第 51 题 写作原题材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 10,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 51 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2026-52",
+    "exam": {
+      "subject": "english1",
+      "paper": "2026 年 英语一 真题",
+      "section": "六、写作 Part B",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2026,
+      "question_number": 52
+    },
+    "knowledge_points": [
+      "六、写作 Part B"
+    ],
+    "score": 20,
+    "suggested_minutes": 12,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2026/writing-52.png",
+          "alt": "2026 英语一 第 52 题 写作原题材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 20,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+    "references": [
+      {
+        "id": "english1-2026-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2026-english-one/",
+        "year": 2026,
+        "locator": "第 52 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  }
+]

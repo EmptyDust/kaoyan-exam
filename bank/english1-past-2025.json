@@ -1,0 +1,4372 @@
+[
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-01",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 1,
+      "material_group": "english1-2025-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "relevant"
+            },
+            {
+              "id": "B",
+              "content": "prone"
+            },
+            {
+              "id": "C",
+              "content": "available"
+            },
+            {
+              "id": "D",
+              "content": "alien"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/cloze-1.png",
+          "alt": "2025 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 1 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-02",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 2,
+      "material_group": "english1-2025-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "accidentally"
+            },
+            {
+              "id": "B",
+              "content": "frequently"
+            },
+            {
+              "id": "C",
+              "content": "gradually"
+            },
+            {
+              "id": "D",
+              "content": "temporarily"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/cloze-1.png",
+          "alt": "2025 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 2 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-03",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 3,
+      "material_group": "english1-2025-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "disguised"
+            },
+            {
+              "id": "B",
+              "content": "submerged"
+            },
+            {
+              "id": "C",
+              "content": "relocated"
+            },
+            {
+              "id": "D",
+              "content": "isolated"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/cloze-1.png",
+          "alt": "2025 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 3 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-04",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 4,
+      "material_group": "english1-2025-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "legends"
+            },
+            {
+              "id": "B",
+              "content": "programs"
+            },
+            {
+              "id": "C",
+              "content": "remains"
+            },
+            {
+              "id": "D",
+              "content": "surroundings"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/cloze-1.png",
+          "alt": "2025 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 4 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-05",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 5,
+      "material_group": "english1-2025-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "across"
+            },
+            {
+              "id": "B",
+              "content": "off"
+            },
+            {
+              "id": "C",
+              "content": "under"
+            },
+            {
+              "id": "D",
+              "content": "via"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/cloze-1.png",
+          "alt": "2025 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 5 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-06",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 6,
+      "material_group": "english1-2025-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "currents"
+            },
+            {
+              "id": "B",
+              "content": "rivers"
+            },
+            {
+              "id": "C",
+              "content": "seasons"
+            },
+            {
+              "id": "D",
+              "content": "winds"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/cloze-1.png",
+          "alt": "2025 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 6 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-07",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 7,
+      "material_group": "english1-2025-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "elevated"
+            },
+            {
+              "id": "B",
+              "content": "separated"
+            },
+            {
+              "id": "C",
+              "content": "comprised"
+            },
+            {
+              "id": "D",
+              "content": "protected"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/cloze-1.png",
+          "alt": "2025 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 7 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-08",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 8,
+      "material_group": "english1-2025-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "gathering"
+            },
+            {
+              "id": "B",
+              "content": "restoring"
+            },
+            {
+              "id": "C",
+              "content": "updating"
+            },
+            {
+              "id": "D",
+              "content": "supplying"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/cloze-1.png",
+          "alt": "2025 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 8 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-09",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 9,
+      "material_group": "english1-2025-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "when"
+            },
+            {
+              "id": "B",
+              "content": "until"
+            },
+            {
+              "id": "C",
+              "content": "after"
+            },
+            {
+              "id": "D",
+              "content": "once"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/cloze-1.png",
+          "alt": "2025 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 9 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-10",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 10,
+      "material_group": "english1-2025-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "belongings"
+            },
+            {
+              "id": "B",
+              "content": "resources"
+            },
+            {
+              "id": "C",
+              "content": "products"
+            },
+            {
+              "id": "D",
+              "content": "structures"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/cloze-1.png",
+          "alt": "2025 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 10 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-11",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 11,
+      "material_group": "english1-2025-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "preserve"
+            },
+            {
+              "id": "B",
+              "content": "select"
+            },
+            {
+              "id": "C",
+              "content": "display"
+            },
+            {
+              "id": "D",
+              "content": "examine"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/cloze-1.png",
+          "alt": "2025 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 11 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-12",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 12,
+      "material_group": "english1-2025-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Despite"
+            },
+            {
+              "id": "B",
+              "content": "Unlike"
+            },
+            {
+              "id": "C",
+              "content": "Besides"
+            },
+            {
+              "id": "D",
+              "content": "Among"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/cloze-1.png",
+          "alt": "2025 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 12 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-13",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 13,
+      "material_group": "english1-2025-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "unchallenged"
+            },
+            {
+              "id": "B",
+              "content": "unknown"
+            },
+            {
+              "id": "C",
+              "content": "unorganized"
+            },
+            {
+              "id": "D",
+              "content": "undisturbed"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/cloze-1.png",
+          "alt": "2025 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 13 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-14",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 14,
+      "material_group": "english1-2025-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "suspended"
+            },
+            {
+              "id": "B",
+              "content": "transferred"
+            },
+            {
+              "id": "C",
+              "content": "resumed"
+            },
+            {
+              "id": "D",
+              "content": "canceled"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/cloze-1.png",
+          "alt": "2025 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 14 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-15",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 15,
+      "material_group": "english1-2025-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "policies"
+            },
+            {
+              "id": "B",
+              "content": "theories"
+            },
+            {
+              "id": "C",
+              "content": "documents"
+            },
+            {
+              "id": "D",
+              "content": "techniques"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/cloze-1.png",
+          "alt": "2025 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 15 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-16",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 16,
+      "material_group": "english1-2025-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "ordered"
+            },
+            {
+              "id": "B",
+              "content": "provided"
+            },
+            {
+              "id": "C",
+              "content": "employed"
+            },
+            {
+              "id": "D",
+              "content": "adjusted"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/cloze-1.png",
+          "alt": "2025 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 16 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-17",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 17,
+      "material_group": "english1-2025-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "effect"
+            },
+            {
+              "id": "B",
+              "content": "light"
+            },
+            {
+              "id": "C",
+              "content": "reality"
+            },
+            {
+              "id": "D",
+              "content": "mind"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/cloze-1.png",
+          "alt": "2025 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 17 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-18",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 18,
+      "material_group": "english1-2025-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "crossed"
+            },
+            {
+              "id": "B",
+              "content": "connected"
+            },
+            {
+              "id": "C",
+              "content": "blocked"
+            },
+            {
+              "id": "D",
+              "content": "altered"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/cloze-1.png",
+          "alt": "2025 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 18 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-19",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 19,
+      "material_group": "english1-2025-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "expecting"
+            },
+            {
+              "id": "B",
+              "content": "suggesting"
+            },
+            {
+              "id": "C",
+              "content": "predicting"
+            },
+            {
+              "id": "D",
+              "content": "recalling"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/cloze-1.png",
+          "alt": "2025 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 19 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-20",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 20,
+      "material_group": "english1-2025-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "robust"
+            },
+            {
+              "id": "B",
+              "content": "diverse"
+            },
+            {
+              "id": "C",
+              "content": "marginal"
+            },
+            {
+              "id": "D",
+              "content": "dependent"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/cloze-1.png",
+          "alt": "2025 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 20 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-21",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 21,
+      "material_group": "english1-2025-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The \"rehearsal room\" approach requires pupils to___________."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "rewrite the lines from Shakespeare"
+            },
+            {
+              "id": "B",
+              "content": "watch RSC actors' performances"
+            },
+            {
+              "id": "C",
+              "content": "play the roles in Shakespeare"
+            },
+            {
+              "id": "D",
+              "content": "study drama under RSC artists"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/reading1-3.png",
+          "alt": "2025 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 21 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-22",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 22,
+      "material_group": "english1-2025-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The study divided the pupils into two groups to find whether___________."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "the change in instruction enhances learning outcomes"
+            },
+            {
+              "id": "B",
+              "content": "expanding vocabulary helps develop reading fluency"
+            },
+            {
+              "id": "C",
+              "content": "emotion affects understanding of sophisticated works"
+            },
+            {
+              "id": "D",
+              "content": "the classroom activity stimulates interest in the arts"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/reading1-3.png",
+          "alt": "2025 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 22 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-23",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 23,
+      "material_group": "english1-2025-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Control pupils' reliance on \"desert island clichés\" shows their ___________."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "weakness in description"
+            },
+            {
+              "id": "B",
+              "content": "omission of small details"
+            },
+            {
+              "id": "C",
+              "content": "casual style of writing"
+            },
+            {
+              "id": "D",
+              "content": "preference for big words"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/reading1-3.png",
+          "alt": "2025 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 23 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-24",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 24,
+      "material_group": "english1-2025-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "What can promote children's emotional literacy according to O'Hanlon?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Writing in an imaginative manner."
+            },
+            {
+              "id": "B",
+              "content": "Identifying with literary characters."
+            },
+            {
+              "id": "C",
+              "content": "Drawing inspiration from nature."
+            },
+            {
+              "id": "D",
+              "content": "Concentrating on real-life situations."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/reading1-3.png",
+          "alt": "2025 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 24 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-25",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 25,
+      "material_group": "english1-2025-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "It can be inferred from the last paragraph that ___________."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "the new teaching method may work best with Shakespeare"
+            },
+            {
+              "id": "B",
+              "content": "the language of Shakespeare may be formidable for pupils"
+            },
+            {
+              "id": "C",
+              "content": "other old dramatists may be included in primary education"
+            },
+            {
+              "id": "D",
+              "content": "pupils may be reluctant to work on other old dramatists"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/reading1-3.png",
+          "alt": "2025 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 25 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-26",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 26,
+      "material_group": "english1-2025-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The author expressed great surprise at some scientists' ________."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "unwillingness to cut carbon emissions"
+            },
+            {
+              "id": "B",
+              "content": "intention to reduce their research"
+            },
+            {
+              "id": "C",
+              "content": "suspicions about sustainable energy"
+            },
+            {
+              "id": "D",
+              "content": "waste of electricity in their projects"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/reading2-5.png",
+          "alt": "2025 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 26 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-27",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 27,
+      "material_group": "english1-2025-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The author believes that carbon emissions from research ________."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "have caused grave consequences"
+            },
+            {
+              "id": "B",
+              "content": "have aroused groundless worries"
+            },
+            {
+              "id": "C",
+              "content": "are hard to handle at present"
+            },
+            {
+              "id": "D",
+              "content": "are justifiable in the long run"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/reading2-5.png",
+          "alt": "2025 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 27 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-28",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 28,
+      "material_group": "english1-2025-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The example of Green in Paragraph 5 is used to illustrate ________."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "the achievements of great scientists"
+            },
+            {
+              "id": "B",
+              "content": "the urgency of addressing climate change"
+            },
+            {
+              "id": "C",
+              "content": "the rewards of scientific endeavours"
+            },
+            {
+              "id": "D",
+              "content": "the value of fostering human ingenuity"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/reading2-5.png",
+          "alt": "2025 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 28 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-29",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 29,
+      "material_group": "english1-2025-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "It can be learned from the last two paragraphs that LUMI ________."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "is a model of sustainability efforts"
+            },
+            {
+              "id": "B",
+              "content": "is a triumph against energy shortage"
+            },
+            {
+              "id": "C",
+              "content": "owes much to global net-zero initiatives"
+            },
+            {
+              "id": "D",
+              "content": "aims to explore the power of intelligence"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/reading2-5.png",
+          "alt": "2025 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 29 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-30",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 30,
+      "material_group": "english1-2025-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Which of the following statements would the author agree with?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Emission-free modelling demands extra funding."
+            },
+            {
+              "id": "B",
+              "content": "The need for supercomputers is difficult to meet."
+            },
+            {
+              "id": "C",
+              "content": "Energy-intensive research work is inevitable."
+            },
+            {
+              "id": "D",
+              "content": "The goals of researchers ought to be realistic."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/reading2-5.png",
+          "alt": "2025 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 30 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-31",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 31,
+      "material_group": "english1-2025-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "According to Paragraph 1, legitimate streaming services ________."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "have drawn lessons from Hollywood"
+            },
+            {
+              "id": "B",
+              "content": "have surpassed cable in revenue"
+            },
+            {
+              "id": "C",
+              "content": "are unpopular with advertisers"
+            },
+            {
+              "id": "D",
+              "content": "are confronted with a real threat"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/reading3-7.png",
+          "alt": "2025 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 31 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-32",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 32,
+      "material_group": "english1-2025-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "It can be learned that streamers like Netflix ________."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "played a part in the fight against illegal file-sharing"
+            },
+            {
+              "id": "B",
+              "content": "reaped benefits from the war with digital pirates"
+            },
+            {
+              "id": "C",
+              "content": "promised to become big job creators in the US"
+            },
+            {
+              "id": "D",
+              "content": "used to collaborate with file-uploading platforms"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/reading3-7.png",
+          "alt": "2025 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 32 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-33",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 33,
+      "material_group": "english1-2025-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "It can be inferred from Paragraph 4 that the MPA ________."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "was denied cooperation by Silicon Valley"
+            },
+            {
+              "id": "B",
+              "content": "led a national protest against online piracy"
+            },
+            {
+              "id": "C",
+              "content": "was urged to form an enforcement task force"
+            },
+            {
+              "id": "D",
+              "content": "failed to win support from local authorities"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/reading3-7.png",
+          "alt": "2025 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 33 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-34",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 34,
+      "material_group": "english1-2025-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "According to Hawley, digital piracy ________."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "cannot be checked in spite of new legislation"
+            },
+            {
+              "id": "B",
+              "content": "will possibly overwhelm legitimate streamers"
+            },
+            {
+              "id": "C",
+              "content": "is unlikely to diminish in the near future"
+            },
+            {
+              "id": "D",
+              "content": "has been underestimated by some analysts"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/reading3-7.png",
+          "alt": "2025 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 34 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-35",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 35,
+      "material_group": "english1-2025-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Which of the following is emphasized in the text?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "The need to coordinate anti-piracy action."
+            },
+            {
+              "id": "B",
+              "content": "The criminal nature of copyright violation."
+            },
+            {
+              "id": "C",
+              "content": "The prospect of eliminating online piracy."
+            },
+            {
+              "id": "D",
+              "content": "The economic harm from illegal streaming."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/reading3-7.png",
+          "alt": "2025 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 35 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-36",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 36,
+      "material_group": "english1-2025-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The author mentions the artifacts from the past to ________."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "introduce the collection of antiques"
+            },
+            {
+              "id": "B",
+              "content": "contrast them with everyday items"
+            },
+            {
+              "id": "C",
+              "content": "bring up the issue of preservation"
+            },
+            {
+              "id": "D",
+              "content": "comment on their historical value"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/reading4-9.png",
+          "alt": "2025 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 36 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-37",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 37,
+      "material_group": "english1-2025-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Compared with digital objects, tangible artifacts ________."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "are less subject to their creators' neglect"
+            },
+            {
+              "id": "B",
+              "content": "convey information in a more direct way"
+            },
+            {
+              "id": "C",
+              "content": "require more intentional preservation"
+            },
+            {
+              "id": "D",
+              "content": "are less likely to suffer serious damage"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/reading4-9.png",
+          "alt": "2025 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 37 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-38",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 38,
+      "material_group": "english1-2025-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "According to Paragraph 3, librarians' work may result in ________."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "oversupply of materials"
+            },
+            {
+              "id": "B",
+              "content": "undervaluation of libraries"
+            },
+            {
+              "id": "C",
+              "content": "researchers' underperformance"
+            },
+            {
+              "id": "D",
+              "content": "users' overreliance on technology"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/reading4-9.png",
+          "alt": "2025 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 38 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-39",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 39,
+      "material_group": "english1-2025-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The \"ZIP disk\" is cited as an example to show ________."
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "the hazard of retrieving files through unusual means"
+            },
+            {
+              "id": "B",
+              "content": "the infeasibility of constantly migrating digital assets"
+            },
+            {
+              "id": "C",
+              "content": "the possibility of losing information in obsolete formats"
+            },
+            {
+              "id": "D",
+              "content": "the inconvenience of storing information on analog devices"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/reading4-9.png",
+          "alt": "2025 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 39 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-40",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 40,
+      "material_group": "english1-2025-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Which of the following statements best summarizes the text?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Hard work should be done to preserve artifacts."
+            },
+            {
+              "id": "B",
+              "content": "Contributions of librarians should be recognized."
+            },
+            {
+              "id": "C",
+              "content": "Accessing databases is essential to researchers."
+            },
+            {
+              "id": "D",
+              "content": "Keeping digital historical records is a challenge."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/reading4-9.png",
+          "alt": "2025 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 40 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-41",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 41,
+      "material_group": "english1-2025-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 41 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/newtype-11.png",
+          "alt": "2025 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/newtype-12.png",
+          "alt": "2025 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 41 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-42",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 42,
+      "material_group": "english1-2025-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 42 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/newtype-11.png",
+          "alt": "2025 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/newtype-12.png",
+          "alt": "2025 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "G",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "G"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 42 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-43",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 43,
+      "material_group": "english1-2025-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 43 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/newtype-11.png",
+          "alt": "2025 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/newtype-12.png",
+          "alt": "2025 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 43 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-44",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 44,
+      "material_group": "english1-2025-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 44 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/newtype-11.png",
+          "alt": "2025 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/newtype-12.png",
+          "alt": "2025 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "E",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "E"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 44 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-45",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 45,
+      "material_group": "english1-2025-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 45 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/newtype-11.png",
+          "alt": "2025 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/newtype-12.png",
+          "alt": "2025 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "F",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "F"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 45 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-46",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 46
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（46）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/translation.png",
+          "alt": "2025 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 46 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-47",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 47
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（47）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/translation.png",
+          "alt": "2025 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 47 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-48",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 48
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（48）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/translation.png",
+          "alt": "2025 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 48 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-49",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 49
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（49）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/translation.png",
+          "alt": "2025 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 49 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-50",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 50
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（50）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/translation.png",
+          "alt": "2025 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 50 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-51",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "五、写作 Part A",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 51
+    },
+    "knowledge_points": [
+      "五、写作 Part A"
+    ],
+    "score": 10,
+    "suggested_minutes": 12,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/writing-51.png",
+          "alt": "2025 英语一 第 51 题 写作原题材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 10,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 51 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2025-52",
+    "exam": {
+      "subject": "english1",
+      "paper": "2025 年 英语一 真题",
+      "section": "六、写作 Part B",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2025,
+      "question_number": 52
+    },
+    "knowledge_points": [
+      "六、写作 Part B"
+    ],
+    "score": 20,
+    "suggested_minutes": 12,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2025/writing-52.png",
+          "alt": "2025 英语一 第 52 题 写作原题材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 20,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+    "references": [
+      {
+        "id": "english1-2025-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2025 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2025-english-one/",
+        "year": 2025,
+        "locator": "第 52 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  }
+]

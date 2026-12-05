@@ -1,0 +1,2934 @@
+[
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-01",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 1
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "1884年1月3日，意大利人卡内帕给恩格斯写信，请求他为即将在日内瓦出版的《新纪元》周刊的创刊号题词，而且要求尽量用简短的字句来表述未来的社会主义纪元的基本思想，以区别于伟大诗人但丁对旧纪元所作的“一些人统治，另一些人受苦难”的界定。恩格斯回答说，除了从《共产党宣言》中摘出下面一段话外，再也找不出合适的了，这就是：“代替那存在着阶级和阶级对立的资产阶级旧社会的，将是这样一个联合体，在那里，每个人的自由发展是一切人的自由发展的条件。”这段话表明，马克思主义追求的根本价值目标是："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "实现人的自由而全面的发展"
+            },
+            {
+              "id": "B",
+              "content": "实现人类永恒不变的普适价值"
+            },
+            {
+              "id": "C",
+              "content": "建立一个四海之内皆兄弟的大同世界"
+            },
+            {
+              "id": "D",
+              "content": "建立一个自由、平等、博爱的理性王国"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.804本题考查的考点是：马克思主义的社会理想。共产主义社会的基本特征：物质财富极大丰富，消费资料按需分配；社会关系高度和谐，人们精神境界极大提高；实现每个人自由而全面的发展，人类从必然王国向自由王国的飞跃。实现人的自由而全面的发展，是马克思主义追求的根本价值目标，也是共产主义社会的根本特征。因此，正确选项是A。【干扰项辨识】选项B，普适价值是带有资本主义色彩的价值观。因此，排除。选项C，这是孔子提出的“建立一个四海之内皆兄弟的大同世界”，是一种空想的理想状态。因此，排除。选项D，自由、平等、博爱的理性王国是资产阶级启蒙学者提出的观点。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2010-1-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 1 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-02",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 2
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "有一则箴言：“在溪水和岩石的斗争中，胜利的总是溪水，不是因为力量，而是因为坚持。”“坚持就是胜利”的哲理在于："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "必然性通过偶然性开辟道路"
+            },
+            {
+              "id": "B",
+              "content": "肯定中包含着否定的因素"
+            },
+            {
+              "id": "C",
+              "content": "量变必然引起质变"
+            },
+            {
+              "id": "D",
+              "content": "有其因必有其果"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>[难度系数]0.897本题考查的考点是：量变质变规律。题干中，&ldquo;水滴石穿&rdquo;反映出水柔而石坚，然而在它们的相互作用中，胜利的却是水，题干中说&ldquo;不是因为力量，而是因为坚持&rdquo;，正是由于&ldquo;坚持&rdquo;，进行了量的积累，实现了由量变到质变的过程。因此，本题正确答案为选项C。【干扰项辨识】选项A，题干中，&ldquo;水滴石穿&rdquo;&ldquo;坚持就是胜利&rdquo;，强调的是注重量的积累，与必然性和偶然性的关系不符合。因此，排除。选项B，这是辩证否定观的重要观点，但与题意中的坚持就是胜利不符合。因此，排除。选项D，&ldquo;有其因必有其果&rdquo;是错误的观点，因果关系包括&ldquo;同因异果&rdquo;&ldquo;同果异因&rdquo;&ldquo;一因多果&rdquo;等多种形式，因果联系是复杂的，因而有其因未必会有其果。因此，排除。</p>",
+    "references": [
+      {
+        "id": "politics-2010-2-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 2 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-03",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 3
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "右边这张照片反映出由于气候变暖，北极冰盖融化，致使北极熊无处可去的场景，颇具震撼力。它给我们地球上的人类发出的警示是："
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2010/polar-bear.png",
+          "alt": "2010 年政治第 3 题原图"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "人与自然的关系成为人与人之间一切社会关系的核心"
+            },
+            {
+              "id": "B",
+              "content": "生态失衡已成为自然界自身周期演化不可逆转的趋势"
+            },
+            {
+              "id": "C",
+              "content": "自然地理环境已成为人类社会发展的根本决定力量"
+            },
+            {
+              "id": "D",
+              "content": "生态环境已日益成为人类反思自身活动的重要前提"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>[难度系数]0.899本题考查的考点是：人与自然的关系。照片中北极冰盖融化，北极熊无处可去。造成这种现象的原因很多，但是其中一个重要原因与人类的活动和污染有关。人们应该要正确处理人与自然的活动，一方面人类不断地改造着自然，另一方面自然生态环境也会反过来影响和制约人类的生存和发展，只有人与自然可以更加和谐的相处，才能实现可持续发展的目标。因此，本题正确答案为选项D。【干扰项辨识】选项A，人与自然的关系是人的自然属性，人与人的关系是人的社会属性，自然属性不是社会属性的核心。因此，排除。选项B，人类在发展过程中确实对大自然造成了很多不恰当的影响，但不是不可逆转。人类只要正确认识人与自然的关系，遵循自然界的客观规律，正确发挥人的主观能动性，就能使人与自然达到和谐。因此，排除。选项C，夸大自然地理环境的作用，自然地理环境会对人类社会的发展产生重要影响，但不是根本决定性的，人类社会发展的根本决定力量是生产方式。因此，排除。</p>",
+    "references": [
+      {
+        "id": "politics-2010-3-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 3 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-04",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 4
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "劳动力成为商品是货币转化为资本的前提条件，这是因为："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "资本家购买的是劳动力的价值"
+            },
+            {
+              "id": "B",
+              "content": "劳动力商品具有价值和使用价值"
+            },
+            {
+              "id": "C",
+              "content": "货币所有者购买的劳动力能够带来剩余价值"
+            },
+            {
+              "id": "D",
+              "content": "劳动力自身的价值能够在消费过程中转移到新的商品中去"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.598本题考查的考点是：劳动力成为商品与货币转化为资本。劳动力商品在使用价值上有一个很大的特点，就是它的使用价值是价值的源泉，它在消费过程中能够创造新价值，而且这个新的价值比劳动力本身的价值更大。货币所有者购买到这种特殊商品，能够获得剩余价值，货币也就转化为资本。资本是能带来增殖价值的价值，它反映了资本家和雇佣工人之间的剥削与被剥削的关系。在资本主义条件下，资本家购买的是雇佣工人的劳动力而不是劳动。因此，正确选项是C。【干扰项辨识】选项A，资本家购买劳动力商品是为了获取其使用价值。因此，排除。选项B，这不是劳动力作为商品成为货币转化为资本的前提条件。因此，排除。选项D，劳动力自身的价值是不会转移到新的商品中去的，这实际是工人的工资。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2010-4-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 4 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-05",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 5
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "1981年党的十一届六中全会通过《关于建国以来党的若干历史问题的建议》对我国社会主要矛盾作了规范的表述：“社会主义改造完成以后，我国所要解决的主要矛盾，是人民日益增长的物质文化需要同落后的社会生产之间的矛盾。”我国社会主要矛盾的主要方面将长期是："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "生产力落后"
+            },
+            {
+              "id": "B",
+              "content": "生产力不断发展的要求"
+            },
+            {
+              "id": "C",
+              "content": "经济文化发展不平衡"
+            },
+            {
+              "id": "D",
+              "content": "人民日益增长的物质文化需要"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.381本题考查的考点是：社会主要矛盾的变化。1981年，十一届六中全会通过的《关于建国以来党的若干历史问题的决议》对我国社会主要矛盾作了科学表述：“在社会主义改造基本完成以后，我国所要解决的主要矛盾，是人民日益增长的物质文化需要同落后的社会生产之间的矛盾。”在我国社会主要矛盾中，生产力落后将长期是矛盾的主要方面。马克思主义基本原理有一个原理就是事物的性质是由矛盾的主要方面决定的。而从“我国正处于并将长期处于社会主义初级阶段”这一性质倒推，就可以得出矛盾主要方面应该是生产力落后而不是其他。因此，正确选项是A。当然，值得注意的是党的十九大报告已经对主要矛盾做了最新说明。【干扰项辨识】选项B，这是社会发展的要求，不断推动生产力发展，不符合题意。因此，排除。选项C，经济文化发展不平衡是主要矛盾的表现，不是主要矛盾的主要方面，不符合题意。因此，排除。选项D，这是社会主要矛盾的次要方面，不符合题意。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2010-5-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 5 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-06",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 6
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "“发展才是硬道理”、“发展是党执政兴国的第一要务”、“发展是解决中国一切问题的总钥匙”，这是对社会主义建设历史经验的深刻总结。中国解决所有问题的关键是要靠自己的发展，而发展的根本目的是："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "增强综合国力"
+            },
+            {
+              "id": "B",
+              "content": "体现社会主义优越性"
+            },
+            {
+              "id": "C",
+              "content": "消灭剥削，消除两极分化"
+            },
+            {
+              "id": "D",
+              "content": "使人民共享发展成果，实现共同富裕"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.839本题考查的考点是：坚持和发展中国特色社会主义的基本方略。通过对社会主义建设历史经验的深刻总结，中国解决所有问题的关键就是要通过发展，增进民生福祉是国家社会发展的根本目的，让百姓有更多的获得感，发展成果可以使人民共享，最终实现共同富裕的目标。因此，正确选项是D。【干扰项辨识】选项A，B，C，都不是发展的根本目的，发展的根本目的是为了人民的幸福。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2010-6-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 6 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-07",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 7
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "党的十七大报告指出，坚持节约资源和保护环境的基本国策，关系人民群众切身利益和中华民族的生存发展，必须把建设资源节约型、环境友好型社会放在工业化，现代化发展战略的突出位置。建设资源节约型社会的核心是："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "节约使用资源和提高能源资源利用效率"
+            },
+            {
+              "id": "B",
+              "content": "加强节能减排和生态保护工作"
+            },
+            {
+              "id": "C",
+              "content": "限制能源资源的开发和利用"
+            },
+            {
+              "id": "D",
+              "content": "发展循环经济"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【考点点拨】建设资源节约型社会【试题简析】本题考查的是“毛泽东思想和中国特色社会主义理论体系概论”第十章的内容,考点是建设资源节约型社会。资源节约型社会,是指以能源资源高效率利用的方式进行生产、以节约的方式进行消费为根本特征的社会。它不仅体现了经济增长方式的转变,更是一种全新的社会发展模式,它要求在生产、流通、消费的各个领域,在经济社会发展的各个方面,以节约使用能源资源和提高能源资源利用效率为核心,以节能、节水、节材、节地、资源综合利用为重点,以尽可能小的资源消耗,获得尽可能大的经济和社会效益,从而保障经济社会的可持续发展。所以,A为正确答案。加强节能减排和生态保护工作是建设资源节约型、环境友好型社会的重要措施;发展循环经济,是建设资源节约型、环境友好型社会和实现可持续发展的重要途径,B、D与题意不符;C内容不正确",
+    "references": [
+      {
+        "id": "politics-2010-7-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 7 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-08",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 8
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "随着经济的快速发展和物质生活水平的提高。人们的精神文化需求日益增长，迫切要求通过深化文化体制改革，激发文化发展的活力，为人民群众提供更多更好的文化产品和文化服务，保障人民的基本文化权益。保障人民基本文化权益的主要途径是："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "繁荣社会主义文化，提高文化软实力"
+            },
+            {
+              "id": "B",
+              "content": "协调发展公益性文化事业，经营性文化产业"
+            },
+            {
+              "id": "C",
+              "content": "发展公益性事业，建立政府主导的公共文化体系"
+            },
+            {
+              "id": "D",
+              "content": "调动社会力量在市场竞争中发展壮大文化事业"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【难度系数】0.402本题考查的考点是：坚定文化自信，建设社会主义文化强国。发展文化事业，要坚持政府主导，按照公益性、基本性、均等性、便利性的要求，加强文化基础设施建设，完善公共文化服务网络，让人民群众广泛享有免费或优惠的基本公共文化服务，在满足人民群众基本文化需求的基础上，提升国民素质。保障人民基本文化权益，就要大力发展文化事业，坚持政府主导，让人民群众广泛享有免费或优惠的基本公共文化服务。因此，正确选项是C【干扰项辨识】选项A，\"繁荣社会主义文化，提高文化软实力”是社会主义文化建设的目标，不符合题意。因此，排除。选项B，公益性文化事业和经营性文化产业属于文化体制改革的两大基本方面，不符合题意。因此，排除。选项D，“调动社会力量在市场竞争中发展壮大文化产业”是发展经营性文化产业的重要途径，不符合题意。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2010-8-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 8 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-09",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 9
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "“十月革命一声炮响，给我们送来了马克思列宁主义”，五四运动后，马克思列宁主义得到广泛传播。在中国最早讴歌十月革命、比较系统的介绍马克思主义的是："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "陈独秀"
+            },
+            {
+              "id": "B",
+              "content": "李大钊"
+            },
+            {
+              "id": "C",
+              "content": "毛泽东"
+            },
+            {
+              "id": "D",
+              "content": "瞿秋白"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【难度系数】0.836本题考查的考点是：马克思主义在中国的传播。在中国大地上率先举起马克思主义旗帜的，是李大钊。1919年9月、11月，他发表《我的马克思主义观》一文，明确地把马克思主义称为“世界改造原动的学说”，并且对马克思的唯物史观、剩余价值学说和阶级斗争理论作了比较系统的介绍。这表明，李大钊已经成为中国的第一个马克思主义者。因此，正确选项是B。【干扰项辨识】选项A，陈独秀是新文化运动主要推动者之一，也是早期信仰马克思主义的人士，不符合题意。因此，排除。选项C，毛泽东是去北京大学图书馆担任管理员后，在李大钊先生的影响下，信仰马克思主义的，不符合题意。因此，排除。选项D，瞿秋白是中共早期领导人之一，不符合题意。因此，排除。必背金句：李大钊发表的《法俄革命之比较观》，向中国人民第一次正确地阐述了十月革命的性质。《庶民的胜利》和《布尔什维主义的胜利》两篇文章，深刻揭露了第一次世界大战的本质，热情歌颂了十月革命和布尔什维主义的胜利。",
+    "references": [
+      {
+        "id": "politics-2010-9-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 9 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-10",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 10
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "1956年4月和5月，毛泽东先后在中共中央政治局扩大会议和最高国务会议上作《论十大关系》报告，他指出“最近苏联方面暴露了他们在建设社会主义过程中的一些缺点和错误，他们走过的弯路你还想走？过去，我们就是鉴于他们的经验教训，少走了一些弯路，现在当然更要引以为戒”，这表明，以毛泽东为主要代表的中国共产党人："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "实现了马克思主义同中国实际的“第二次结合”"
+            },
+            {
+              "id": "B",
+              "content": "开始探索中国自己的社会主义建设道路"
+            },
+            {
+              "id": "C",
+              "content": "开始找到自己的一条适合中国的路线"
+            },
+            {
+              "id": "D",
+              "content": "已经突破社会主义苏联模式的束缚"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.861本题考查的考点是：《论十大关系》的发表。毛泽东在1956年4月25日中央政治局扩大会议和5月2日最高国务会议上作《论十大关系》的报告。报告概括提出了十大关系。这十大关系围绕一个基本方针，即调动国内外一切积极因素，为社会主义服务。《论十大关系》是以毛泽东为主要代表的中国共产党人开始探索中国自己的社会主义建设道路的标志，它在新的历史条件下从经济方面（这是主要的）和政治方面提出了新的指导方针，为中共八大的召开作了理论准备。因此，正确选项是B。【干扰项辨识】选项A，在当时还是在探索马克思主义与中国实际的“第二次结合”。因此，排除。选项C，在当时并没有“找到”一条适合中国的路线，只是在“探索”。因此，排除。选项D，当时并没有突破社会主义苏联的模式束缚。因此，排除。必备金句：《论十大关系》是以毛泽东为主要代表的中国共产党人开始探索中国自己的社会主义建设道路的标志。",
+    "references": [
+      {
+        "id": "politics-2010-10-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 10 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-11",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 11
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "爱因斯坦曾经说过“大多数人都以为是才智成就了科学家，他们错了，是品格”下列名言与这段话含义一致的是："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "道虽迩，不行不至；事虽小，不为不成"
+            },
+            {
+              "id": "B",
+              "content": "才者，德之资也：德者，才之帅也"
+            },
+            {
+              "id": "C",
+              "content": "不学礼，无以立"
+            },
+            {
+              "id": "D",
+              "content": "是非之心，智也"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.769本题考查的考点是：道德的作用。道德是提高人的精神境界、促进人的自我完善、推动人的全面发展的内在动力。题干中爱因斯坦的话语的意思是：真正成就科学家的是品格，凸显出品格的重要性，也就是强调道德的重要作用。而“才者，德之资也，德者，才之帅也”的意思是：一个有德之人，只有在有才的情况下，才可以更好地体现其德；一个有才之人，若没有德，则其才便会变成万恶之源。即强调道德的重要作用。因此，正确选项是B。【干扰项辨识】选项A，语出《荀子·修身》。意思是路程即使很近，但不走则不能到达；事情即使很小，但不做则不能成功，不符合题意。因此，排除。选项C，出自《论语·季氏篇第十六》，意思是不学礼就不懂得怎样立身，不符合题意。因此，排除。选项D，意思是能分辨是非得失，是有智慧的表现，不符合题意。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2010-11-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 11 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-12",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 12
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "中华民族精神源远流长，包含着丰富的内容。其中，夸父追日、大禹治水、愚公移山、精卫填海等动人的传说所体现出的中华民族精神是："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "勤劳勇敢"
+            },
+            {
+              "id": "B",
+              "content": "团结统一"
+            },
+            {
+              "id": "C",
+              "content": "自强不息"
+            },
+            {
+              "id": "D",
+              "content": "爱好和平"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.697本题考查的考点是：民族精神。自强不息是中华民族生生不息的力量源泉，具体体现为“夸父追日”“精卫填海”“大禹治水”“愚公移山”等不屈不挠的精神，体现为“因时而变”“随时而制”“与时偕行”“与日俱新”等与时俱进的精神。自强不息体现了中华民族勇于进取的精神境界，激励着一代代中国人发愤进取、不懈奋斗。因此，正确选项是C。需要指出的是，此知识点在新大纲中已删除。【干扰项辨识】选项A、B、D，是民族精神的内容，但这与题干中的动人传说内容不符合。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2010-12-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 12 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-13",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 13
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "2001年中共中央印发的《公民道德建设实施纲要》中规定了公民基本道德规范的主要内容。公民道德建设的重点是："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "爱国守法"
+            },
+            {
+              "id": "B",
+              "content": "诚实守信"
+            },
+            {
+              "id": "C",
+              "content": "勤奋自强"
+            },
+            {
+              "id": "D",
+              "content": "团结友善"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>[难度系数]0.774。本题考查的考点是：诚实守信。诚实守信在我国思想道德建设中具有特殊重要的作用，它既是中华民族的传统美德，也是我国公民道德建设的重点，还是社会主义核心价值观的一条重要准则。诚实就是真实无欺，既不自欺，也不欺人；守信就是重诺言，讲信誉，守信用。因此，正确选项是B。【干扰项辨识】选项A，爱国守法强调公民应培养高尚的爱国主义精神，自觉地学法、用法、守法和护法，不符合题意。因此，排除。选项C，勤俭自强强调公民应努力工作、勤俭节约、积极进取，不符合题意。因此，排除。选项D，团结友善强调公民之间应和睦友好、互相帮助、与人为善，不符合题意。因此，排除。</p>",
+    "references": [
+      {
+        "id": "politics-2010-13-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 13 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-14",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 14
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "我国宪法明确规定实行依法治国，建设社会主义法治国家。依法治国的根本要求是："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "有法可依、有法必依、执法必严、违法必究 "
+            },
+            {
+              "id": "B",
+              "content": "保障公民的知情权、参与权、表达权、监督权"
+            },
+            {
+              "id": "C",
+              "content": "立法公开、执法公开、司法公开"
+            },
+            {
+              "id": "D",
+              "content": "社会生活的法制化、规范化、民主化"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.867本题考查的考点是：宪法基本原则。我国《宪法》明确规定实行依法治国，建设社会主义法治国家。依法治国的根本要求是“有法可依、有法必依、执法必严、违法必究”。因此，正确选项是A。【干扰项辨识】选项B，这是我国政治体制改革的重要任务，不符合题意。因此，排除。选项C，这是公平正义的内容，不符合题意。因此，排除。选项D，这是构建法治社会的具体措施，不符合题意。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2010-14-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 14 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-15",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 15
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "2009年3月28日，西藏自治区各族各界干部群众万余人身着节日盛装，在拉萨布达拉宫广场隆重集会。热烈庆祝："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "西藏自治区和平解放58周年"
+            },
+            {
+              "id": "B",
+              "content": "西藏自治区成立44周年"
+            },
+            {
+              "id": "C",
+              "content": "西藏自治区九届人大二次会议召开"
+            },
+            {
+              "id": "D",
+              "content": "首个西藏“百万农奴解放纪念日”"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【考点点拨】“形势与政策”【试题简析】本题考查的是“形势与政策”的内容。2009年1月19日西藏自治区九届人大二次会议圆满完成各项议程,在拉萨闭幕。会议表决通过了《西藏自治区人民代表大会关于设立西藏百万农奴解放纪念日的决定》,决定3月28日为西藏“百万农奴解放纪念日”。2009年3月28日,来自西藏各族各界的万余名代表身着节日盛装,在布达拉宫广场上隆重纪念首个西藏百万农奴解放纪念日。所以,本题的正确答案为D。1951年5月23日,中央人民政府的全权代表和西藏地方政府的全权代表在北京签订《中央人民政府和西藏地方政府关于和平解放西藏办法的协议》(简称《十七条协议》),宣告了西藏的和平解放。1965年9月1日,西藏自治区第一届人民代表大会第一次会议在拉萨举行。大会于8日选举产生了西藏自治区人民委员会。9日,大会举行闭幕式,西藏自治区正式宣告成立",
+    "references": [
+      {
+        "id": "politics-2010-15-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 15 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-16",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 16
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "胡锦涛主席在 2009 年 9 月二十国领导人比斯堡峰会上发表了题为“全力促进增长 推动平衡发展”的讲话中指出：当前国际社会十分关注全球经济失衡问题。失衡的表现为部分国家储蓄消费失衡、贸易收支失衡更表现为世界财富分配失衡，资源拥有和消费失衡，国际货币体系失衡。导致失衡的原因是复杂的，多方面的。从根本上看，失衡的根源是："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "经济全球化深入发展、国际产业分工转移、国际资源流动"
+            },
+            {
+              "id": "B",
+              "content": "现行国际经济体系、主要经济体宏观经济政策"
+            },
+            {
+              "id": "C",
+              "content": "各国消费文化和生活方式"
+            },
+            {
+              "id": "D",
+              "content": "南北发展严重不平衡"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【考点点拨】“形势与政策【试题简析】本题考查的是“形势与政策”的内容。2009年9月25日,国家主席胡锦涛在美国匹兹堡举行的二十国集团领导人第三次金融峰会上发表题为《全力促进增长推动平衡发展》的重要讲话。讲话指出:“当前国际社会十分关注全球经济失衡问题。失衡既表现为部分国家储蓄消费失衡、贸易收支失衡,更表现为世界财富分配失衡、资源拥有和消耗失衡、国际货币体系失衡。导致失衡的原因是复杂的、多方面的,既有经济全球化深入发展、国际产业分工转移、国际资本流动的因素,也同现行国际经济体系、主要经济体宏观经济政策、各国消费文化和生活方式密切相关。从根本上看,失衡根源是南北发展严重不平衡。”所以,本题的正确答案为D",
+    "references": [
+      {
+        "id": "politics-2010-16-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 16 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-17",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 17
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "从上世纪70年代至今,商务印书馆先后出版了多个版本的《新华字典》，除了一些旧的词条 ，增加了一些新的词条，并对若干词条的词义给了修改。例如 1971 年版对“科举”这个词条的解释是：“从隋唐到清代的封建王朝为了维护其反动统治而设的分科考选文武官吏后备人员的制度”,1992年版删去“反动”二字，1998版又删去“为了维护其统治而设”。再如1971年版在解释了“雉”就是“野鸡”之后，紧跟着说“肉可以吃，羽毛可以做装饰品”。1992、1998 年版也一样，直到2008年版删去了这句话。一本小字典，记载着词语的发展变化，也记录着时代前进的印记。字典词条释义的变化表明人们的意识："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "是客观世界的能动反映"
+            },
+            {
+              "id": "B",
+              "content": "取决于词语含义的改变"
+            },
+            {
+              "id": "C",
+              "content": "随着社会生活变化而变化"
+            },
+            {
+              "id": "D",
+              "content": "需要借助语言这一物质外壳表达出来"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ACD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.639本题考查的考点是：意识的起源和本质。题干中《新华字典》中的词条的含义变化修改，反映出意识是随着物质基础的变化而变化的。从意识本质来看，意识是客观世界的主观映象。意识在内容上是客观的，在形式上是主观的。语言是意识的物质外壳，词条释义在字典中的呈现也反映了人们对释义理解的变迁。因此，正确选项是ACD。【干扰项辨识】选项B，语义含义是主观的，是对客观世界的反映，不是客观的物质范畴，因此，排除。必背金句：意识是客观世界的主观映象。意识源于物质但又不是物质本身。意识是客观内容与主观形式的统一。语言是意识的物质外壳。",
+    "references": [
+      {
+        "id": "politics-2010-17-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 17 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-18",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 18
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "历史经验表明，经济危机往往孕育着新的科技革命。1857年的世界经济危机引发了电气革命，推动人类社会从蒸汽时代进入电气时代。1929年的世界经济危机引发了电子革命，推动人类社会从电气时代进入电子时代。由此证明："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "科技革命是摆脱社会危机的根本出路"
+            },
+            {
+              "id": "B",
+              "content": "科学技术是社会形态更替的根本标志"
+            },
+            {
+              "id": "C",
+              "content": "社会实践的需要是科技发展的强大动力"
+            },
+            {
+              "id": "D",
+              "content": "科技创新能够推动社会经济跨越式发展"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "CD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>[难度系数]0.569本题考查的考点是：科学技术在社会发展中的作用。科技革命是推动经济和社会发展的强大杠杆。每一次科学技术革命，都不同程度地引起生产方式、生活方式和思维方式的深刻变化和社会的巨大进步，对社会发展有巨大的推动作用。题干中通过科技革命来推动人类社会的发展，从蒸汽时代进入到电气时代，从电气时代进入到电子时代。科技的发展可以推动社会的发展，因此，正确选项是CD。【干抚项辨识】选项A，摆脱社会危机的根本出路是解决社会基本矛盾，而不是科技革命。因此，选项B，社会形态更替的根本标志是社会制度的改变，而不是科学技术。因此，排除。必背金句：实践构成了社会发展的动力，物质生产方式是社会存在和发展的基础及决定力量。社会基本矛盾运动是社会发展的基本矛盾和根本动力。在现代，科学技术日益成为生产发展的决定性因素。</p>",
+    "references": [
+      {
+        "id": "politics-2010-18-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 18 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-19",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 19
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "有一则寓言讲到：狐狸把鱼汤盛在平底的盘子里，请仙鹤来与它一起“平等”地喝鱼汤，结果仙鹤一点也没喝到，全被狐狸喝去了。这个寓言给人们的启示是，尽管资产阶级宣布“法律面前人人平等”，但是："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "法律名义上的平等掩盖着事实上的不平等"
+            },
+            {
+              "id": "B",
+              "content": "这种形式上的平等即是资本主义制度的本质"
+            },
+            {
+              "id": "C",
+              "content": "它的实质是将劳资之间经济利益的不平等合法化"
+            },
+            {
+              "id": "D",
+              "content": "这种平等的权利是建立在财产不平等基础之上的权利"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ACD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.325本题考查的考点是：资本主义政治制度的进步作用和局限性。资本主义政治制度本质上是资产阶级进行政治统治和社会管理的手段和方式，是为资产阶级专政服务的，因此不可避免地有其历史的和阶级的局限性。其一，资本主义的民主是金钱操纵下的民主，实际是资产阶级精英统治下的民主。其二，法律名义上的平等掩盖着事实上的不平等。其三，资本主义国家的政党制是一种维护资产阶级统治的政治制度，其多党制则是资产阶级选择自己的国家管理者，实现其内部利益平衡的政治机制。其四，政党恶斗相互掣肘，决策效率低下，激化社会矛盾。题目所考查的资本主义的民主只是名义上的，因为资本主义政治制度本质上是资产阶级进行政治统治和社会管理的手段和方式，是为资产阶级专政服务的。因此，正确选项是ACD。【干扰项辨识】选项B，资本主义的本质是资本家不断剥削工人的剩余价值。这种剥削反映的是不平等的剥削关系，因而无论在形式上资本家与工人如何“平等”，本质上都是剥削关系。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2010-19-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 19 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-20",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 20
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "1989年，时任美国国务院顾问的弗朗西斯·福山抛出了所谓的“历史终结论”，认为西方实行的自由民主制度是“人类社会形态进步的终点”和“人类最后一种统治形式”。然而，20年来的历史告诉我们，终结的不是历史，而是西方的优越感。就在柏林墙倒塌20年后的2009年11月9日，BBC公布了一份对 27 国民众的调查，结果半数以上的受访者不满资本主义制度。此次调查的主办方之一的“全球扫描”公司主席米勒对媒体表示，这说明随着 1989 年柏林墙的倒塌，资本主义并没有取得看上去的压倒性胜利，这一点在这次金融危机中表现得尤其明显。“历史终结论”的破产说明："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "社会规律和自然规律一样都是作为一种盲目的无意识力量起作用"
+            },
+            {
+              "id": "B",
+              "content": "人类历史发展的曲折性不会改变历史发展的前进性"
+            },
+            {
+              "id": "C",
+              "content": "一些国家社会发展的特殊形式不能否定历史发展的普遍规律"
+            },
+            {
+              "id": "D",
+              "content": "人们对社会发展某个阶段的认识不能代替对社会发展整个过程的认识"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.817本题考查的考点是：社会形态更替的一般规律及特殊形式。社会发展的决定性和主体的选择性使社会发展过程呈现出统一性和多样性。统一性是社会形态运动由低级到高级、由简单到复杂的过程。多样性是指不同的民族可以超越一种或几种社会形态而跳跃式地向前发展。社会形态的更替，还表现为历史的前进性与曲折性、顺序性与跨越性的统一。但它并不否认历史发展的曲折性和跨越性。曲折前进是历史的普遍规律。题干中“历史终结论”破产，历史没有终结，资本主义没有取得压倒性的胜利，终结的是资本主义的优越性。社会主义在一些国家遭到挫败，不等于整个社会主义事业的失败，更不表明资本主义的最后胜利，人们对社会发展某个阶段的认识不能代替对社会发展整个过程的认识。人类社会会不断向前发展，社会主义必然会战胜资本主义。因此，正确选项是BCD。【干扰项辨识】选项A，社会规律是通过有一定目的和意图的人的活动来实现的，而不是一种盲目的无意识的力量。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2010-20-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 20 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-21",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 21
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "中国革命、建设和改革的实践证明，要运用马克思主义指导实践，必须实现马克思主义中国化，马克思主义之所以能够中国化的原因在于："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "马克思主义理论的内在要求"
+            },
+            {
+              "id": "B",
+              "content": "马克思主义与中华民族优秀文化具有相融性"
+            },
+            {
+              "id": "C",
+              "content": "中国革命、建设和改革的实践需要马克思主义指导"
+            },
+            {
+              "id": "D",
+              "content": "马克思主义为中国革命、建设和改革提供了现实的发展模式"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.511本题考查的考点是：马克思主义中国化的必要性与可能性。马克思主义中国化的必要性与可能性：第一，实现马克思主义中国化，是解决中国实际问题的客观需要。第二，实现马克思主义中国化，是马克思主义理论发展的内在要求。第三，马克思主义与中华民族优秀文化具有相融性。因此，正确选项是ABC。【干扰项辨识】选项D，马克思主义作为科学真理，具有普遍的指导意义，但它的具体运用却要根据各国的具体情况，不会为中国问题的解决提供现实的模式，只有同中国实际结合来才能解决中国实际的问题。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2010-21-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 21 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-22",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 22
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "1952年，党中央在酝酿过渡时期总路线时，毛泽东把实现向社会主义转变的设想，由建国之初的“先搞工业化建设，再一举过渡”改变为“建设和改造同时并举，逐步过渡”。这一改变的原因和条件是："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "我国社会主义经济因素的不断增长和对资本主义经济的限制"
+            },
+            {
+              "id": "B",
+              "content": "为了确定我国工业化建设的社会主义方向"
+            },
+            {
+              "id": "C",
+              "content": "我国工业化建设取得了重大成就"
+            },
+            {
+              "id": "D",
+              "content": "民主革命的遗留任务已经完成"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.165本题考查的考点是：党在过渡时期的总路线的提出。1952年9月，毛泽东酝酿提出过渡时期总路线，将原本的“先搞工业化建设再过渡”变为“建设和改造并举”是源自1949年到1952年恢复国民经济和完成民主遗留任务这两项工作的快速进展。由于1952年民主革命的遗留任务已经完成，社会面貌发生了巨大变化，所以我们能够集中力量办大事促进社会生产力迅速发展；同时，由于在恢复国民经济的过程中，国营经济的力量在不断增强，因此我国社会主义经济因素不断增长，不仅限制了资本主义经济，也确定了工业化建设的社会主义方向。因此，正确选项是ABD。【干扰项辨识】选项C，1952年，中国的工业化建设还在探索中。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2010-22-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 22 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-23",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 23
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "1954年9月，第一届全国人民代表大会第一次会议在北京召开，标志着人民代表大会制度在全国范围内建立起来。人民代表大会制度是中国人民当家作主的根本政治制度，这一制度是："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "中国共产党把马克思主义与中国实际相结合的伟大创造"
+            },
+            {
+              "id": "B",
+              "content": "中国共产党带领全国人民长期奋斗的重要成果"
+            },
+            {
+              "id": "C",
+              "content": "全国各族人民的共同利益和共同愿望的反映"
+            },
+            {
+              "id": "D",
+              "content": "近代以来中国社会发展的必然选择"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>【难度系数】0.832本题考查的考点是；人民代表大会制度，人民代表大会制度建立60多年来，在实践中不断得到巩固和发展，展现出蓬勃生机活力。历史充分证明，人民代表大会制度是符合中国国情和实际、体现社会主义国家性质、保证人民当家作主、保障实现中华民族伟大复兴的好制度。人民代表大会制度是中国人民当家作主的根本政治制度，是我国的政体。在我国实行人民代表大会制度，是马克思主义基本原理同中国具体实际相结合的伟大创造，是近代以来中国社会发展的必然选择，是中国共产党带领全国各族人民长期奋斗的重要成果，反映了全国各族人民的共同利益和共同愿望。因此，正确选项是ABCD必背金句：人民代表大会制度是中国人民当家作主的根本政治制度，是我国的政体。是符合中国国情，直接体现中国特色社会主义国家性质、能够保证人民当家作主的根本政治制度和最高实现形式，也是党在国家政权中充分发扬民主、贯彻群众路线的最好实现形式，是坚持党的领导，人民当家作主、依法治国有机统一的根本政治制度安排。</p>",
+    "references": [
+      {
+        "id": "politics-2010-23-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 23 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-24",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 24
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "我国是一个多民族的国家，在社会主义时期处理民族问题的基本原则是："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "实行民族区域自治"
+            },
+            {
+              "id": "B",
+              "content": "维护祖国统一"
+            },
+            {
+              "id": "C",
+              "content": "反对民族分裂"
+            },
+            {
+              "id": "D",
+              "content": "坚持民族平等、民族团结、各民族共同繁荣"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>【难度系数】0.252本题考查的考点是：全面贯彻党的民族政策。社会主义时期处理民族问题的基本原则是：维护祖国统一，反对民族分裂，坚持民族平等、民族团结、各民族共同繁荣。因此，正确选项是BCD【干扰项辩识】选项A，民族区域自治是我国的一项基本政治制度，不是处理民族问题的基本原则。因此，排除。</p>",
+    "references": [
+      {
+        "id": "politics-2010-24-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 24 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-25",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 25
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "改革开放以来，中国成功地走上了一条与本国国情和时代特征相适应的和平发展道路。坚持走和平发展道路，符合中国的历史文化传统，这是因为："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "中华民族是热爱和平的民族"
+            },
+            {
+              "id": "B",
+              "content": "和平与发展成为时代发展的潮流"
+            },
+            {
+              "id": "C",
+              "content": "中国人民在对外交往中始终强调亲仁善邻、和而不同"
+            },
+            {
+              "id": "D",
+              "content": "中华文化是一种和平的文化，渴望和平始终是中国人民的精神特征"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ACD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【难度系数】0.252本题考查的考点是；坚持走和平发展道路的根据。走和平发展道路，是对中华民族优秀文化传统的传承和发展，也是中国人民从近代以来的苦难遭遇中得出的必然结论。走和平发展道路，是基于新中国70多年历史经验总结和未来发展的需要。坚持走和平发展道路，是基于当今世界发展潮流的必然选择。题目考查的是中国走和平发展道路符合中国历史文化传统的原因，中国历史文化传统中强调以和为贵，民族精神中包含热爱和平的内容，因此，正确选项是ACD。【干扰项辨识】选项B，和平与发展是世界潮流，并非中国历史文化传统的内容。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2010-25-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 25 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-26",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 26
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "19世纪下半叶，以“自强”、“求富”为目标的洋务运动历时 30 多年。其最终失败的主要原因是："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "指导思想的封建性"
+            },
+            {
+              "id": "B",
+              "content": "对外国具有依赖性"
+            },
+            {
+              "id": "C",
+              "content": "资金人才的匮乏性"
+            },
+            {
+              "id": "D",
+              "content": "洋务企业管理的腐朽性"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【难度系数】0.606本题考查的考点是：洋务运动失败的原因。洋务运动历时30多年，虽然办起了一批企业，建立了海军，但却没有使中国富强起来。甲午战争一役，洋务派经营多年的北洋海军全军覆没，标志着以“自强”“求富”为目标的洋务运动的失败。洋务运动失败的原因主要是：首先，洋务运动具有封建性。其次，洋务运动对外国具有依赖性。最后，洋务企业的管理具有腐朽性。因此，正确选项是ABD。【干扰项辨识】选项C，在洋务运动时期，洋务派创办了新式学堂，还先后派遣赴美幼童及官费赴欧留学生200多人。所以，资金人才并不匮乏。因此，排除。必背金句：洋务运动失败的原因主要是：首先，洋务运动具有封建性。其次，洋务运动对外国具有依赖性。最后，洋务企业的管理具有腐朽性。",
+    "references": [
+      {
+        "id": "politics-2010-26-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 26 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-27",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 27
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "邓小平指出：“马克思、列宁从来没有说过农村包围城市，这个原理在当时世界上还是没有的。但是毛泽东同志根据中国的具体条件指明了革命的具体道路”。毛泽东找到农村包围城市、武装夺取政权这条道路的根据是："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "中国内无民主制度，外无民族独立"
+            },
+            {
+              "id": "B",
+              "content": "农民占人口绝大多数，是民主革命的主力军"
+            },
+            {
+              "id": "C",
+              "content": "中国革命的敌人长期占据着中心城市，农村是其统治的薄弱环节"
+            },
+            {
+              "id": "D",
+              "content": "中国经济政治发展的不平衡"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.464本题考查的考点是：新民主主义革命道路形成的必然性。新民主主义革命道路形成的必要性：由中国国情决定的，近代中国内无民主政权而受封建主义压迫，外无民族独立而受帝国主义压迫；农民占全国人口绝大多数，是无产阶级可靠的同盟军和革命的主力军；敌人长期占据城市，农村是其薄弱环节。新民主主义革命道路形成的可能性：近代中国是一个政治、经济、文化发展极端不平衡的半殖民地半封建的大国，没有统一的资本主义经济，为建立农村革命根据地提供了条件。结合基础知识，根据题意，正确选项是ABCD。",
+    "references": [
+      {
+        "id": "politics-2010-27-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 27 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-28",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 28
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "1941年1月，震惊中外的皖南事变爆发后，《新华日报》刊出周恩来的题词手迹：“为江南死国难者志哀！”“千古奇冤，江南一叶；同室操戈，相煎何急？！”大敌当前，中国共产党以民族利益为重，坚持正确的方针和原则，避免了抗日民族统一战线的破裂。这些方针和原则包括："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "又联合又斗争"
+            },
+            {
+              "id": "B",
+              "content": "有理、有利、有节"
+            },
+            {
+              "id": "C",
+              "content": "针锋相对，寸土必争"
+            },
+            {
+              "id": "D",
+              "content": "发展进步势力，争取中间势力，孤立顽固势力"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【难度系数】0.607本题考查的考点是：巩固抗日民族统一战线的策略总方针。为了抗日民族统一战线的坚持、扩大和巩固，中国共产党制定了“发展进步势力，争取中间势力，孤立顽固势力”的策略总方针。其中强调对待顽固势力中以蒋介石集团为代表的国民党亲英美派，应以革命的两面政策来对付他们，即贯彻又联合又斗争的政策，同顽固派作斗争时，坚持有理、有利、有节的原则。因此，正确选项是ABD。【干扰项辨识】选项C，“针锋相对，寸土必争”出自毛泽东《抗日战争胜利后的时局和我们的方针》，是毛泽东在抗日战争胜利后，鉴于蒋介石对人民是寸权必夺、寸利必得而为中国共产党提出的方针，不符合题意。因此，排除。必背金句：为了抗日民族统一战线的坚持、扩大和巩固，中国共产党制定了“发展进步势力，争取中间势力，孤立顽固势力”的策略总方针。",
+    "references": [
+      {
+        "id": "politics-2010-28-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 28 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-29",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 29
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "解放战争时期，在国民党统治区形成了以学生运动为先导的人民民主运动。成为配合人民解放战争的第二条战线。第二条战线形成的原因是："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "国民党政府专制独裁、官员贪污腐败"
+            },
+            {
+              "id": "B",
+              "content": "国民党在军事上的失利"
+            },
+            {
+              "id": "C",
+              "content": "国民党顽固坚持内战政策"
+            },
+            {
+              "id": "D",
+              "content": "国统区爆发严重经济危机"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ACD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.468本题考查的考点是：第二条战线的形成和发展。在国民党统治区，以学生运动为先导的人民民主运动也迅速地发展起来，成为配合人民解放战争的第二条战线。国民党政府由于它的专制独裁统治和官员们的贪污腐败、大发国难财，抗战后期在大后方便已严重丧失人心。国民党之所以迅速失去民心，主要是由于它违背全国人民迫切要求休养生息、和平建国的意愿，执行反人民的内战政策。为了筹措内战经费，国民党政府除了对人民征收苛重的捐税以外，更无限制地发行纸币，由此导致恶性通货膨胀和物价飞涨，城市失业人数激增，广大农村饥民遍地，饿殍载道。因此，正确选项是ACD。【干扰项辨识】选项B，军事上的失利与国统区的人民民主运动没有关系，并不是因为中共在军事上胜利了人民才支持。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2010-29-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 29 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-30",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 30
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "1955年，钱学森冲破重重阻力，回到魂牵梦绕的祖国。当有人问他为什么回国时，他说：“我为什么要走回归祖国这条道路？我认为道理很简单——鸦片战争近百年来，国人强国梦不息，抗争不断。革命先烈为兴邦，为了炎黄子孙的强国梦，献出了宝贵的生命，血沃中华热土。我个人作为炎黄子孙的一员，只能追随先烈的足迹，在千万般艰险中，探索追求，不顾及其他。再看看共和国的缔造者和建设者们，在百废待兴的贫瘠土地上，顶住国内的贫穷，国外的封锁，经过多少个风风雨雨的春秋，让一个社会主义新中国屹立于世界东方。想到这些，还有什么个人利益不能丢弃呢？”钱学森发自肺腑的言语，对我们在新时期弘扬爱国主义精神的启示是："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "科学没有国界，但科学家有祖国"
+            },
+            {
+              "id": "B",
+              "content": "个人的理想要与国家命运、民族命运相结合"
+            },
+            {
+              "id": "C",
+              "content": "爱国主义与爱社会主义具有深刻的内在一致性"
+            },
+            {
+              "id": "D",
+              "content": "爱国主义是爱国情感、爱国思想和爱国行为的高度统一"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>[难度系数]0.695本题考查的考点是：爱国主义。爱国主义体现了人民群众对自已祖国的深厚情感，反映了个人对祖国的依存关系，是人们对自己故土家园、民族和文化的归属感、认同感、尊严感与荣誉感的统一。所以，爱国主义与爱社会主义、爱中国共产党、爱人民政府，具有深刻的内在一致性。爱国主义包含情感、思想和行为三个基本方面。其中，情感是基础，思想是灵魂，行为是表现。爱国情感是人们对祖国的一种直接感受和情绪体验。爱国思想是人们对祖国的理性认识。爱国行为是人们身体力行、报效祖国的实际行动，是爱国主义精神的归宿。一个人的爱国情感、爱国思想和爱国行为统一一致，才是真正的爱国者。钱学森作为科学家的爱国行为，再次让献身科学研究的人们认识到科学无国界，但是科学家有祖国。因此，正确选项是ABCD。</p>",
+    "references": [
+      {
+        "id": "politics-2010-30-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 30 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-31",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 31
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "政治权利和自由是指公民作为国家政治生活主体依法享有的参加国家政治生活的权利和自由，是国家为公民直接参与政治活动提供的基本保障。这一基本权利具体包括："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "选举权和被选举权"
+            },
+            {
+              "id": "B",
+              "content": "政治自由"
+            },
+            {
+              "id": "C",
+              "content": "人身自由权"
+            },
+            {
+              "id": "D",
+              "content": "宗教信仰自由权"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "AB",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.286本题考查的考点是：政治权利。政治权利是公民参与国家政治活动的权利和自由的统称。主要包括：一是选举权利，即选举权与被选举权，是指人们参加创设或组织国家权力机关、代表机关所必需的选举权和被选举权。二是表达权。即公民依法享有的表达自己对国家公共生活的看法、、观点、意见的权利。表达权利对于一个国家的政治、经济、文化、科技、道德的发展具有基础性作用。三是民主管理权，即公民根据宪法法律规定，管理国家事务，经济和文化事业以及社会事务的权利。四是监督权，即公民依据宪法法律规定监督国家机关及其工作人员活动的权利。因此，正确选项是AB。【干抚项辨识】选项C，D，这是宪法规定的公民的其他基本权利，而不是政治权利和自由的内容。因此，排除。必背金句：政治权利主要包括：一是选举权利，即选举权与被选举权。二是表达权。三是民主管理权。四是监督权。",
+    "references": [
+      {
+        "id": "politics-2010-31-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 31 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-32",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 32
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "2009年9月18日，中国共产党第十七届中央委员会第四次全体会议胜利闭幕，全会审议通过了《中共中央关于加强和改进新形势下党的建设若干重大问题的决定》，对当前和今后一个时期加强和改进党的建设作出了部署，其中除了强调要建设马克思主义学习型政党、坚持和健全民主集中制外，还要："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "弘扬党的优良作风"
+            },
+            {
+              "id": "B",
+              "content": "深化干部人事制度改革"
+            },
+            {
+              "id": "C",
+              "content": "做好抓基层打基础工作"
+            },
+            {
+              "id": "D",
+              "content": "加快推进惩治和预防腐败体系建设"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【考点点拨】“形势与政策【试题简析】本题考查的是“形势与政策”的内容。2009年9月18日,中国共产党第十七届中央委员会第四次全体会议胜利闭幕,全会审议通过了《中共中央关于加强和改进新形势下党的建设若干重大问题的决定》,对当前和今后一个时期加强和改进党的建设作出了部署，其中除了强调要建设马克思主义学习型政党,坚持和健全民主集中制外,还要弘扬党的优良作风，深化干部人事制度改革,做好抓基层打基础工作,加快推进惩治和预防腐败体系建设。故A、B、C、D均为正确选项",
+    "references": [
+      {
+        "id": "politics-2010-32-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 32 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-33",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 33
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第八次中国—东盟经贸部长会议于 2009 年 8 月 15 日在泰国首都曼谷召开，双方共同签署了中国—东盟自贸区《投资协议》，标志着中国与东盟历时 7 年之久的自贸区主要谈判任务已经完成，该协议的重要意义在于："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "确保中国对外建立的第一个自贸区于2010年全面建成"
+            },
+            {
+              "id": "B",
+              "content": "将中国—东盟战略伙伴关系提升到更高水平"
+            },
+            {
+              "id": "C",
+              "content": "为地区和全球经济复苏与发展作出积极贡献"
+            },
+            {
+              "id": "D",
+              "content": "为东亚自由贸易区的建立提供法律保障"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【考点点拨】“形势与政策【试题简析】本题考查的是“形势与政策”的内容。第八次中国一东盟经贸部长会议于2009年8月15日在泰国首都曼谷召开,双方共同签署了中国一东盟自贸区《投资协议》。此前，双方分别于2004年和2007年签署了《货物贸易协议》和《服务贸易协议》，这次《投资协议》的签署标志着中国与东盟历时7年之久的自贸区主要谈判任务已经完成，从而确保中国对外建立的第一个自贸区于2010年全面建成。同时,将中国一东盟战略伙伴关系提升到更高水平,也为地区和全球经济复苏与发展作出积极贡献。故A、B、C为正确选项。但该协议的签署,与东亚自由贸易区的建立没有直接关系,因为东亚的经济一体化如何进行，是东亚各国正在探讨的问题。中国一东盟自贸区《投资协议》不是也不可能为东亚自由贸易区的建立提供法律保障,故D错误。",
+    "references": [
+      {
+        "id": "politics-2010-33-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2010,
+        "locator": "第 33 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-34",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 34
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "阅读下列材料\n\n早年，梅兰芳与人合演《断桥》，也就是《白蛇传》，剧情是白娘子和许仙两个人悲欢离合的爱情故事，梅兰芳在剧中饰演白娘子。剧中，白娘子有一个动作就是面对负心的丈夫许仙追赶、跪在地上哀求她的时候，她爱恨交加、五味杂陈，就用一根手指头去戳许仙的脑门儿，不想，梅兰芳用力过大，跪在那里扮演许仙的演员毫无防备地向后仰去。这是剧情里没有设计的动作，可能是梅兰芳入戏太深，把对许仙的恨全都聚集在了手指头上，才造成了这样的失误。眼见许仙就要倒地，怎么办?梅兰芳下意识地用双手去扶许仙。许仙是被扶住了，没有倒下。可梅兰芳马上意识到，我是白娘子，他是负心郎许仙，我去扶他不合常理，这戏不是演砸了吗?大师到底是大师，梅兰芳随机应变，在扶住他的同时，又轻轻地推了他一下。所以，剧情就由原来的一戳变成了一戳、一扶和一推，更淋漓尽致地表现出了白娘子对许仙爱恨交织的复杂心情。这个动作，把险些造成舞台事故的错误演得出神入化，得到了大家的认可。从此，在以后的演出中，梅兰芳就沿用了这个动作，而且，其他剧种也都移植采用了这个动作处理，这个动作成了经典之作。\n\n由此可见，不仅在舞台上，在各行各业，在各个岗位，在工作中，在生活中，无论是大师还是普通人，失误和错误是难免的，关键是出现失误和错误以后怎么去对待，怎么去处理。处理不当，会酿成事故，导致全盘失败;处理得当，能败中取胜，化腐朽为神奇。\n\n(1)为什么“无论是大师还是普通人，失误和错误是难免的”?\n\n(2)梅兰芳为什么能“把险些造成舞台事故的错误”变为成功的“经典之作”?\n\n(3)当我们在认识和实践活动中出现错误或失败该怎样对待和处理?"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n(1)人类的认识和实践是一个复杂的过程。由于主客观条件的限制和制约，任何人发生错误都是难免的。\n(2)真理与谬误、成功与失败是对立统一关系，它们互相包含又能在一定条件下互相转化。梅兰芳对剧情本身有着深刻的理解，自身具有深厚的艺术实践功力，所以能化险为夷，变失败为成功。\n(3)我们要正视失败和错误，认真总结经验教训，根据实际情况采取恰当的措施和办法加以应对，促成事物朝有利的方向转化。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2010-34-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160513_1397727.shtml",
+        "year": 2010,
+        "locator": "第 34 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-35",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 35
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "阅读下列材料\n\n材料一：新中国成立60年来，党和政府高度重视社会发展事业，着力保障和改善民生。改革开放以来，在社会建设方面取得显著成就。废除农业税，使延续几千年的“皇粮国税”成为历史。随着经济社会发展，人民生活水平显著改善，“吃穿住行用”水平显著提高。从1949年到2008年，城市人均住宅建筑面积和农村人均住房面积，已分别从6.7平方米和8平方米增加到30.0平方米和32.4平方米。2008年城乡居民人民币储蓄存款余额达21.8万亿元，比新中国成立初期1952年增加2.5万倍。\n\n我们在看到成绩的同时也要清醒认识到我国是世界上最大的发展中国家，人口众多，经济发展起点低，地区之间，城乡之间发展不平衡，造成社会保障体系建设与经济社会发展还有不适应之处，与人们的期望功能和需求还有一定差距。\n\n摘编自《人民日报》，《理论热点面对面.2009》\n\n材料二\n\n2007年10月党的十七大对医药卫生事业的发展做出了整体规划。2009年四月，新医改《意见》和《实施方案》正式推出。新医改明确建立了覆盖城乡居民的基本医疗卫生制度的任务和工作。\n\n国务院决定从2009年开始在10%的县(市、区)实行新型农村社会养老保险的试点，2020年前将覆盖全国农民。60岁后享有“普惠式养老金”，对广大农民来说，是一条振奋人心的利好消息。农民在“种地不交税、上学不付费、看病不太贵”之后，又向“养老不犯愁”的新梦想迈出了坚实的一步。(摘编自人民网中国网)\n\n①为什么在经济发展的同时要加快推进以改善民生为重点的社会建设?\n\n②如何推进以改善民生为重点的社会建设?"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n(1)社会建设与人民幸福息息相关，社会建设是中国特色社会主义事业总体布局的重要组成部分。经济建设是基础，经济建设的最终目的是为了改善民生，提高人民的生活水平。加快推进以改善民生为重点的社会建设，有利于解决人民群众最关心、最直接、最现实的利益问题，是贯彻科学发展观的重要内容，关系到巩固党执政的社会基础。\n(2)把以改善民生为重点的社会建设贯彻到中国特色社会主义建设的全过程，并在社会主义建设的各个方面体现出来，优先发展教育，促进教育公平;实施扩大就业的发展战略，促进以创业带动就业;深化收入分配制度改革，增加城乡居民收入;加快建立覆盖城乡居民的社会保障体系，保障人民基本生活;建立基本医疗卫生制度，提高全民健康水平;完善社会管理，维护社会安定团结。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2010-35-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160513_1397727.shtml",
+        "year": 2010,
+        "locator": "第 35 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-36",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 36
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "结合材料回答问题：\n\n材料1\n\n1949年10月1日.\n\n下午15时整,北京,天安门城楼.毛泽东向全世界庄严宣告:”中华人民共和国中央人民政府已于本日成立了!”\n\n广场沸腾了!震天的欢呼直冲云霄，帽子、围巾甚至报纸在空中飞舞······\n\n身着深色旗袍的宋庆龄站在城楼上，看着眼前涌动的人潮，看着广场上矗立的孙中山画像，不禁热泪盈眶。8天后，她这样向世人讲述在天安门城楼的那一刻——\n\n“连年的伟大奋斗和艰苦的事迹，又在我眼前出现。但是另一个念头抓住我的心，我知道，这一次不会再回头了，不会再倒退了，这一次，孙中山的努力终于结了果实，而且这果实显得这样美丽······”\n\n摘编自2009年9月6日《人民日报》\n\n材料2\n\n2009年10月1日\n\n上午10时整，首都各界庆祝中华人民共和国成立60周年大会在北京天安门广场隆重举行，20万军民以盛大的阅兵仪式和群众游行欢庆伟大祖国的这一盛大节日。\n\n天安门城楼红墙正中悬挂着新中国缔造者毛泽东的巨幅彩色画像。人民英雄纪念碑前竖立着伟大的革命先行者孙中山先生的画像，纪念碑两侧超宽电子屏上“伟大的中华人民共和国万岁”、“伟大的中国共产党万岁”等标语格外醒目。广场东西两侧，56根绘有各族群众载歌载舞图案的民族团结柱，象征着56个民族共同擎起祖国繁荣富强的伟大基业。\n\n胡锦涛发表重要讲话。他指出：“60年前的今天，中国人民经过近代以来100多年的浴血奋战终于夺取了中国革命的伟大胜利，毛泽东主席在这里向世界庄严宣告了中华人民共和国的成立。中国人民从此站起来了，具有5000多年文明历史的中华民族从此进入了发展进步的历史新纪元。”\n\n摘编自2009年10月2日《人民日报》\n\n(1)如何理解宋庆龄所说的“孙中山的努力终于结了果实”?\n\n(2)为什么说中华人民共和国的成立标志着“中华民族从此进入了发展进步的历史新纪元”"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n(1)孙中山立志救亡图存、振兴中华，领导辛亥革命，结束中国的君主专制制度，建立资产阶级共和国，但是民主共和的理想没有实现。中国共产党人继承孙中山的遗志，开辟了中国革命的正确道路和新的发展方向，领导全国人民进行艰苦卓绝的斗争，终于完成反帝反封建的民主革命任务，建立了中华人民共和国。\n(2)国家统一基本完成，对外获得民族独立;人民民主专政国家政权建立，人民当家作主;中国共产党成为执政党。这些为社会主义基本制度的建立和当代中国一切发展进步奠定了根本政治前提。新中国成立以来，中国共产党团结带领全国各族人民在革命、建设、改革的伟大实践中，取得了举世瞩目的伟大成就，贫穷落后的中国变成了一个初步繁荣昌盛、充满生机和活力的社会主义国家。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2010-36-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160513_1397727.shtml",
+        "year": 2010,
+        "locator": "第 36 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-37",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 37
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "材料\n\n\n\n交通环境是由人、车、路构成的公共生活领域之一，目前，我国机动车拥有量已超过1.78亿辆，拥有驾照的公民已超过1.3亿人。由此带来一系列的交通安全问题，引发社会公众强烈反响。\n\n\n\n下列是有关交通问题的一些调查数据：\n\n\n\n《人民日报》关于不文明开车行为及其原因的调查"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2010/traffic-table-1.png",
+          "alt": "2010 年政治第 37 题原图 1"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2010/traffic-table-2.png",
+          "alt": "2010 年政治第 37 题原图 2"
+        },
+        {
+          "type": "markdown",
+          "content": "有专家指出，道路交通上普遍存在的交通不文明现象看似个人的私事，但却折射出某些公民在公共生活领域社会公德和法律意识的缺失。要构建文明出行风尚，既是道德呼唤，也是法律要求。\n\n\n\n回答问题：\n\n\n\n(1)为什么文明出行“既是道德呼唤，也是法律要求”?\n\n\n\n(2)我们应如何从自身做起，构建文明的公共生活秩序?"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n(1)文明出行是现代社会公共生活的重要内容，随着社会的进步，公共生活领域的范围逐渐扩大。公共生活需要公共秩序，维护公共秩序对经济社会健康发展、保障人民生活质量与安全具有重要意义。\n建立和维护社会秩序需要道德和法律两种手段，两者发挥作用的方式有所不同，但互为补充，相辅相成。\n(2)构建文明的公共生活秩序，需要增强社会公德意识和法律意识，养成遵守社会公德和遵纪守法的良好行为习惯，学习和把握公共生活中的道德与法律规范，提升自身文明素质。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2010-37-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160513_1397727.shtml",
+        "year": 2010,
+        "locator": "第 37 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2010-38",
+    "exam": {
+      "subject": "politics",
+      "paper": "2010 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2010,
+      "question_number": 38
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "材料一\n\n从2009年11月23日起，一则时长30秒“以中国制造世界合作”为主题的广告在美国有线电视新闻网(CNN)正式播出。该广告由中国商务部会同4家中国行业协会共同委托制作，被认为是中国政府的首个品牌宣传活动，接下来还计划在包括北美、欧洲等中国的主要贸易对象地区播出。\n\n广告围绕“中国制造 世界合作”这一主题，强调中国企业为生产高质量的产品，正不断与海外各国公司加强合作。广告中展示了一系列带有“中国制造”标签的产品，例如，一个类似ipod的mp3播放器上用英文标注“在中国制造，但我们使用来自硅谷的软件”，一双运动鞋和一套衣服上标注有“在中国制造，但我们的设计来自于法国”，一台冰箱上写着“中国制造，但我们的采用欧洲风格”。\n\n广告在创意上独树一帜，从引导世界受众重新认识畅销全球的中国产品入手，能够启发世界各地的消费者对“中国制造”和全球贸易的重新思考，从而逐渐抛弃对“中国制造”的偏见。\n\n材料二\n\n在美国有线电视新闻网热播的一则“携手中国制造”为主题的广告引发的关注和反响正在发酵。有分析人士认为，在当前金融危机阴霾尚未散去，贸易保护主义有所抬头的背景下，主动出击展示国家形象，是一次很好的尝试，有利于提升中国的软实力。\n\n有评论认为，近年来中国经济实力崛起，如何建立国际形象成为当务之急，政府近期启动了国际公关战略，继新华社，《人民日报》等中央媒体率先向世界发声之后，国家形象广告或许会成为提升国家软实力和对外形象的新渠道。还有人认为，中国早前一些产品安全事件令世界关注，现在希望能通过在全球投放广告推广“中国制造”以提升在国际上的形象，广告中出现的法国设计、硅谷技术等字样，说明中国目前还处于产业链的低端，它继续把中国定义为世界工厂，因此，令消费者认为中国还只是产品的制造商，现在是从“中国制造”的地位上升为“中国创造”的时候了。\n\n问题：\n\n(1)“中国制造，世界合作”的广告说明了什么?\n\n(2)为什么说现在是从“中国制造”的地位上升为“中国创造”的时候了?"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n(1)在经济全球化背景下，世界的生产贸易活动紧密联系在一起，相互依存、相互开放。中国制造即世界制造，中国离不开世界，世界需要中国。改革开放以来，中国与世界相互渗透，你中有我，我中有你;“中国制造”对世界的发展不是威胁，而是贡献。中国获益，世界也获益。\n(2)中国还处在世界产业链的较低位置，走自主创新之路，让“中国制造”尽快成为“中国创造”，是时代发展提出的迫切要求。当今世界，综合国力的竞争深刻表现为一场世界范围内“创新力”的竞争。创新，才能提高我国产品的国际竞争力，才能促进我国调整产业结构，转变发展方式，建立创新型国家，进而提升我国的软实力。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2010-38-67",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "中国教育在线真题与解析",
+        "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160513_1397727.shtml",
+        "year": 2010,
+        "locator": "第 38 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  }
+]

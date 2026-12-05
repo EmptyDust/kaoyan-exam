@@ -1,0 +1,4372 @@
+[
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-01",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 1,
+      "material_group": "english1-2018-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "on"
+            },
+            {
+              "id": "B",
+              "content": "like"
+            },
+            {
+              "id": "C",
+              "content": "for"
+            },
+            {
+              "id": "D",
+              "content": "from"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/cloze-1.png",
+          "alt": "2018 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 1 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-02",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 2,
+      "material_group": "english1-2018-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "faith"
+            },
+            {
+              "id": "B",
+              "content": "concern"
+            },
+            {
+              "id": "C",
+              "content": "attention"
+            },
+            {
+              "id": "D",
+              "content": "interest"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/cloze-1.png",
+          "alt": "2018 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 2 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-03",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 3,
+      "material_group": "english1-2018-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "benefit"
+            },
+            {
+              "id": "B",
+              "content": "debt"
+            },
+            {
+              "id": "C",
+              "content": "hope"
+            },
+            {
+              "id": "D",
+              "content": "price"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/cloze-1.png",
+          "alt": "2018 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 3 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-04",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 4,
+      "material_group": "english1-2018-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Therefore"
+            },
+            {
+              "id": "B",
+              "content": "Then"
+            },
+            {
+              "id": "C",
+              "content": "Instead"
+            },
+            {
+              "id": "D",
+              "content": "Again"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/cloze-1.png",
+          "alt": "2018 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 4 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-05",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 5,
+      "material_group": "english1-2018-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Until"
+            },
+            {
+              "id": "B",
+              "content": "Unless"
+            },
+            {
+              "id": "C",
+              "content": "Although"
+            },
+            {
+              "id": "D",
+              "content": "When"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/cloze-1.png",
+          "alt": "2018 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 5 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-06",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 6,
+      "material_group": "english1-2018-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "selects"
+            },
+            {
+              "id": "B",
+              "content": "produces"
+            },
+            {
+              "id": "C",
+              "content": "applies"
+            },
+            {
+              "id": "D",
+              "content": "maintains"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/cloze-1.png",
+          "alt": "2018 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 6 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-07",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 7,
+      "material_group": "english1-2018-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "consult"
+            },
+            {
+              "id": "B",
+              "content": "compete"
+            },
+            {
+              "id": "C",
+              "content": "connect"
+            },
+            {
+              "id": "D",
+              "content": "compare"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/cloze-1.png",
+          "alt": "2018 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 7 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-08",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 8,
+      "material_group": "english1-2018-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "at"
+            },
+            {
+              "id": "B",
+              "content": "by"
+            },
+            {
+              "id": "C",
+              "content": "of"
+            },
+            {
+              "id": "D",
+              "content": "to"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/cloze-1.png",
+          "alt": "2018 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 8 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-09",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 9,
+      "material_group": "english1-2018-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "context"
+            },
+            {
+              "id": "B",
+              "content": "mood"
+            },
+            {
+              "id": "C",
+              "content": "period"
+            },
+            {
+              "id": "D",
+              "content": "circle"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/cloze-1.png",
+          "alt": "2018 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 9 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-10",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 10,
+      "material_group": "english1-2018-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "counterparts"
+            },
+            {
+              "id": "B",
+              "content": "substitutes"
+            },
+            {
+              "id": "C",
+              "content": "colleagues"
+            },
+            {
+              "id": "D",
+              "content": "supporters"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/cloze-1.png",
+          "alt": "2018 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 10 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-11",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 11,
+      "material_group": "english1-2018-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Funny"
+            },
+            {
+              "id": "B",
+              "content": "Lucky"
+            },
+            {
+              "id": "C",
+              "content": "Odd"
+            },
+            {
+              "id": "D",
+              "content": "Ironic"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/cloze-1.png",
+          "alt": "2018 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 11 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-12",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 12,
+      "material_group": "english1-2018-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "monitor"
+            },
+            {
+              "id": "B",
+              "content": "protect"
+            },
+            {
+              "id": "C",
+              "content": "surprise"
+            },
+            {
+              "id": "D",
+              "content": "delight"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/cloze-1.png",
+          "alt": "2018 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 12 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-13",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 13,
+      "material_group": "english1-2018-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "between"
+            },
+            {
+              "id": "B",
+              "content": "within"
+            },
+            {
+              "id": "C",
+              "content": "toward"
+            },
+            {
+              "id": "D",
+              "content": "over"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/cloze-1.png",
+          "alt": "2018 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 13 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-14",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 14,
+      "material_group": "english1-2018-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "transferred"
+            },
+            {
+              "id": "B",
+              "content": "added"
+            },
+            {
+              "id": "C",
+              "content": "introduced"
+            },
+            {
+              "id": "D",
+              "content": "entrusted"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/cloze-1.png",
+          "alt": "2018 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 14 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-15",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 15,
+      "material_group": "english1-2018-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "out"
+            },
+            {
+              "id": "B",
+              "content": "back"
+            },
+            {
+              "id": "C",
+              "content": "around"
+            },
+            {
+              "id": "D",
+              "content": "inside"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/cloze-1.png",
+          "alt": "2018 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 15 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-16",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 16,
+      "material_group": "english1-2018-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "discovered"
+            },
+            {
+              "id": "B",
+              "content": "proved"
+            },
+            {
+              "id": "C",
+              "content": "insisted"
+            },
+            {
+              "id": "D",
+              "content": "remembered"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/cloze-1.png",
+          "alt": "2018 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 16 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-17",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 17,
+      "material_group": "english1-2018-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "betrayed"
+            },
+            {
+              "id": "B",
+              "content": "wronged"
+            },
+            {
+              "id": "C",
+              "content": "fooled"
+            },
+            {
+              "id": "D",
+              "content": "mocked"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/cloze-1.png",
+          "alt": "2018 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 17 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-18",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 18,
+      "material_group": "english1-2018-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "forced"
+            },
+            {
+              "id": "B",
+              "content": "willing"
+            },
+            {
+              "id": "C",
+              "content": "hesitant"
+            },
+            {
+              "id": "D",
+              "content": "entitled"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/cloze-1.png",
+          "alt": "2018 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 18 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-19",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 19,
+      "material_group": "english1-2018-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "In contrast"
+            },
+            {
+              "id": "B",
+              "content": "As a result"
+            },
+            {
+              "id": "C",
+              "content": "On the whole"
+            },
+            {
+              "id": "D",
+              "content": "For instance"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/cloze-1.png",
+          "alt": "2018 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 19 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-20",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "一、完形填空",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 20,
+      "material_group": "english1-2018-cloze",
+      "material_title": "完形填空"
+    },
+    "knowledge_points": [
+      "一、完形填空"
+    ],
+    "score": 0.5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "inflexible"
+            },
+            {
+              "id": "B",
+              "content": "incapable"
+            },
+            {
+              "id": "C",
+              "content": "unreliable"
+            },
+            {
+              "id": "D",
+              "content": "unsuitable"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/cloze-1.png",
+          "alt": "2018 英语一 完形填空 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 0.5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 20 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-21",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 21,
+      "material_group": "english1-2018-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Who will be most threatened by automation?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Leading politicians."
+            },
+            {
+              "id": "B",
+              "content": "Low-wage laborers."
+            },
+            {
+              "id": "C",
+              "content": "Robot owners."
+            },
+            {
+              "id": "D",
+              "content": "Middle-class workers."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/reading1-3.png",
+          "alt": "2018 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 21 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-22",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 22,
+      "material_group": "english1-2018-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Which of the following best represents the author's view?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "Worries about automation are in fact groundless."
+            },
+            {
+              "id": "B",
+              "content": "Optimists' opinions on new tech find little support."
+            },
+            {
+              "id": "C",
+              "content": "Issues arising from automation need to be tackled."
+            },
+            {
+              "id": "D",
+              "content": "Negative consequences of new tech can be avoided."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/reading1-3.png",
+          "alt": "2018 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 22 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-23",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 23,
+      "material_group": "english1-2018-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Education in the age of automation should put more emphasis on____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "creative potential."
+            },
+            {
+              "id": "B",
+              "content": "job-hunting skills."
+            },
+            {
+              "id": "C",
+              "content": "individual needs."
+            },
+            {
+              "id": "D",
+              "content": "cooperative spirit."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/reading1-3.png",
+          "alt": "2018 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 23 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-24",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 24,
+      "material_group": "english1-2018-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The author suggests that tax policies be aimed at____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "encouraging the development of automation."
+            },
+            {
+              "id": "B",
+              "content": "increasing the return on capital investment."
+            },
+            {
+              "id": "C",
+              "content": "easing the hostility between rich and poor."
+            },
+            {
+              "id": "D",
+              "content": "preventing the income gap from widening."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/reading1-3.png",
+          "alt": "2018 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 24 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-25",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 25,
+      "material_group": "english1-2018-reading1",
+      "material_title": "阅读理解 · Text 1"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "In this text, the author presents a problem with____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "opposing views on it."
+            },
+            {
+              "id": "B",
+              "content": "possible solutions to it."
+            },
+            {
+              "id": "C",
+              "content": "its alarming impacts."
+            },
+            {
+              "id": "D",
+              "content": "its major variations."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/reading1-3.png",
+          "alt": "2018 英语一 阅读理解 · Text 1 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 25 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-26",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 26,
+      "material_group": "english1-2018-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "According to Paragraphs 1 and 2, many young Americans cast doubts on____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "the justification of the news-filtering practice."
+            },
+            {
+              "id": "B",
+              "content": "people's preference for social media platforms."
+            },
+            {
+              "id": "C",
+              "content": "the administration's ability to handle information."
+            },
+            {
+              "id": "D",
+              "content": "social media as a reliable source of news."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/reading2-5.png",
+          "alt": "2018 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 26 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-27",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 27,
+      "material_group": "english1-2018-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The phrase \"beef up\" (Line 2, Para. 2) is closest in meaning to____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "sharpen."
+            },
+            {
+              "id": "B",
+              "content": "define."
+            },
+            {
+              "id": "C",
+              "content": "boast."
+            },
+            {
+              "id": "D",
+              "content": "share."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/reading2-5.png",
+          "alt": "2018 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 27 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-28",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 28,
+      "material_group": "english1-2018-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "According to the Knight Foundation survey, young people____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "tend to voice their opinions in cyberspace."
+            },
+            {
+              "id": "B",
+              "content": "verify news by referring to diverse sources."
+            },
+            {
+              "id": "C",
+              "content": "have a strong sense of responsibility."
+            },
+            {
+              "id": "D",
+              "content": "like to exchange views on \"distributed trust\"."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/reading2-5.png",
+          "alt": "2018 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 28 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-29",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 29,
+      "material_group": "english1-2018-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The Barna survey found that a main cause for the fake news problem is____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "readers' outdated values."
+            },
+            {
+              "id": "B",
+              "content": "journalists' biased reporting."
+            },
+            {
+              "id": "C",
+              "content": "readers' misinterpretation."
+            },
+            {
+              "id": "D",
+              "content": "journalists' made-up stories."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/reading2-5.png",
+          "alt": "2018 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 29 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-30",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 30,
+      "material_group": "english1-2018-reading2",
+      "material_title": "阅读理解 · Text 2"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Which of the following would be the best title for the text?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "A Rise in Critical Skills for Sharing News Online."
+            },
+            {
+              "id": "B",
+              "content": "A Counteraction Against the Over-tweeting Trend."
+            },
+            {
+              "id": "C",
+              "content": "The Accumulation of Mutual Trust on Social Media."
+            },
+            {
+              "id": "D",
+              "content": "The Platforms for Projection of Personal Interests."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/reading2-5.png",
+          "alt": "2018 英语一 阅读理解 · Text 2 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 30 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-31",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 31,
+      "material_group": "english1-2018-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "What is true of the agreement between the NHS and DeepMind?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "It caused conflicts among tech giants."
+            },
+            {
+              "id": "B",
+              "content": "It failed to pay due attention to patients' rights."
+            },
+            {
+              "id": "C",
+              "content": "It fell short of the latter's expectations."
+            },
+            {
+              "id": "D",
+              "content": "It put both sides into a dangerous situation."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/reading3-7.png",
+          "alt": "2018 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 31 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-32",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 32,
+      "material_group": "english1-2018-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The NHS trust responded to Denham's verdict with____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "empty promises."
+            },
+            {
+              "id": "B",
+              "content": "tough resistance."
+            },
+            {
+              "id": "C",
+              "content": "necessary adjustments."
+            },
+            {
+              "id": "D",
+              "content": "sincere apologies."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/reading3-7.png",
+          "alt": "2018 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 32 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-33",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 33,
+      "material_group": "english1-2018-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The author argues in Paragraph 2 that____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "privacy protection must be secured at all costs."
+            },
+            {
+              "id": "B",
+              "content": "leaking patients' data is worse than selling it."
+            },
+            {
+              "id": "C",
+              "content": "making profits from patients' data is illegal."
+            },
+            {
+              "id": "D",
+              "content": "the value of data comes from the processing of it."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/reading3-7.png",
+          "alt": "2018 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 33 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-34",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 34,
+      "material_group": "english1-2018-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "According to the last paragraph, the real worry arising from this deal is____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "the vicious rivalry among big pharmas."
+            },
+            {
+              "id": "B",
+              "content": "the ineffective enforcement of privacy law."
+            },
+            {
+              "id": "C",
+              "content": "the uncontrolled use of new software."
+            },
+            {
+              "id": "D",
+              "content": "the monopoly of big data by tech giants."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/reading3-7.png",
+          "alt": "2018 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 34 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-35",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 35,
+      "material_group": "english1-2018-reading3",
+      "material_title": "阅读理解 · Text 3"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The author's attitude toward the application of AI to healthcare is____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "ambiguous."
+            },
+            {
+              "id": "B",
+              "content": "cautious."
+            },
+            {
+              "id": "C",
+              "content": "appreciative."
+            },
+            {
+              "id": "D",
+              "content": "contemptuous."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/reading3-7.png",
+          "alt": "2018 英语一 阅读理解 · Text 3 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 35 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-36",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 36,
+      "material_group": "english1-2018-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The financial problem with the USPS is caused partly by____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "its unbalanced budget."
+            },
+            {
+              "id": "B",
+              "content": "its rigid management."
+            },
+            {
+              "id": "C",
+              "content": "the cost for technical upgrading."
+            },
+            {
+              "id": "D",
+              "content": "the withdrawal of bank support."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/reading4-9.png",
+          "alt": "2018 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 36 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-37",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 37,
+      "material_group": "english1-2018-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "According to Paragraph 2, the USPS fails to modernize itself due to____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "the interference from interest groups."
+            },
+            {
+              "id": "B",
+              "content": "the inadequate funding from Congress."
+            },
+            {
+              "id": "C",
+              "content": "the shrinking demand for postal service."
+            },
+            {
+              "id": "D",
+              "content": "the incompetence of postal unions."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/reading4-9.png",
+          "alt": "2018 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 37 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-38",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 38,
+      "material_group": "english1-2018-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "The long-standing complaint by the USPS and its unions can be addressed by____"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "removing its burden of retiree health care."
+            },
+            {
+              "id": "B",
+              "content": "making more investment in new vehicles."
+            },
+            {
+              "id": "C",
+              "content": "adopting a new rate-increase mechanism."
+            },
+            {
+              "id": "D",
+              "content": "attracting more first-class mail users."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/reading4-9.png",
+          "alt": "2018 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 38 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-39",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 39,
+      "material_group": "english1-2018-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "In the last paragraph, the author seems to view legislators with"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "respect."
+            },
+            {
+              "id": "B",
+              "content": "tolerance."
+            },
+            {
+              "id": "C",
+              "content": "discontent."
+            },
+            {
+              "id": "D",
+              "content": "gratitude."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/reading4-9.png",
+          "alt": "2018 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 39 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-40",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "二、阅读理解 Part A",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 40,
+      "material_group": "english1-2018-reading4",
+      "material_title": "阅读理解 · Text 4"
+    },
+    "knowledge_points": [
+      "二、阅读理解 Part A"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "Which of the following would be the best title for the text?"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "The USPS Starts to Miss Its Good Old Days."
+            },
+            {
+              "id": "B",
+              "content": "The Postal Service: Keep Away from My Cheese."
+            },
+            {
+              "id": "C",
+              "content": "The USPS: Chronic Illness Requires a Quick Cure."
+            },
+            {
+              "id": "D",
+              "content": "The Postal Service Needs More Than a Band-Aid."
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/reading4-9.png",
+          "alt": "2018 英语一 阅读理解 · Text 4 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 40 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-41",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 41,
+      "material_group": "english1-2018-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 41 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/newtype-11.png",
+          "alt": "2018 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/newtype-12.png",
+          "alt": "2018 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "E",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "E"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 41 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-42",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 42,
+      "material_group": "english1-2018-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 42 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/newtype-11.png",
+          "alt": "2018 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/newtype-12.png",
+          "alt": "2018 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "G",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "G"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 42 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-43",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 43,
+      "material_group": "english1-2018-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 43 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/newtype-11.png",
+          "alt": "2018 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/newtype-12.png",
+          "alt": "2018 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 43 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-44",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 44,
+      "material_group": "english1-2018-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 44 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/newtype-11.png",
+          "alt": "2018 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/newtype-12.png",
+          "alt": "2018 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 44 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-45",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "三、阅读理解 Part B",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 45,
+      "material_group": "english1-2018-newtype",
+      "material_title": "阅读理解 · 新题型"
+    },
+    "knowledge_points": [
+      "三、阅读理解 Part B"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第 45 空：选择原卷中对应的段落或标题。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "B",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "C",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "D",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "E",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "F",
+              "content": "见左侧原卷材料中对应段落/标题"
+            },
+            {
+              "id": "G",
+              "content": "见左侧原卷材料中对应段落/标题"
+            }
+          ]
+        }
+      ],
+      "shared_material_blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/newtype-11.png",
+          "alt": "2018 英语一 阅读理解 · 新题型 原卷材料"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/newtype-12.png",
+          "alt": "2018 英语一 阅读理解 · 新题型 原卷材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 45 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-46",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 46
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（46）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/translation.png",
+          "alt": "2018 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 46 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-47",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 47
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（47）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/translation.png",
+          "alt": "2018 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 47 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-48",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 48
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（48）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/translation.png",
+          "alt": "2018 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 48 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-49",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 49
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（49）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/translation.png",
+          "alt": "2018 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 49 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-50",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "四、英译汉",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 50
+    },
+    "knowledge_points": [
+      "四、英译汉"
+    ],
+    "score": 2,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "翻译原文中标为（50）的划线句。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/translation.png",
+          "alt": "2018 英语一 翻译原文与划线标记"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 2,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 50 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-51",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "五、写作 Part A",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 51
+    },
+    "knowledge_points": [
+      "五、写作 Part A"
+    ],
+    "score": 10,
+    "suggested_minutes": 12,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/writing-51.png",
+          "alt": "2018 英语一 第 51 题 写作原题材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 10,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 51 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "english1-past-2018-52",
+    "exam": {
+      "subject": "english1",
+      "paper": "2018 年 英语一 真题",
+      "section": "六、写作 Part B",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2018,
+      "question_number": 52
+    },
+    "knowledge_points": [
+      "六、写作 Part B"
+    ],
+    "score": 20,
+    "suggested_minutes": 12,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/english1/2018/writing-52.png",
+          "alt": "2018 英语一 第 52 题 写作原题材料"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 20,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+    "references": [
+      {
+        "id": "english1-2018-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2018 年真题公开整理来源",
+        "url": "https://english-exam.lazynote.cn/kaoyan/paper/2018-english-one/",
+        "year": 2018,
+        "locator": "第 52 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  }
+]

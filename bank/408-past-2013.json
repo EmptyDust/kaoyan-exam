@@ -1,0 +1,4111 @@
+[
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-01",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "数据结构",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/01-1.png",
+          "alt": "2013 年 408 第 1 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 1 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 1 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 1 题，PDF 第 1 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 1 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-02",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "数据结构",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/02-1.png",
+          "alt": "2013 年 408 第 2 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 2 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 2 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 2 题，PDF 第 1 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 2 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-03",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "数据结构",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/03-1.png",
+          "alt": "2013 年 408 第 3 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 3 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 3 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 3 题，PDF 第 1 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 3 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-04",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "数据结构",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/04-1.png",
+          "alt": "2013 年 408 第 4 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 4 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 4 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 4 题，PDF 第 1 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 4 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-05",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "数据结构",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/05-1.png",
+          "alt": "2013 年 408 第 5 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 5 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 5 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 5 题，PDF 第 1 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 5 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-06",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "数据结构",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/06-1.png",
+          "alt": "2013 年 408 第 6 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 6 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 6 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 6 题，PDF 第 1 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 6 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-07",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "数据结构",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/07-1.png",
+          "alt": "2013 年 408 第 7 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 7 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 7 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 7 题，PDF 第 1 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 7 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-08",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "数据结构",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/08-1.png",
+          "alt": "2013 年 408 第 8 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 8 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 8 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 8 题，PDF 第 1 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 8 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-09",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "数据结构",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/09-1.png",
+          "alt": "2013 年 408 第 9 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 9 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 9 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 9 题，PDF 第 1 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 9 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-10",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "数据结构",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/10-1.png",
+          "alt": "2013 年 408 第 10 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 10 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 10 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 10 题，PDF 第 2 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 10 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-11",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "数据结构",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/11-1.png",
+          "alt": "2013 年 408 第 11 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 11 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 11 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 11 题，PDF 第 2 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 11 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-12",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "计算机组成原理",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/12-1.png",
+          "alt": "2013 年 408 第 12 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 12 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 12 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 12 题，PDF 第 2 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 12 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-13",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "计算机组成原理",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/13-1.png",
+          "alt": "2013 年 408 第 13 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 13 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 13 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 13 题，PDF 第 2 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 13 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-14",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "计算机组成原理",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/14-1.png",
+          "alt": "2013 年 408 第 14 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 14 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 14 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 14 题，PDF 第 2 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 14 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-15",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "计算机组成原理",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/15-1.png",
+          "alt": "2013 年 408 第 15 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 15 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 15 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 15 题，PDF 第 2 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 15 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-16",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "计算机组成原理",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/16-1.png",
+          "alt": "2013 年 408 第 16 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 16 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 16 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 16 题，PDF 第 2 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 16 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-17",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "计算机组成原理",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/17-1.png",
+          "alt": "2013 年 408 第 17 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 17 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 17 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 17 题，PDF 第 2 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 17 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-18",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "计算机组成原理",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/18-1.png",
+          "alt": "2013 年 408 第 18 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 18 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 18 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 18 题，PDF 第 2 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 18 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-19",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "计算机组成原理",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/19-1.png",
+          "alt": "2013 年 408 第 19 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 19 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 19 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 19 题，PDF 第 2 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 19 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-20",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "计算机组成原理",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/20-1.png",
+          "alt": "2013 年 408 第 20 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 20 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 20 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 20 题，PDF 第 2 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 20 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-21",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "计算机组成原理",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/21-1.png",
+          "alt": "2013 年 408 第 21 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 21 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 21 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 21 题，PDF 第 2 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 21 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-22",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "计算机组成原理",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/22-1.png",
+          "alt": "2013 年 408 第 22 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 22 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 22 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 22 题，PDF 第 3 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 22 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-23",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "操作系统",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "操作系统"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/23-1.png",
+          "alt": "2013 年 408 第 23 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 23 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 23 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 23 题，PDF 第 3 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 23 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-24",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "操作系统",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "操作系统"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/24-1.png",
+          "alt": "2013 年 408 第 24 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 24 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 24 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 24 题，PDF 第 3 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 24 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-25",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "操作系统",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "操作系统"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/25-1.png",
+          "alt": "2013 年 408 第 25 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 25 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 25 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 25 题，PDF 第 3 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 25 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-26",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "操作系统",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "操作系统"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/26-1.png",
+          "alt": "2013 年 408 第 26 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 26 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 26 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 26 题，PDF 第 3 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 26 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-27",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "操作系统",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "操作系统"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/27-1.png",
+          "alt": "2013 年 408 第 27 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 27 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 27 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 27 题，PDF 第 3 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 27 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-28",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "操作系统",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "操作系统"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/28-1.png",
+          "alt": "2013 年 408 第 28 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 28 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 28 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 28 题，PDF 第 3 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 28 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-29",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "操作系统",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "操作系统"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/29-1.png",
+          "alt": "2013 年 408 第 29 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 29 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 29 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 29 题，PDF 第 3 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 29 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-30",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "操作系统",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "操作系统"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/30-1.png",
+          "alt": "2013 年 408 第 30 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 30 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 30 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 30 题，PDF 第 3 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 30 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-31",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "操作系统",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "操作系统"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/31-1.png",
+          "alt": "2013 年 408 第 31 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 31 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 31 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 31 题，PDF 第 3 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 31 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-32",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "操作系统",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "操作系统"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/32-1.png",
+          "alt": "2013 年 408 第 32 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/32-2.png",
+          "alt": "2013 年 408 第 32 题原版题面（续）",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 32 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 32 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 32 题，PDF 第 3 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 32 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-33",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "计算机网络",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "计算机网络"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/33-1.png",
+          "alt": "2013 年 408 第 33 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 33 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 33 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 33 题，PDF 第 4 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 33 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-34",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "计算机网络",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "计算机网络"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/34-1.png",
+          "alt": "2013 年 408 第 34 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 34 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 34 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 34 题，PDF 第 4 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 34 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-35",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "计算机网络",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "计算机网络"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/35-1.png",
+          "alt": "2013 年 408 第 35 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 35 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 35 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 35 题，PDF 第 4 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 35 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-36",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "计算机网络",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "计算机网络"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/36-1.png",
+          "alt": "2013 年 408 第 36 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 36 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 36 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 36 题，PDF 第 4 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 36 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-37",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "计算机网络",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "计算机网络"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/37-1.png",
+          "alt": "2013 年 408 第 37 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 37 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 37 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 37 题，PDF 第 4 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 37 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-38",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "计算机网络",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "计算机网络"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/38-1.png",
+          "alt": "2013 年 408 第 38 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 38 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 38 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 38 题，PDF 第 4 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 38 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-39",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "计算机网络",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "计算机网络"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/39-1.png",
+          "alt": "2013 年 408 第 39 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 39 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 39 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 39 题，PDF 第 4 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 39 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-40",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "计算机网络",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "计算机网络"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/40-1.png",
+          "alt": "2013 年 408 第 40 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "本地 2013-answer.pdf 第 40 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 40 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 40 题，PDF 第 4 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 40 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-41",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "数据结构",
+      "question_type": "综合应用题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 13,
+    "suggested_minutes": 15,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/41-1.png",
+          "alt": "2013 年 408 第 41 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "按配套参考答案第 41 题人工核对：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf；该文件为教学参考资料，不视作官方逐步评分细则。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "按本题各问与配套参考答案人工评阅，接受等价解法；无公开细则时给训练估分",
+        "points": 13,
+        "evidence": "本地 2013-answer.pdf 第 41 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 41 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 41 题，PDF 第 5 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 41 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-42",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "数据结构",
+      "question_type": "综合应用题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 10,
+    "suggested_minutes": 12,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/42-1.png",
+          "alt": "2013 年 408 第 42 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "按配套参考答案第 42 题人工核对：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf；该文件为教学参考资料，不视作官方逐步评分细则。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "按本题各问与配套参考答案人工评阅，接受等价解法；无公开细则时给训练估分",
+        "points": 10,
+        "evidence": "本地 2013-answer.pdf 第 42 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 42 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 42 题，PDF 第 6 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 42 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-43",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "计算机组成原理",
+      "question_type": "综合应用题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 9,
+    "suggested_minutes": 11,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/43-1.png",
+          "alt": "2013 年 408 第 43 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "按配套参考答案第 43 题人工核对：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf；该文件为教学参考资料，不视作官方逐步评分细则。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "按本题各问与配套参考答案人工评阅，接受等价解法；无公开细则时给训练估分",
+        "points": 9,
+        "evidence": "本地 2013-answer.pdf 第 43 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 43 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 43 题，PDF 第 7 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 43 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-44",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "计算机组成原理",
+      "question_type": "综合应用题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 14,
+    "suggested_minutes": 16,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/44-1.png",
+          "alt": "2013 年 408 第 44 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "按配套参考答案第 44 题人工核对：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf；该文件为教学参考资料，不视作官方逐步评分细则。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "按本题各问与配套参考答案人工评阅，接受等价解法；无公开细则时给训练估分",
+        "points": 14,
+        "evidence": "本地 2013-answer.pdf 第 44 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 44 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 44 题，PDF 第 8 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 44 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-45",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "操作系统",
+      "question_type": "综合应用题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "操作系统"
+    ],
+    "score": 7,
+    "suggested_minutes": 9,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/45-1.png",
+          "alt": "2013 年 408 第 45 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "按配套参考答案第 45 题人工核对：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf；该文件为教学参考资料，不视作官方逐步评分细则。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "按本题各问与配套参考答案人工评阅，接受等价解法；无公开细则时给训练估分",
+        "points": 7,
+        "evidence": "本地 2013-answer.pdf 第 45 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 45 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 45 题，PDF 第 9 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 45 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-46",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "操作系统",
+      "question_type": "综合应用题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "操作系统"
+    ],
+    "score": 8,
+    "suggested_minutes": 10,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/46-1.png",
+          "alt": "2013 年 408 第 46 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "按配套参考答案第 46 题人工核对：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf；该文件为教学参考资料，不视作官方逐步评分细则。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "按本题各问与配套参考答案人工评阅，接受等价解法；无公开细则时给训练估分",
+        "points": 8,
+        "evidence": "本地 2013-answer.pdf 第 46 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 46 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 46 题，PDF 第 10 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 46 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2013-47",
+    "exam": {
+      "subject": "408",
+      "paper": "2013 年 408 真题（原版题面）",
+      "section": "计算机网络",
+      "question_type": "综合应用题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2013
+    },
+    "knowledge_points": [
+      "计算机网络"
+    ],
+    "score": 9,
+    "suggested_minutes": 11,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2013/47-1.png",
+          "alt": "2013 年 408 第 47 题原版题面",
+          "caption": "",
+          "license_note": "原始试题权利归原权利人；本地学习使用，来源为社区重制资料。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "按配套参考答案第 47 题人工核对：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf；该文件为教学参考资料，不视作官方逐步评分细则。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "按本题各问与配套参考答案人工评阅，接受等价解法；无公开细则时给训练估分",
+        "points": 9,
+        "evidence": "本地 2013-answer.pdf 第 47 题；主观题不预设虚构的逐步分值。"
+      }
+    ],
+    "explanation": "配套参考答案：resources/past-papers/408-Foeny1017/answers/2013-answer.pdf，第 47 题。",
+    "references": [
+      {
+        "id": "source-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 社区重制试题",
+        "url": "https://github.com/Foeny1017/408/blob/main/papers-rebuild/2013.pdf",
+        "year": 2013,
+        "locator": "第 47 题，PDF 第 11 页起",
+        "relation": "题面按原 PDF 分题保留；未宣称社区重制内容等同官方无误原件。"
+      },
+      {
+        "id": "answer-2013",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2013 年 408 配套参考答案",
+        "url": "https://github.com/Foeny1017/408/blob/main/answers/2013-answer.pdf",
+        "year": 2013,
+        "locator": "第 47 题",
+        "relation": "选择题键值来源；主观题人工阅卷参考，不作为官方内部细则。"
+      }
+    ]
+  }
+]

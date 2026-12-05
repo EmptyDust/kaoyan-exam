@@ -2,7 +2,7 @@
 
 使用 Python 标准库提供本机作答页面，支持公式渲染、选择与文字作答、图片上传、交卷后核对、恢复答卷、计时以及标记不熟练题目。
 
-项目独立维护于 [EmptyDust/kaoyan-exam](https://github.com/EmptyDust/kaoyan-exam)，从 [考研复习笔记仓库](https://github.com/EmptyDust/kaoyan-study) 拆分。程序、通用测试与渲染依赖可以独立运行，本机学习资料不随仓库发布。
+项目独立维护于 [EmptyDust/kaoyan-exam](https://github.com/EmptyDust/kaoyan-exam)，从 [考研复习笔记仓库](https://github.com/EmptyDust/kaoyan-study) 拆分。仓库附带 69 套历年真题、2752 道题目及题面图片，克隆后即可开始练习；个人答卷与学习状态保存在本机。
 
 ## 启动
 
@@ -18,15 +18,26 @@ python3 server.py
 
 页面顶部的“黑暗模式”按钮可切换深浅主题，刷新后会记住当前浏览器的选择。本地资料页沿用相同主题；题面与答题图片保留原色。
 
-## 准备本机资料
+## 真题库与本机资料
 
-公开版本提供程序与题目格式，题库初始为空。自行编写或准备有权使用的题目，将 JSON 文件放入 `bank/`；一个文件可以是单题对象或题目对象数组。格式见 [question.schema.json](question.schema.json)。修改后刷新页面即可加载。
+附带真题库包括：
+
+| 科目 | 年份 | 套数 | 题数 |
+| --- | --- | ---: | ---: |
+| 408 | 2009—2025 | 17 | 799 |
+| 英语一 | 2010—2026 | 17 | 884 |
+| 数学一 | 2010—2026 | 17 | 385 |
+| 政治 | 2009—2026 | 18 | 684 |
+
+题面、选项、参考答案和来源记录位于 `bank/*-past-*.json`，配套 1565 张题面图片约 135 MiB，目录在 `public/assets/metadata/past-paper-catalog.json`。来源与内容范围见 [BANK-SOURCES.md](BANK-SOURCES.md)。参考答案来自公开整理资料；主观题仍需人工阅卷，社区答案不等同于官方内部评分细则。
+
+也可自行编写或准备有权使用的题目，将 JSON 文件放入 `bank/`；一个文件可以是单题对象或题目对象数组。格式见 [question.schema.json](question.schema.json)。修改后刷新页面即可加载。个人专题、错题汇总和答题记录不随真题库发布。
 
 题目以 `id` 关联答卷，`exam` 保存科目与分组，`prompt.blocks` 描述 Markdown、选项或图片等题面内容，`answer` 与 `rubric` 描述交卷后的参考内容与评分项。导入时保持题目 ID 唯一。
 
 来源索引可选，保存在本机 `sources.json`，其顶层为分组数组，每组含 `group` 与 `items` 字段。缺少该文件时接口返回空数组。
 
-本机已有资料的原路径保持兼容：首页“本地资料”页面会在检测到旧版资料目录时显示入口。公开版本不提供原卷下载，也不提供完整题库或自动下载脚本。
+本机已有资料的原路径保持兼容：首页“本地资料”页面会在检测到旧版资料目录时显示入口。仓库提供逐题练习数据，不附带原卷或答案册 PDF，也不提供自动下载脚本。可选的本机 `public/assets/metadata/paper-catalog.json` 会优先于附带的真题目录加载。
 
 ## 排除选项
 
@@ -48,8 +59,10 @@ python3 server.py
 | --- | --- | --- |
 | `server.py`、`public/` 中的前端源码 | 练习台程序 | 是 |
 | `public/vendor/` | 本地公式与 Markdown 渲染依赖，含许可证 | 是 |
-| `question.schema.json`、通用 `tests/` | 题目格式与功能验证 | 是 |
-| `bank/`、`resources/`、`papers/`、`public/assets/` | 本机题库、试卷、题面图片与生成文件 | 否 |
+| `question.schema.json`、`tests/` | 题目格式与功能验证 | 是 |
+| `bank/*-past-*.json` 和 manifest 列明的题面 PNG | 历年真题与配图 | 是 |
+| `public/assets/metadata/past-paper-catalog.json` | 附带真题目录 | 是 |
+| 其余 `bank/`、`resources/`、`papers/`、`public/assets/` | 个人题库、原卷、答案册与生成文件 | 否 |
 | `sessions/`、`study-state.json` | 作答图片、答卷、计时与标记状态 | 否 |
 | `sources.json`、`scripts/` | 本机来源清单和资料导入、试卷构建脚本 | 否 |
 

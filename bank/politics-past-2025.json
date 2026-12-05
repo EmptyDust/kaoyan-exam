@@ -1,0 +1,3082 @@
+[
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-01",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 1
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q01-1.png",
+          "alt": "2025 年政治第 1 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-1-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 1 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-02",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 2
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q02-1.png",
+          "alt": "2025 年政治第 2 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q02-2.png",
+          "alt": "2025 年政治第 2 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-2-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 2 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-03",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 3
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q03-1.png",
+          "alt": "2025 年政治第 3 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-3-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 3 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-04",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 4
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q04-1.png",
+          "alt": "2025 年政治第 4 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-4-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 4 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-05",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 5
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q05-1.png",
+          "alt": "2025 年政治第 5 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-5-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 5 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-06",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 6
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q06-1.png",
+          "alt": "2025 年政治第 6 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-6-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 6 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-07",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 7
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q07-1.png",
+          "alt": "2025 年政治第 7 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q07-2.png",
+          "alt": "2025 年政治第 7 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-7-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 7 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-08",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 8
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q08-1.png",
+          "alt": "2025 年政治第 8 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-8-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 8 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-09",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 9
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q09-1.png",
+          "alt": "2025 年政治第 9 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q09-2.png",
+          "alt": "2025 年政治第 9 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-9-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 9 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-10",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 10
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q10-1.png",
+          "alt": "2025 年政治第 10 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-10-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 10 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-11",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 11
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q11-1.png",
+          "alt": "2025 年政治第 11 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-11-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 11 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-12",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 12
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q12-1.png",
+          "alt": "2025 年政治第 12 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-12-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 12 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-13",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 13
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q13-1.png",
+          "alt": "2025 年政治第 13 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q13-2.png",
+          "alt": "2025 年政治第 13 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-13-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 13 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-14",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 14
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q14-1.png",
+          "alt": "2025 年政治第 14 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-14-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 14 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-15",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 15
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q15-1.png",
+          "alt": "2025 年政治第 15 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-15-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 15 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-16",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 16
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q16-1.png",
+          "alt": "2025 年政治第 16 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-16-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 16 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-17",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 17
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q17-1.png",
+          "alt": "2025 年政治第 17 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q17-2.png",
+          "alt": "2025 年政治第 17 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "CD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-17-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 17 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-18",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 18
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q18-1.png",
+          "alt": "2025 年政治第 18 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "AD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-18-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 18 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-19",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 19
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q19-1.png",
+          "alt": "2025 年政治第 19 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-19-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 19 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-20",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 20
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q20-1.png",
+          "alt": "2025 年政治第 20 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q20-2.png",
+          "alt": "2025 年政治第 20 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-20-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 20 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-21",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 21
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q21-1.png",
+          "alt": "2025 年政治第 21 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-21-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 21 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-22",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 22
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q22-1.png",
+          "alt": "2025 年政治第 22 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q22-2.png",
+          "alt": "2025 年政治第 22 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-22-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 22 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-23",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 23
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q23-1.png",
+          "alt": "2025 年政治第 23 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-23-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 23 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-24",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 24
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q24-1.png",
+          "alt": "2025 年政治第 24 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-24-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 24 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-25",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 25
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q25-1.png",
+          "alt": "2025 年政治第 25 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q25-2.png",
+          "alt": "2025 年政治第 25 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-25-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 25 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-26",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 26
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q26-1.png",
+          "alt": "2025 年政治第 26 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ACD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-26-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 26 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-27",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 27
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q27-1.png",
+          "alt": "2025 年政治第 27 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "AD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-27-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 27 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-28",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 28
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q28-1.png",
+          "alt": "2025 年政治第 28 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "AC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-28-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 28 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-29",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 29
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q29-1.png",
+          "alt": "2025 年政治第 29 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q29-2.png",
+          "alt": "2025 年政治第 29 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ACD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-29-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 29 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-30",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 30
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q30-1.png",
+          "alt": "2025 年政治第 30 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ACD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-30-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 30 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-31",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 31
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q31-1.png",
+          "alt": "2025 年政治第 31 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-31-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 31 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-32",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 32
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q32-1.png",
+          "alt": "2025 年政治第 32 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-32-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 32 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-33",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 33
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q33-1.png",
+          "alt": "2025 年政治第 33 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q33-2.png",
+          "alt": "2025 年政治第 33 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-33-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 33 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-34",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 34
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q34-1.png",
+          "alt": "2025 年政治第 34 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q34-2.png",
+          "alt": "2025 年政治第 34 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n\n（1）“认识就其本性而言，或者对漫长的世代系列来说是相对的\n而且必然是逐步趋于完善的，或者……由于历史材料不足，甚至永远\n是有缺陷和不完善的”体现出真理的相对性。（1 分）\n真理是一个过程，就真理的发展过程以及人们对它的认识和掌握\n程度来说，真理既具有绝对性又具有相对性。真理的绝对性是指真理\n主客观统一的确定性和发展的无限性。真理的相对性，是指人们在一\n定条件下对事物的客观过程及其发展规律的正确认识总是有限度的、\n不完善的。一方面，从客观世界的整体来看，任何真理都只是对客观\n世界的某一阶段、某一部分的正确认识，人类已经达到的认识的广度\n总是有限度的，因而认识有待扩展；另一方面，就特定事物而言，任\n何真理都只是对客观对象一定方面、一定层次和一定程度的正确认识，\n认识反映事物的深度是有限度的，或是近似性的，因而，认识有待深\n化。也就是说，任何真理都只能是主观对客观事物近似正确即相对正\n确的反映。（3 分）\n从真理的发展上看，人类的认识是一个不断深化的过程，永远处\n在由真理的相对性走向绝对性、接近绝对性的转化和发展过程中。真\n理的相对性要求我们不断在实践中丰富和发展真理。（1 分）\n（2）“知”就是认识，“行”就是实践，实践和认识是辩证关系的。\n（1 分）\n一方面，实践是认识的基础，对认识具有决定作用，是认识的来\n源、发展动力、目的和检验认识真理性的唯一标准。另一方面，认识、\n理论对实践具有反作用：正确的认识指导实践会使实践顺利进行，达\n\n到预期的效果，错误的认识误导实践会对实践产生消极乃至破坏性作\n用。实践与认识的辩证统一关系要求我们坚持实践第一的观点，从实\n践中得到正确的认识，指导实践顺利进行。（2 分）\n改革过程中“加强顶层设计”就是结合在实践中取得的经验进行\n制度设计、整体谋划；改革中“摸着石头过河”就是强调通过实践来\n获取认识，以更好的指导新的改革实践。只有坚持“知”和“行”、实\n践和认识的辩证统一，做到既有“设计图”也有“施工图”，才能把改\n革不断推向前进。（2 分）",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-34-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 34 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-35",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 35
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q35-1.png",
+          "alt": "2025 年政治第 35 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q35-2.png",
+          "alt": "2025 年政治第 35 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n（1）新时代全面深化改革取得了重大制度成果，书写中国之制的\n新篇章，是我国改革开放历史进程中最壮丽的篇章之一，为全面建设\n社会主义现代化国家、续写“两大奇迹”提供了强大动力和制度保障，\n也为新征程进一步全面深化改革提供了坚实基础和宝贵经验。（2 分）\n正确认识和把握新时代全面深化改革取得的历史性成就，为我们\n凝心聚力推动改革行稳致远提供强大信心和底气。党的十八届三中全\n会开启了新时代全面深化改革、系统整体设计推进改革新征程，开创\n了我国改革开放全新局面，具有划时代意义。在党中央坚强领导下，\n全面深化改革砥砺前行、蹄疾步稳，一系列重大成果举世瞩目、影响\n\n深远。（3 分）\n（2）进一步全面深化改革的核心在于制度创新和体制机制的优化。\n通过改革，可以打破阻碍经济社会发展的瓶颈，消除体制机制中的弊\n端，从而释放出更多的发展潜力。例如，通过构建高水平社会主义市\n场经济体制，可以更好地发挥市场在资源配置中的决定性作用，同时\n更好地发挥政府的作用，优化公平竞争的市场环境，激发市场活力（3\n分）\n进一步全面深化改革之所以能够为推动高质量发展、推进中国式\n现代化持续注入强劲动力，是因为它通过制度创新和体制机制优化，\n解决了深层次矛盾与问题，推动了科技创新与产业升级，并促进了社\n会公平与共同富裕。这些措施共同作用，为中国的未来发展提供了坚\n实的保障。（2 分）",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-35-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 35 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-36",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 36
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q36-1.png",
+          "alt": "2025 年政治第 36 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q36-2.png",
+          "alt": "2025 年政治第 36 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q36-3.png",
+          "alt": "2025 年政治第 36 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n（1）中国人民的大联合展示出强大的民族凝聚力，这在国际上能\n够提升中国的形象。一个团结的、不屈不挠抗战的中国会赢得国际社\n会更多的尊重、同情和支持。国际社会看到中国人民如此坚定地联合\n起来抗击外敌，会更愿意为中国提供援助，无论是军事上的物资援助，\n还是外交上的支持等。（3 分）\n联合起来的中国人民能够形成坚定的抗战意志。各个阶层、各个\n地区的人民团结一心，就不会轻易被日本侵略者的威逼利诱所动摇，\n不会被暂时的失败所打倒。全国其他地区人民的抗战意志相呼应，这\n种全体人民联合起来坚定的抗战意志是拖垮日本侵略者的重要因素。\n（2 分）\n（2）中国人民抗日战争是20 世纪中国和人类历史上的重大事件，\n为中华民族由近代以来陷入深重危机走向伟大复兴确立了历史转折点。\n第一，中国人民抗日战争的胜利，彻底粉碎了日本军国主义殖民\n奴役中国的图谋；（1 分）\n第二，促进了中华民族的大团结，形成了伟大的抗战精神；（1 分）\n第三，对世界各国夺取反法西斯战争的胜利、维护世界和平的事\n业产生了巨大影响；（1 分）\n第四，中国人民抗日战争的胜利，开辟了中华民族复兴的光明前\n\n景；（1 分）\n第五，人民革命力量进一步发展壮大，为中国共产党赢得新民主\n主义革命的胜利、创建中华人民共和国，奠定了重要基础。（1 分）",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-36-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 36 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-37",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 37
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q37-1.png",
+          "alt": "2025 年政治第 37 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q37-2.png",
+          "alt": "2025 年政治第 37 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n（1）“治沙人种下的不仅仅是一棵棵树，更是一种信念、一种精\n神”体现出理想信念和精神的强大力量。（1 分）\n理想信念是精神之“钙”。理想指引方向，信念决定成败。理想信\n念昭示奋斗目标、催生前进动力、提供精神支柱、提高精神境界。从\n塞罕坝人到“六老汉”，再到谷文昌、山西右玉县的干部群众、老干部\n杨善洲等，正是靠了这种坚定的理想信念才能把沙漠变绿洲。（2 分）\n\n伟大创造精神、伟大奋斗精神、伟大团结精神、伟大梦想精神，\n传承中华民族的宝贵精神基因，汲取时代的丰厚精神滋养，是中国精\n神内涵的生动展现。中国精神是兴国强国之魂，是凝集兴国强国的磅\n礴伟力，是凝聚中国力量的精神纽带、激发创新创造的精神动力、推\n进复兴伟业的精神支柱。一代代治沙人在治沙实践中形成的伟大创造\n精神、伟大奋斗精神等终将融入到中华民族代代相传的历史和文化中，\n成为中华民族共同的历史记忆，并作为推动中华民族伟大复兴宝贵的\n精神财富继续发挥着强大的精神力量。（3 分）\n（2）首先，在干事创业中，治沙人的事迹启示新时代青年要树立\n正确的劳动观念。正确的劳动观念是维系人们职业活动和职业生活的\n思想观念保障。在职业生活中，必须牢固树立“劳动最光荣、劳动最\n崇高、劳动最伟大、劳动最美丽”的观念。劳动没有高低贵贱之分，\n任何一份职业都很光荣。只要有志气、有闯劲，普通劳动者都可以在\n宽广舞台上实现自己的人生价值。（1 分）\n其次，在干事创业中，治沙人的事迹启示新时代青年要遵循爱岗\n敬业、奉献社会等职业道德规范。爱岗敬业就是干一行爱一行，爱一\n行钻一行，精益求精，尽职尽责；奉献社会就是在工作岗位上树立奉\n献社会的职业精神、为他人和社会作贡献。（1 分）\n最后，在干事创业中，治沙人的事迹启示新时代青年要树立正确\n的择业观和创业观。要树立崇高的职业理想、服从社会发展的需要、\n做好充分的择业准备、培养创业的勇气和能力。要积极响应国家号召，\n适应社会发展需求，面向基层、面向国家建设第一线去选择自己未来\n\n的职业，为经济社会发展贡献智慧和力量。（2 分）",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-37-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 37 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2025-38",
+    "exam": {
+      "subject": "politics",
+      "paper": "2025 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2025,
+      "question_number": 38
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q38-1.png",
+          "alt": "2025 年政治第 38 题",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2025/Q38-2.png",
+          "alt": "2025 年政治第 38 题（续）",
+          "caption": "可横向滑动查看完整题面，点击图片打开原图。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n（1）数字技术作为当前科技革命的核心，对经济增长方式、经济\n结构变化以及经济运行规则产生了深远的影响。数据作为一种新的生\n产要素，其重要性日益凸显，成为与劳动、资本、土地、知识、技术、\n\n管理并列的关键要素。数据的可复制性、可流动性等特点，使其在经\n济发展中发挥着放大、叠加、倍增的作用，大幅提高了生产效率。（2\n分）\n数字经济不仅推动了生产力的发展，还促进了生产关系的变革。\n数字技术与实体经济的深度融合，物质与数字的耦合驱动，使得数字\n经济成为重塑生产关系的重要力量。数字经济的高创新性、强渗透性、\n广覆盖性等特点，推动了经济社会数字化转型由零星、局部、阶段性\n转向整体、全面、系统化。（2 分）\n数字经济通过推动生产力发展、重塑生产关系、改变国际竞争格\n局等方式，正在成为重组全球要素资源、重塑全球经济结构、改变全\n球竞争格局的关键力量。这一过程不仅涉及技术的进步，还包括经济\n结构的调整和国际竞争格局的变化。（2 分）\n（2）加快推动网络空间的创新发展、安全发展和普惠发展是应对\n全球数字鸿沟、促进经济公平增长、保障信息安全和维护国际稳定的\n关键措施。这不仅有助于构建网络空间命运共同体，还能确保互联网\n更好地造福人类和世界。中国在这一领域的积极实践和贡献为全球网\n络空间的发展提供了有益的经验和启示。（2 分）\n加快推动网络空间创新发展、安全发展、普惠发展，携手迈进更\n加美好的‘数字未来’，强调中国愿同世界各国一道，把握信息革命发\n展的历史主动，携手构建网络空间命运共同体，让互联网更好造福人\n民、造福世界。这为全球网络建设指明了方向。加快推动网络空间创\n新发展、安全发展、普惠发展具有重大的世界意义，这不仅是缩小全\n\n球数字鸿沟、促进经济公平增长的重要途径，更是保障全球信息安全、\n维护国际社会稳定的关键之举，关乎人类命运共同体在数字世界的构\n建。（3 分）",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2025-38-86",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "掌上考研公开整理题面与参考答案",
+        "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+        "year": 2025,
+        "locator": "第 38 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  }
+]

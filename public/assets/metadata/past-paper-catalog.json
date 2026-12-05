@@ -1,0 +1,579 @@
+{
+  "default_paper": "2025 年 408 真题（原版题面）",
+  "groups": [
+    {
+      "id": "past",
+      "label": "408 · 历年真题",
+      "order": 2
+    },
+    {
+      "id": "english1-past",
+      "label": "英语一 · 历年真题",
+      "order": 3
+    },
+    {
+      "id": "math1-past",
+      "label": "数学一 · 历年真题",
+      "order": 4
+    },
+    {
+      "id": "politics-past",
+      "label": "政治 · 历年真题",
+      "order": 4.5
+    }
+  ],
+  "papers": [
+    {
+      "paper": "2025 年 408 真题（原版题面）",
+      "title": "2025 年真题 · 图片题面",
+      "group": "past",
+      "order": 0,
+      "description": "40 道单选＋7 道综合题 · 建议 180 分钟；题面来自社区整理，参考解析不是官方评分细则。",
+      "status": "active"
+    },
+    {
+      "paper": "2024 年 408 真题（原版题面）",
+      "title": "2024 年真题 · 图片题面",
+      "group": "past",
+      "order": 1,
+      "description": "40 道单选＋7 道综合题 · 建议 180 分钟；题面来自社区整理，参考解析不是官方评分细则。",
+      "status": "active"
+    },
+    {
+      "paper": "2023 年 408 真题（原版题面）",
+      "title": "2023 年真题 · 图片题面",
+      "group": "past",
+      "order": 2,
+      "description": "40 道单选＋7 道综合题 · 建议 180 分钟；题面来自社区整理，参考解析不是官方评分细则。",
+      "status": "active"
+    },
+    {
+      "paper": "2022 年 408 真题（原版题面）",
+      "title": "2022 年真题 · 图片题面",
+      "group": "past",
+      "order": 3,
+      "description": "40 道单选＋7 道综合题 · 建议 180 分钟；题面来自社区整理，参考解析不是官方评分细则。",
+      "status": "active"
+    },
+    {
+      "paper": "2021 年 408 真题（原版题面）",
+      "title": "2021 年真题 · 图片题面",
+      "group": "past",
+      "order": 4,
+      "description": "40 道单选＋7 道综合题 · 建议 180 分钟；题面来自社区整理，参考解析不是官方评分细则。",
+      "status": "active"
+    },
+    {
+      "paper": "2009 年 408 真题（原版题面）",
+      "title": "2009 年真题 · 图片题面",
+      "group": "past",
+      "order": 16,
+      "description": "40 道单选＋7 道综合题 · 建议 180 分钟；题面来自社区整理，参考解析不是官方评分细则。",
+      "status": "active"
+    },
+    {
+      "paper": "2010 年 408 真题（原版题面）",
+      "title": "2010 年真题 · 图片题面",
+      "group": "past",
+      "order": 15,
+      "description": "40 道单选＋7 道综合题 · 建议 180 分钟；题面来自社区整理，参考解析不是官方评分细则。",
+      "status": "active"
+    },
+    {
+      "paper": "2011 年 408 真题（原版题面）",
+      "title": "2011 年真题 · 图片题面",
+      "group": "past",
+      "order": 14,
+      "description": "40 道单选＋7 道综合题 · 建议 180 分钟；题面来自社区整理，参考解析不是官方评分细则。",
+      "status": "active"
+    },
+    {
+      "paper": "2012 年 408 真题（原版题面）",
+      "title": "2012 年真题 · 图片题面",
+      "group": "past",
+      "order": 13,
+      "description": "40 道单选＋7 道综合题 · 建议 180 分钟；题面来自社区整理，参考解析不是官方评分细则。",
+      "status": "active"
+    },
+    {
+      "paper": "2013 年 408 真题（原版题面）",
+      "title": "2013 年真题 · 图片题面",
+      "group": "past",
+      "order": 12,
+      "description": "40 道单选＋7 道综合题 · 建议 180 分钟；题面来自社区整理，参考解析不是官方评分细则。",
+      "status": "active"
+    },
+    {
+      "paper": "2014 年 408 真题（原版题面）",
+      "title": "2014 年真题 · 图片题面",
+      "group": "past",
+      "order": 11,
+      "description": "40 道单选＋7 道综合题 · 建议 180 分钟；题面来自社区整理，参考解析不是官方评分细则。",
+      "status": "active"
+    },
+    {
+      "paper": "2015 年 408 真题（原版题面）",
+      "status": "active",
+      "title": "2015 年真题 · 图片题面",
+      "group": "past",
+      "order": 10,
+      "description": "40 道单选＋7 道综合题 · 建议 180 分钟；题面来自社区整理，参考解析不是官方评分细则。"
+    },
+    {
+      "paper": "2016 年 408 真题（原版题面）",
+      "status": "active",
+      "title": "2016 年真题 · 图片题面",
+      "group": "past",
+      "order": 9,
+      "description": "40 道单选＋7 道综合题 · 建议 180 分钟；题面来自社区整理，参考解析不是官方评分细则。"
+    },
+    {
+      "paper": "2017 年 408 真题（原版题面）",
+      "status": "active",
+      "title": "2017 年真题 · 图片题面",
+      "group": "past",
+      "order": 8,
+      "description": "40 道单选＋7 道综合题 · 建议 180 分钟；题面来自社区整理，参考解析不是官方评分细则。"
+    },
+    {
+      "paper": "2018 年 408 真题（原版题面）",
+      "status": "active",
+      "title": "2018 年真题 · 图片题面",
+      "group": "past",
+      "order": 7,
+      "description": "40 道单选＋7 道综合题 · 建议 180 分钟；题面来自社区整理，参考解析不是官方评分细则。"
+    },
+    {
+      "paper": "2019 年 408 真题（原版题面）",
+      "status": "active",
+      "title": "2019 年真题 · 图片题面",
+      "group": "past",
+      "order": 6,
+      "description": "40 道单选＋7 道综合题 · 建议 180 分钟；题面来自社区整理，参考解析不是官方评分细则。"
+    },
+    {
+      "paper": "2020 年 408 真题（原版题面）",
+      "status": "active",
+      "title": "2020 年真题 · 图片题面",
+      "group": "past",
+      "order": 5,
+      "description": "40 道单选＋7 道综合题 · 建议 180 分钟；题面来自社区整理，参考解析不是官方评分细则。"
+    },
+    {
+      "paper": "2010 年 英语一 真题",
+      "title": "2010 年 英语一 真题",
+      "group": "english1-past",
+      "order": -2010,
+      "description": "同篇文章多题同页，逐题选项与计分；翻译、写作人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2011 年 英语一 真题",
+      "title": "2011 年 英语一 真题",
+      "group": "english1-past",
+      "order": -2011,
+      "description": "同篇文章多题同页，逐题选项与计分；翻译、写作人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2012 年 英语一 真题",
+      "title": "2012 年 英语一 真题",
+      "group": "english1-past",
+      "order": -2012,
+      "description": "同篇文章多题同页，逐题选项与计分；翻译、写作人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2013 年 英语一 真题",
+      "title": "2013 年 英语一 真题",
+      "group": "english1-past",
+      "order": -2013,
+      "description": "同篇文章多题同页，逐题选项与计分；翻译、写作人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2014 年 英语一 真题",
+      "title": "2014 年 英语一 真题",
+      "group": "english1-past",
+      "order": -2014,
+      "description": "同篇文章多题同页，逐题选项与计分；翻译、写作人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2015 年 英语一 真题",
+      "title": "2015 年 英语一 真题",
+      "group": "english1-past",
+      "order": -2015,
+      "description": "同篇文章多题同页，逐题选项与计分；翻译、写作人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2016 年 英语一 真题",
+      "title": "2016 年 英语一 真题",
+      "group": "english1-past",
+      "order": -2016,
+      "description": "同篇文章多题同页，逐题选项与计分；翻译、写作人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2017 年 英语一 真题",
+      "title": "2017 年 英语一 真题",
+      "group": "english1-past",
+      "order": -2017,
+      "description": "同篇文章多题同页，逐题选项与计分；翻译、写作人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2018 年 英语一 真题",
+      "title": "2018 年 英语一 真题",
+      "group": "english1-past",
+      "order": -2018,
+      "description": "同篇文章多题同页，逐题选项与计分；翻译、写作人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2019 年 英语一 真题",
+      "title": "2019 年 英语一 真题",
+      "group": "english1-past",
+      "order": -2019,
+      "description": "同篇文章多题同页，逐题选项与计分；翻译、写作人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2020 年 英语一 真题",
+      "title": "2020 年 英语一 真题",
+      "group": "english1-past",
+      "order": -2020,
+      "description": "同篇文章多题同页，逐题选项与计分；翻译、写作人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2021 年 英语一 真题",
+      "title": "2021 年 英语一 真题",
+      "group": "english1-past",
+      "order": -2021,
+      "description": "同篇文章多题同页，逐题选项与计分；翻译、写作人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2022 年 英语一 真题",
+      "title": "2022 年 英语一 真题",
+      "group": "english1-past",
+      "order": -2022,
+      "description": "同篇文章多题同页，逐题选项与计分；翻译、写作人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2023 年 英语一 真题",
+      "title": "2023 年 英语一 真题",
+      "group": "english1-past",
+      "order": -2023,
+      "description": "同篇文章多题同页，逐题选项与计分；翻译、写作人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2024 年 英语一 真题",
+      "title": "2024 年 英语一 真题",
+      "group": "english1-past",
+      "order": -2024,
+      "description": "同篇文章多题同页，逐题选项与计分；翻译、写作人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2025 年 英语一 真题",
+      "title": "2025 年 英语一 真题",
+      "group": "english1-past",
+      "order": -2025,
+      "description": "同篇文章多题同页，逐题选项与计分；翻译、写作人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2026 年 英语一 真题",
+      "title": "2026 年 英语一 真题",
+      "group": "english1-past",
+      "order": -2026,
+      "description": "同篇文章多题同页，逐题选项与计分；翻译、写作人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2010 年 数学一 真题",
+      "title": "2010 年 数学一 真题",
+      "group": "math1-past",
+      "order": -2010,
+      "description": "逐题作答；选择题参考答案自动计分，填空与解答人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2011 年 数学一 真题",
+      "title": "2011 年 数学一 真题",
+      "group": "math1-past",
+      "order": -2011,
+      "description": "逐题作答；选择题参考答案自动计分，填空与解答人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2012 年 数学一 真题",
+      "title": "2012 年 数学一 真题",
+      "group": "math1-past",
+      "order": -2012,
+      "description": "逐题作答；选择题参考答案自动计分，填空与解答人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2013 年 数学一 真题",
+      "title": "2013 年 数学一 真题",
+      "group": "math1-past",
+      "order": -2013,
+      "description": "逐题作答；选择题参考答案自动计分，填空与解答人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2014 年 数学一 真题",
+      "title": "2014 年 数学一 真题",
+      "group": "math1-past",
+      "order": -2014,
+      "description": "逐题作答；选择题参考答案自动计分，填空与解答人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2015 年 数学一 真题",
+      "title": "2015 年 数学一 真题",
+      "group": "math1-past",
+      "order": -2015,
+      "description": "逐题作答；选择题参考答案自动计分，填空与解答人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2016 年 数学一 真题",
+      "title": "2016 年 数学一 真题",
+      "group": "math1-past",
+      "order": -2016,
+      "description": "逐题作答；选择题参考答案自动计分，填空与解答人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2017 年 数学一 真题",
+      "title": "2017 年 数学一 真题",
+      "group": "math1-past",
+      "order": -2017,
+      "description": "逐题作答；选择题参考答案自动计分，填空与解答人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2018 年 数学一 真题",
+      "title": "2018 年 数学一 真题",
+      "group": "math1-past",
+      "order": -2018,
+      "description": "逐题作答；选择题参考答案自动计分，填空与解答人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2019 年 数学一 真题",
+      "title": "2019 年 数学一 真题",
+      "group": "math1-past",
+      "order": -2019,
+      "description": "逐题作答；选择题参考答案自动计分，填空与解答人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2020 年 数学一 真题",
+      "title": "2020 年 数学一 真题",
+      "group": "math1-past",
+      "order": -2020,
+      "description": "逐题作答；选择题参考答案自动计分，填空与解答人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2021 年 数学一 真题",
+      "title": "2021 年 数学一 真题",
+      "group": "math1-past",
+      "order": -2021,
+      "description": "逐题作答；选择题参考答案自动计分，填空与解答人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2022 年 数学一 真题",
+      "title": "2022 年 数学一 真题",
+      "group": "math1-past",
+      "order": -2022,
+      "description": "逐题作答；选择题参考答案自动计分，填空与解答人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2023 年 数学一 真题",
+      "title": "2023 年 数学一 真题",
+      "group": "math1-past",
+      "order": -2023,
+      "description": "逐题作答；选择题参考答案自动计分，填空与解答人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2024 年 数学一 真题",
+      "title": "2024 年 数学一 真题",
+      "group": "math1-past",
+      "order": -2024,
+      "description": "逐题作答；选择题参考答案自动计分，填空与解答人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2025 年 数学一 真题",
+      "title": "2025 年 数学一 真题",
+      "group": "math1-past",
+      "order": -2025,
+      "description": "逐题作答；选择题参考答案自动计分，填空与解答人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2026 年 数学一 真题",
+      "title": "2026 年 数学一 真题",
+      "group": "math1-past",
+      "order": -2026,
+      "description": "逐题作答；选择题参考答案自动计分，填空与解答人工阅卷。",
+      "status": "active"
+    },
+    {
+      "paper": "2009 年 政治 真题",
+      "title": "2009 年 政治 真题",
+      "group": "politics-past",
+      "order": -2009,
+      "description": "16 道单选＋17 道多选＋5 道材料分析题；建议 180 分钟。选择题自动计分，分析题人工阅卷；公开整理版。",
+      "status": "active"
+    },
+    {
+      "paper": "2010 年 政治 真题",
+      "title": "2010 年 政治 真题",
+      "group": "politics-past",
+      "order": -2010,
+      "description": "16 道单选＋17 道多选＋5 道材料分析题；建议 180 分钟。选择题自动计分，分析题人工阅卷；公开整理版。",
+      "status": "active"
+    },
+    {
+      "paper": "2011 年 政治 真题",
+      "title": "2011 年 政治 真题",
+      "group": "politics-past",
+      "order": -2011,
+      "description": "16 道单选＋17 道多选＋5 道材料分析题；建议 180 分钟。选择题自动计分，分析题人工阅卷；公开整理版。",
+      "status": "active"
+    },
+    {
+      "paper": "2012 年 政治 真题",
+      "title": "2012 年 政治 真题",
+      "group": "politics-past",
+      "order": -2012,
+      "description": "16 道单选＋17 道多选＋5 道材料分析题；建议 180 分钟。选择题自动计分，分析题人工阅卷；公开整理版。",
+      "status": "active"
+    },
+    {
+      "paper": "2013 年 政治 真题",
+      "title": "2013 年 政治 真题",
+      "group": "politics-past",
+      "order": -2013,
+      "description": "16 道单选＋17 道多选＋5 道材料分析题；建议 180 分钟。选择题自动计分，分析题人工阅卷；公开整理版。",
+      "status": "active"
+    },
+    {
+      "paper": "2014 年 政治 真题",
+      "title": "2014 年 政治 真题",
+      "group": "politics-past",
+      "order": -2014,
+      "description": "16 道单选＋17 道多选＋5 道材料分析题；建议 180 分钟。选择题自动计分，分析题人工阅卷；公开整理版。",
+      "status": "active"
+    },
+    {
+      "paper": "2015 年 政治 真题",
+      "title": "2015 年 政治 真题",
+      "group": "politics-past",
+      "order": -2015,
+      "description": "16 道单选＋17 道多选＋5 道材料分析题；建议 180 分钟。选择题自动计分，分析题人工阅卷；公开整理版。",
+      "status": "active"
+    },
+    {
+      "paper": "2016 年 政治 真题",
+      "title": "2016 年 政治 真题",
+      "group": "politics-past",
+      "order": -2016,
+      "description": "16 道单选＋17 道多选＋5 道材料分析题；建议 180 分钟。选择题自动计分，分析题人工阅卷；公开整理版。",
+      "status": "active"
+    },
+    {
+      "paper": "2017 年 政治 真题",
+      "title": "2017 年 政治 真题",
+      "group": "politics-past",
+      "order": -2017,
+      "description": "16 道单选＋17 道多选＋5 道材料分析题；建议 180 分钟。选择题自动计分，分析题人工阅卷；公开整理版。",
+      "status": "active"
+    },
+    {
+      "paper": "2018 年 政治 真题",
+      "title": "2018 年 政治 真题",
+      "group": "politics-past",
+      "order": -2018,
+      "description": "16 道单选＋17 道多选＋5 道材料分析题；建议 180 分钟。选择题自动计分，分析题人工阅卷；公开整理版。",
+      "status": "active"
+    },
+    {
+      "paper": "2019 年 政治 真题",
+      "title": "2019 年 政治 真题",
+      "group": "politics-past",
+      "order": -2019,
+      "description": "16 道单选＋17 道多选＋5 道材料分析题；建议 180 分钟。选择题自动计分，分析题人工阅卷；公开整理版。",
+      "status": "active"
+    },
+    {
+      "paper": "2020 年 政治 真题",
+      "title": "2020 年 政治 真题",
+      "group": "politics-past",
+      "order": -2020,
+      "description": "16 道单选＋17 道多选＋5 道材料分析题；建议 180 分钟。选择题自动计分，分析题人工阅卷；公开整理版。",
+      "status": "active"
+    },
+    {
+      "paper": "2021 年 政治 真题",
+      "title": "2021 年 政治 真题",
+      "group": "politics-past",
+      "order": -2021,
+      "description": "16 道单选＋17 道多选＋5 道材料分析题；建议 180 分钟。选择题自动计分，分析题人工阅卷；公开整理版。",
+      "status": "active"
+    },
+    {
+      "paper": "2022 年 政治 真题",
+      "title": "2022 年 政治 真题",
+      "group": "politics-past",
+      "order": -2022,
+      "description": "16 道单选＋17 道多选＋5 道材料分析题；建议 180 分钟。选择题自动计分，分析题人工阅卷；公开整理版。",
+      "status": "active"
+    },
+    {
+      "paper": "2023 年 政治 真题",
+      "title": "2023 年 政治 真题",
+      "group": "politics-past",
+      "order": -2023,
+      "description": "16 道单选＋17 道多选＋5 道材料分析题；建议 180 分钟。选择题自动计分，分析题人工阅卷；公开整理版。",
+      "status": "active"
+    },
+    {
+      "paper": "2024 年 政治 真题",
+      "title": "2024 年 政治 真题",
+      "group": "politics-past",
+      "order": -2024,
+      "description": "16 道单选＋17 道多选＋5 道材料分析题；建议 180 分钟。选择题自动计分，分析题人工阅卷；公开整理版。",
+      "status": "active"
+    },
+    {
+      "paper": "2025 年 政治 真题",
+      "title": "2025 年 政治 真题",
+      "group": "politics-past",
+      "order": -2025,
+      "description": "16 道单选＋17 道多选＋5 道材料分析题；建议 180 分钟。选择题自动计分，分析题人工阅卷；公开整理版。",
+      "status": "active"
+    },
+    {
+      "paper": "2026 年 政治 真题",
+      "title": "2026 年 政治 真题",
+      "group": "politics-past",
+      "order": -2026,
+      "description": "16 道单选＋17 道多选＋5 道材料分析题；建议 180 分钟。选择题自动计分，分析题人工阅卷；公开整理版。",
+      "status": "active"
+    }
+  ]
+}

@@ -1,0 +1,2969 @@
+[
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-01",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 1
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "恩格斯说：“鹰比人看得远得多，但是人的眼睛识别的东西远胜于鹰。狗比人具有锐敏得多的嗅觉，但是它连被人当作各种物的特定标志的不同气味的百分之一也辨别不出来。”人的感官的识别能力高于动物，除了人脑及感官发育得更完美之外，还因为："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "人不仅有感觉还有思维"
+            },
+            {
+              "id": "B",
+              "content": "人不仅有理性还有非理性"
+            },
+            {
+              "id": "C",
+              "content": "人不仅有直觉还有想象"
+            },
+            {
+              "id": "D",
+              "content": "人不仅有生理机能还有心理活动"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.852本题考查的考点是：感性认识和理性认识的辩证关系。题干中，人的感官识别能力高于动物，除了人脑及感官发育得更加完善之外，人与动物最大的差别在于人是有理性思维的，理性认识是认识的高级阶段。因此，正确选项是A。【干扰项辨识】选项B、C，不是人高于动物的根本原因。因此排除。选项D，动物也有心理活动，这不是人高于动物的根本原因。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2012-1-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 1 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-02",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 2
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "有这样一道数学题：“90%×90%×90%×90%×90%=？”其答案是约59%。90分看似一个非常不错的成绩，然而，在一项环环相扣连续不断的工作中，如果每个环节都打点折扣，最终得出的成绩就是不及格。这里蕴含的辩证法道理是："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "肯定中包含否定"
+            },
+            {
+              "id": "B",
+              "content": "量变引起质变"
+            },
+            {
+              "id": "C",
+              "content": "必然性通过偶然性开辟道路"
+            },
+            {
+              "id": "D",
+              "content": "可能和现实是相互转化的"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.900本题考查的考点是：量变质变规律。题干中，在工作中的每一个环节都打一点折扣，之前90分非常不错的成绩，通过量的积累，就会得出不及格的成绩，引起了事物的质变，因此，正确答案为选项B。【干扰项辨识】选项A，题干中90分不是对成绩的肯定，59分不是对成绩的否定，题干强调的是一个反复多次的量变积累过程，因为各个环节打了折扣，最后的结果不及格。因此，排除。选项C，题干中每一次的“90分”并不是偶然性，最后的成绩也不是偶然性开辟的结果。因此，排除。选项D，可能与现实可以相互转化，但是与本题的题意无关。因此，排除。必背金句：量变和质变的辩证关系是：第一，量变是质变的必要准备。第二，质变是量变的必然结果。第三，量变和质变是相互渗透的。一方面，在总的量变过程中有阶段性和局部性的部分质变：另一方面，在质变过程中也有旧质在量上的收缩和新质在量上的扩张。",
+    "references": [
+      {
+        "id": "politics-2012-2-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 2 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-03",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 3
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "在资本主义社会里，资本家雇佣工人进行劳动并支付相应的工资。资本主义工资本质是："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "工人所获得的资本家的预付资本"
+            },
+            {
+              "id": "B",
+              "content": "工人劳动力的价值或价格"
+            },
+            {
+              "id": "C",
+              "content": "工人所创造的剩余价值的一部分"
+            },
+            {
+              "id": "D",
+              "content": "工人全部劳动的报酬"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>[难度系数]0.409本题考查的考点是：资本主义工资的本质。在资本主义制度下，工人工资是劳动力的价值或价格，这是资本主义工资的本质。资本家购买工人的劳动力是以货币工资形式支付的，工资表现为&ldquo;劳动的价格&rdquo;或工人全部劳动的报酬，这就模糊了工人必要劳动和剩余劳动的界限，掩盖了资本主义剥削关系。因此，正确选项是B。【干扰项辨识】选项A，工人的工资实际是可变资本。因此，排除。选项C，剩余价值是雇佣工人所创造的并被资本家无偿占有的超过劳动力价值的那部分价值，不包括工人的工资。因此，排除。选项D，工资表现为&ldquo;劳动的价格&rdquo;或工人全部劳动的报酬，这恰恰是工资的&ldquo;表现&rdquo;而非本质。因此，排除。</p>",
+    "references": [
+      {
+        "id": "politics-2012-3-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 3 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-04",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 4
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "2011年9月以来美国爆发的“占领华尔街”抗议活动中示威者打出“我们是99%”的标语，向极富阶层表示不满。漫画所显示的美国社会财富占有的两极分化，是资本主义制度下："
+        },
+        {
+          "type": "image",
+          "src": "/local-paper-images/politics/2012/wealth-cartoon.png",
+          "alt": "2012 年政治第 4 题原图"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "劳资冲突的集中表现"
+            },
+            {
+              "id": "B",
+              "content": "生产社会化的必然产物"
+            },
+            {
+              "id": "C",
+              "content": "资本积累的必然结果"
+            },
+            {
+              "id": "D",
+              "content": "虚拟资本泡沫化的恶果"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.717本题考查的考点是：资本积累的本质源泉和后果。资本积累的本质，就是资本家不断利用无偿占有的工人创造的剩余价值，来扩大自己的资本规模，进一步扩大和加强对工人的剥削和统治。随着资本积累和生产规模的扩大，社会财富日益集中到资产阶级手中，而社会财富的直接创造者一无产阶级则只 占有少部分社会财富。随着资本积累，必然加剧社会的两极分化，即一极是财富越来越集中于少数人手中，另一极是多数人只拥有社会财富的较小部分。资本积累不但是社会财富占有两极分化的重要原因，而且是资本主义社会失业现象产生的根源。题干中考查美国社会财富两极分化，导致这一问题出现的原因是，资本主义制度下资本积累的必然后果。因此，正确选项是C。【干扰项辨识】选项A，劳资冲突的集中表现是阶级斗争。因此，排除。选项B，生产社会化不一定必然产生两极分化。因此，排除。选项D，虚拟资本泡沫化是导致两极分化的表面原因之一，不是根本原因。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2012-4-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 4 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-05",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 5
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "毛泽东曾在不同的场合多次谈到，调查研究有两种方法：一是走马看花、一是下马看花。走马看花，不深入，还必须用第二种方法，就是下马看花，过细看花，分析一朵花。毛泽东强调“下马看花”的实际意义在于："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "解决实际问题必须要有先进理论的指导"
+            },
+            {
+              "id": "B",
+              "content": "运用多种综合方法分析调查研究的材料"
+            },
+            {
+              "id": "C",
+              "content": "马克思主义理论必须适合中国革命的具体实际"
+            },
+            {
+              "id": "D",
+              "content": "只有全面深入地了解中国的实际，才能找出规律"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.824本题考查的考点是：毛泽东思想活的灵魂一-实事求是。实事求是，就是一切从实际出发，理论联系实际，坚持在实践中检验真理和发展真理。毛泽东指出：“实事’就是客观存在着的一切事物，‘是’就是客观事物的内部联系，即规律性，‘求’就是我们去研究。”题干中调查研究有两种方法，一一种是“走马看花”，一种是“下马看花”。“下马看花”，过细看花，分析一朵花，就是要深入实际，理论也必须联系实际，全面地了解中国实际，研究中国国情，找出其中的规律，才能找到真正适合中国自己的道路。因此，正确选项是D。【干扰项辨识】选项A，题干并不是强调先进理论的指导，而是深入中国实际的意义。因此，排除。选项B，题干并不是强调要运用多种综合方法分析调查。因此，排除。选项C，马克思主义理论作为指导性原理与方法论原则，要与中国革命具体实际相结合，而不是单纯的“适合”，这种结合是一个动态的过程。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2012-5-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 5 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-06",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 6
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "改革开放以来，我们党对公有制认识上的一个重大突破，就是明确了公有制和私有制的实现形式是两个不同层次的问题。公有制的实现形式是指资产或资本的："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "占有形式"
+            },
+            {
+              "id": "B",
+              "content": "分配形式"
+            },
+            {
+              "id": "C",
+              "content": "所有权归属"
+            },
+            {
+              "id": "D",
+              "content": "组织形式与经营方式"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>【难度系数】0.520本题考查的考点是：公有制经济的实现形式。实现形式要解决的是发展生产力的组织形式和经营方式问题，只要能够有利于生产力的发展，公有制的实现形式可以而且应当多样化，一切反映社会化生产规律的经营方式和组织形式都可以大胆利用。要根据社会化生产规律的要求，采取多样化的经营方式和资产组织形式，使国有经济在更大的范围里获得广阔的发展空间。题目直接考查的是公有制的实现形式，根据基础知识点内容，可以直接选出，因此，正确选项是D。【干扰项辨识】选项A，生产资料的所有权归谁占有，这说的是所有制的问题而不是实现形式。不符合题意，因此，排除。选项B，分配形式不等于实现形式，不符合题意。因此，排除。选项C，所有权的归属问题指的是所有制本身归谁所有，不符合题意。因此，排除。</p>",
+    "references": [
+      {
+        "id": "politics-2012-6-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 6 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-07",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 7
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "2011年进行的全国县乡两级人大换届选举，是 2010 年 3 月选举法修改后首次实行城乡按相同人口比例选举人大代表。这是我国政治生活中的一件大事，它："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "更好地体现了人人平等、地区平等和民族平等"
+            },
+            {
+              "id": "B",
+              "content": "有利于党在国家政权中发扬民主，贯彻党的群众路线"
+            },
+            {
+              "id": "C",
+              "content": "集中反映了人民代表大会是人民当家作主的根本途径"
+            },
+            {
+              "id": "D",
+              "content": "表明我国人大代表的产生与西方议会成员的产生有根本区别"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【难度系数】0.506.本题考查的考点是：健全人民当家作主制度体系，人民代表大会制度是坚持党的领导、人民当家作主、依法治国有机统一的根本政治制度安排。要支持和保证人民通过人民代表大会行使国家权力。城乡按相同人口比例来进行人大代表的选举，真正实现了平等的原则在各地区、各民族间的贯彻，对于发展社会主义民主政治具有重要意义。因此，正确选项是A..【干扰项辨识】选项B，强调党的群众路线，但题目考查的是人大换届选举，不符合题意。因此，排除。选项C，保障人民当家作主的根本途径是人民代表大会制度而不是人民代表大会。因此，排除。选项D，我国人大代表与西方议会议员产生方式不同，但与题意无关。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2012-7-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 7 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-08",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 8
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "邓小平指出：“解决民族问题，中国采取的不是民族共和联邦的制度，而是民族区域自治的制度。我们认为这个制度比较好，适合中国的情况。”我们实行民族区域自治的历史依据是："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "各民族聚居区发展的不平衡性"
+            },
+            {
+              "id": "B",
+              "content": "统一的多民族国家的长期存在和发展"
+            },
+            {
+              "id": "C",
+              "content": "各民族大杂居、小聚居的人口分布格局"
+            },
+            {
+              "id": "D",
+              "content": "近代以来各民族在共同反抗外来侵略斗争中形成的爱国主义精神"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【难度系数】0.571本题考查的考点是：民族区域自治制度。民族区域自治制度是我国的一项基本政治制度，是中国特色解决民族问题的正确道路的重要内容和制度保障。实行民族区域自治是党根据我国的历史发展、文化特点、民族关系和民族分布等具体情况做出的制度安排，符合各民族人民的共同利益和发展要求。统一的多民族国家的长期存在和发展，是实行民族区城自治的历史依据。因此，正确选项是B.【干扰项辨识】选项A，C，都属于实行民族区域自治的现实条件，不符合题意。因此，排除。选项D，属于实行民族区域自治的政治基础，不符合题意。因此，排除。必背金句：实行民族区域自治的根据有三：第一，统一的多民族国家的长期存在和发展，是我国实行民族区域自治的历史依据。第二，近代以来在反抗外来侵略斗争中形成的爱国主义精神，是实行民族区域自治的政治基础。第三，各民族大杂居、小聚居的人口分布格局，各地区资源条件和发展的差异，是实行民族区域自治的现实条件。",
+    "references": [
+      {
+        "id": "politics-2012-8-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 8 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-09",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 9
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "19 世纪 40 年代以后，资本—帝国主义势力一次又一次地发动对中国的侵略战争妄图瓜分中国，灭亡中国。但是，帝国主义列强并没有能够实现他们的这一图谋，其根本原因是："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "中西文化存在巨大差异"
+            },
+            {
+              "id": "B",
+              "content": "中国经济政治发展不平衡"
+            },
+            {
+              "id": "C",
+              "content": "帝国主义列强之间的矛盾和相互制约"
+            },
+            {
+              "id": "D",
+              "content": "中华民族进行的不屈不挠的反侵略战争"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【难度系数】0.932本题考查的考点是：列强瓜分中国图谋的破产。帝国主义列强之所以没有能够实现瓜分中国的图谋，帝国主义列强之间的矛盾和互相制约是一个重要的原因。帝国主义列强不能灭亡和瓜分中国，其根本原因在于中华民族进行的不屈不挠的反侵略斗争。因此，正确选项是D。【干扰项辨识】选项A、B不符合题意。因此，排除。选项C，这是帝国主义列强没有实现灭亡中国的重要原因，不是根本原因。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2012-9-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 9 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-10",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 10
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "毛泽东在《中国革命和中国共产党》中论述了民主革命和社会主义革命的关系。他指出：“民主革命是社会主义革命的必要准备，社会主义革命是民主革命的必然趋势。”这两个革命阶段能够有机连接的原因是："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "资本主义道路在中国走不通"
+            },
+            {
+              "id": "B",
+              "content": "俄国十月革命为中国提供了经验"
+            },
+            {
+              "id": "C",
+              "content": "民主革命包含了社会主义因素"
+            },
+            {
+              "id": "D",
+              "content": "中国国情决定中国革命必须分两步走"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.351本题考查的考点是：新民主主义革命的性质和前途。题目考查民主革命和社会主义革命的关系，这是中国共产党领导的新民主主义革命和社会主义革命两个阶段，民主主义革命是社会主义革命的必要准备，社会主义革命是民主主义革命的必然趋势。新民主主义革命最后取得胜利的前途是社会主义，因而正是因为民主革命中包含了社会主义因素，两个阶段才能在中国共产党的带领下有机相连。因此，正确选项是C。【干扰项辨识】选项A，资本主义道路在中国走不通，与题意无关。因此，排除。选项B，俄国十月革命给中国送来了马克思主义，马克思主义作为一种教国方案，是在十月革命之后开始传入中国的。但并没有为中国革命直接提供经验。因此，排除。选项D，中国国情决定中国革命必须分两步走，强调的是民主革命与社会主义革命的区别，因为半殖民地半封建社会下，反帝反封建的民主革命与反资本主义的社会主义革命不能同时进行，必须分两步走。因此，排除。必背金句：新民主主义革命与社会主义革命是互相联系、紧密衔接的，中间不容横插一个资产阶级专政。关于两者关系的正确表述是“中国革命分两步走”。关于两者关系的常见错误表述是“一次革命论”和“二次革命论”。",
+    "references": [
+      {
+        "id": "politics-2012-10-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 10 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-11",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 11
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "道德修养是一个循序渐进的过程，古人云：“积土成山，风雨兴焉；积水成渊，蛟龙生焉；积善成德，而神明自得，圣心备焉。故不积跬步，无以至千里；不积小流，无以成江海。”下列各言中与这段话在含义上近似的是："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "仁远乎哉？我欲仁，斯仁至矣"
+            },
+            {
+              "id": "B",
+              "content": "勿以善小而不为，勿以恶小而为之"
+            },
+            {
+              "id": "C",
+              "content": "君子求诸己，小人求诸人"
+            },
+            {
+              "id": "D",
+              "content": "有能一日用其力于仁矣乎？我未见力不足者"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.739本题考查的考点是：个人品德。题目的意思是：堆积土石成了高山，风雨就从这里兴起了；汇积水流成为深渊，蛟龙就从这儿产生了；积累善行养成高尚的品德，精神就能达到很高的境界，圣人的思想也就具备了。所以不积累一步半步的行程，就没有办法达到千里之远。表达的意思就是道德修养在于平时的一点一滴，从身边的小事做起，从自己的一言一行表现出来。（此类古文题目的考查方式是思想道德修养与法律基础的常考方式，在复习过程中，要引起考生的注意。）勿以恶小而为之，勿以善小而不为是一个汉语词汇，出自《三国志.蜀书.先主传》。意思是不要因为是件较小的坏事就去做，不要因为是件较小的善事就毫不关心。所以要从一点一滴的小事做起，与题干中古文意思一致，因此，正确选项是B。【干扰项辨识】选项A，选项的意思是仁德很远吗？我想要为仁行善，那么仁德就自然而然地到了，而不必去想着天天怎么追求仁德，太刻意反而是虚伪做作，不符合题意。因此，排除。选项C，选项的意思是具有君子品行的人，遇到问题先从自身找原因，而那些小人，出现麻烦总是想方设法推卸责任，搬清自己，从不会去反思自己，从自身找原因，不符合题意。因此，排除。选项D，选项的意思是有能一天把自己的力量用在实行仁德上吗？我还没有看见力量不够的，不符合题意。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2012-11-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 11 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-12",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 12
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "中国特色社会主义法律体系是以我国全部现行法律规范按照一定的标准和原则划分为不同的法律部门，并由这些法律部门所构成的具有内在联系的统一整体。每一法律部门均由一系列调整相同类型社会关系的众多法律、法规所构成。下列选项中属于独立法律部门的是："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "知识产权法"
+            },
+            {
+              "id": "B",
+              "content": "商法"
+            },
+            {
+              "id": "C",
+              "content": "公司法"
+            },
+            {
+              "id": "D",
+              "content": "民法商法"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>[难度系数]0.368本题考查的考点是：我国的实体法律部门。我国以宪法为核心，以涵盖宪法及宪法相关法、民法商法、行政法、经济法、社会法、刑法、诉讼与非诉讼程序法等7个法律部门的法律为主干，由法律、行政法规、地方性法规等3个层次法律规范构成的中国特色社会主义法律体系已经基本形成。因此，符合独立法律部门的只有民法商法。因此，正确选项是D。【干扰项辨识】选项A，C，属于民法商法的组成部分。因此，排除。选项B，商法是民商法律部门的重要组成部分。因此，排除。</p>",
+    "references": [
+      {
+        "id": "politics-2012-12-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 12 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-13",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 13
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "人生目的是人在人生实践中关于自身行为的根本指向和人生追求，它所认识和回答的根本问题是："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "人为什么活着"
+            },
+            {
+              "id": "B",
+              "content": "人如何对待生活"
+            },
+            {
+              "id": "C",
+              "content": "怎样对待人生境遇"
+            },
+            {
+              "id": "D",
+              "content": "怎样选择人生道路"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>[难度系数]0.725本题考查的考点是：人生目的。人生目的是指生活在一定历史条件下的人在人生实践中关于自身行为的根本指向和人生追求。人生目的是对&ldquo;人为什么活着&rdquo;这一人生根本问题的认识和回答，是人生观的核心，在人生实践中具有重要的作用。因此，正确选项是A。【干扰项辨识】选项B，C，人生态度是人生观的重要内容。一个人有什么样的人生观就会有什么样的人生态度，当一个人对自己的人生观作出了某种明确的选择，实际上就在主要方面决定了他将如何对待生活，决定了他在实践中将以怎样的方式处理各种人生问题。这是人生态度的内容，不符合题意。因此，排除。选项D，人生价值是指人的生命及其实践活动对于社会和个人所具有的作用和意义。选择什么样的人生目的，走什么样的人生道路，如何处理生命历程中个人与社会.现实与理想、付出与收获、生与死等一系列人生中的重大问题，怎样选择人生道路不是人生目的的内容，是人生价值的内容，不符合题意。因此，排除。必背金句：人生目的是对&ldquo;人为什么活着&rdquo;这一人生根本问题的认识和回答，是人生观的核心，在人生实践中具有重要的作用。</p>",
+    "references": [
+      {
+        "id": "politics-2012-13-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 13 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-14",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 14
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "社会主义道德建设的核心是："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "爱国主义"
+            },
+            {
+              "id": "B",
+              "content": "集体主义"
+            },
+            {
+              "id": "C",
+              "content": "为人民服务"
+            },
+            {
+              "id": "D",
+              "content": "社会主义荣辱观"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.565本题考查的考点是：职业生活中的道德规范。为人民服务是社会主义道德建设的核心，各行各业的从业人员都要以服务群众为宗旨。在社会主义社会，每个人无论从事什么工作、能力如何，都应该在本职岗位上通过不同形式为群众服务。因此，正确选项是C。【干扰项辨识】选项A，爱国主义是民族精神的核心，不符合题意。因此，排除。选项B，集体主义是社会主义道德的原则，不符合题意。因此，排除。选项D，社会主义荣辱观是社会主义核心价值体系的内容，不符合题意。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2012-14-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 14 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-15",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 15
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "与“天宫一号”两度完成“太空之吻”的“神舟八号”飞船,于 2011 年 11 月 12 日顺利回“家”,天宫一号与神舟八号空间完全对接任务获得圆满成功.这标志着我国："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "载人航天技术已经完全成熟"
+            },
+            {
+              "id": "B",
+              "content": "实现了由航天大国向航天强国的转变"
+            },
+            {
+              "id": "C",
+              "content": "实现了载人航天工程“三步走”的战略"
+            },
+            {
+              "id": "D",
+              "content": "为今后建造载人空间站奠定了坚实的技术基础"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【考点点拨】“形势与政策”:天宫一号与神舟八号交会对接的意义【试题简析】本题考查的是“形势与政策”的内容。天宫一号目标飞行器与神舟八号飞船成功实现首次交会对接,为今后建造载人空间站奠定了坚实的技术基础,D选项正确。2011年12月16日,胡锦涛在庆祝天宫神八对接成功大会上发表重要讲话,指出:“天宫一号与神舟八号交会对接成功,标志着我国在突破和掌握空间交会对接技术上迈出了重要一步。这是我国载人航天事业发展史上的又一重要里程碑,是建设创新型国家的又一标志性成果,是中华民族为人类探索利用外层空间作出的又一卓越贡献。”胡锦涛强调:“我们先后成功突破了载人天地往返、空间出舱活动、空间交会对接等一系列关键技术,顺利实现了从无人飞行到载人飞行、从一人一天到多人多天、从舱内实验到出舱活动、从单船飞行到组合体稳定运行等次次重大跨越,使我国空间技术发展跨入国际先进行列。”载人航天是人类驾驶和乘坐载人航天器在太空中从事各种探测、研究、试验、生产和军事应用的往返飞行活动。其目的在于突破地球大气的屏障和克服地球引力,把人类的活动范围从陆地、海洋和大气层扩展到太空,更广泛和更深入地认识整个宇宙,并充分利用太空和载人航天器的特殊环境进行各种研究和试验活动,开发太空极其丰富的资源。中国载人航天的发展按“三步走”发展战略实施:第步,发射载人飞船,建成初步配套的试验性载人飞船工程,开展空间应用实验。第二步,在第一艘载人飞船发射成功后,突破载人飞船和空间飞行器的交会对接技术,并利用载人飞船技术改装、发射一个空间实验室,解决有一定规模的、短期有人照料的空间应用问题。第三步,建造空间站,解决有较大规模的、长期有人照料的空间应用问题。神舟五号和神舟六号载人航天飞行任务的完满成功,表明我国已经实现了“第一步”的战略任务,突破了载人航天基本技术。神舟七号载人航天飞行任务的圆满成功,表明我国掌握了航天员空间出舱活动关键技术,是“第二步”战略任务的重要里程碑。如今的天宫一号目标飞行器与神舟八号飞船成功实现首次交会对接,为今后建造载人空间站奠定了坚实的技术基础。但它只是中国航天“三步走”战略的第二步第二阶段,并非实现了载人航天工程“三步走”的战略,C项错误;天宫神八对接成功,使我国空间技术发展跨入国际先进行列,但它并不表明我国载人航天技术已经完全成熟,实现了由航天大国向航天强国的转变,所以,A、B两个选项也是错误的。本题的难度系数为0.761",
+    "references": [
+      {
+        "id": "politics-2012-15-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 15 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-16",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 16
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "2011年5月18日，国际货币基金组织（IMF）总裁多米尼克·斯特劳斯·卡恩因涉案而辞去总裁职务，引发了欧美等发达国家与发展中国家关于 IMF 总裁继任人的争夺，6 月 28 日，IMF 宣布，该组织新一任总裁是法国经济、财政与工业部长克里斯蒂娜·拉加德，这表明："
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "国际货币基金组织改革进程加快"
+            },
+            {
+              "id": "B",
+              "content": "新兴国家的话语权和代表性得到提升"
+            },
+            {
+              "id": "C",
+              "content": "欧美主导国际金融机构的局面仍未改变"
+            },
+            {
+              "id": "D",
+              "content": "发展中国家作为一支独立力量登上世界舞台"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【考点点拨】“形势与政策”:欧美主导国际金融机构的局面仍未改变【试题简析】本题考查的是“形势与政策”的内容。2011年5月18日,国际货币基金组织(MF)总裁多米尼克·斯特劳斯一卡恩因涉案而辞去总裁职务,欧美等发达国家与发展中国家展开了IMF总裁继任人的争夺战,最终,法国经济、财政与工业部长克里斯蒂娜·拉加德继任新一任总裁。表面上看,这似乎是竞争的结果,但实际上,发达国家是有默契的。在发达国家看来,世界银行的行长应该由美国人担任,而国际货币基金组织(IMF)总裁则应该由欧洲人担任。拉加德继任新一任总裁实际上是这一“潜规则”起作用的结果,它表明欧美主导国际金融机构的局面仍未改变,C为正确答案。其他三个选项都不符合题意。本题的难度系数为0.817",
+    "references": [
+      {
+        "id": "politics-2012-16-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 16 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-17",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 17
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "“沉舟侧畔千帆过，病树前头万木春。”辩证法认为发展的实质是新事物的产生和旧事物的灭亡。新生事物必然取代旧事物，从根本上说，是因为："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "新生事物产生于旧事物之后，是新出现的事物"
+            },
+            {
+              "id": "B",
+              "content": "新生事物具有新的结构和功能，能适应已经变化了的环境和条件"
+            },
+            {
+              "id": "C",
+              "content": "新生事物是对旧事物的扬弃，并添加了旧事物所不能容纳的新内容"
+            },
+            {
+              "id": "D",
+              "content": "在社会历史领域内，新生事物符合广大人民群众的根本利益和要求"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.734本题考查的考点是：发展的实质。新事物是指合乎历史前进方向、具有远大前途的东西。新生事物是不可战胜的，因为：第一，就新生事物与环境的关系而言，新事物有新的结构和功能，它适应已经变化了的环境和条件；第二，就新事物与旧事物的关系而言，新事物是在旧事物的“母体”中孕育成熟的，它既否定了旧事物中消极腐朽的东西，又保留了旧事物中合理的、仍然适合新的条件的因素，并添加了旧事物所不能容纳的新内容。在社会历史领域内，新事物是社会上先进的、富有创造力的人们创造性活动的产物，它从根本上符合人民群众的利益和要求，能够得到人民群众的拥护，因而必然战胜旧事物。题干中很明显就是考查新事物战胜旧事物的原因，通过基础知识可以直接进行判断排除，因此，正确选项是BCD。【干扰项辨识】选项A，新旧事物的区分是以是否符合规律而不是以时间先后为标准的。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2012-17-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 17 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-18",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 18
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "2011年4月，耶鲁大学出版了《马克思为什么是对的》一书，书中列举了当前西方社会 10 个典型的歪曲马克思主义的观点。其中一种观点认为：马克思主义将世间万物都归结于经济因素，艺术、宗教，政治、法律、道德等都被简单地视为经济的反映，对人类历史错综复杂的本质视而不见，而试图建立一种非黑即白的单一历史观，上述观点是对马克思主义关于经济基础和上层建筑辩证关系思想的严重歪曲，其表现为："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "把社会历史发展多重因素的综合作用歪曲为单一因素决定论"
+            },
+            {
+              "id": "B",
+              "content": "把上层建筑与经济基础的相互作用歪曲为机械的单向作用"
+            },
+            {
+              "id": "C",
+              "content": "把经济作为社会的“基础”所具有的归根到底的决定作用歪曲为唯一决定作用"
+            },
+            {
+              "id": "D",
+              "content": "把意识形态对社会历史始终具有的积极能动作用歪曲为消极被动作用"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.427本题考查的考点是：经济基础与上层建筑的矛盾运动及其规律。经济基础与上层建筑是辩证统一的。经济基础决定上层建筑，上层建筑反作用于经济基础，二者相互影响、相互作用。在理解这对矛盾的时候要注意，经济基础对上层建筑的决定作用是一种归根到底的决定作用，而不是单一的“归因”，上层建筑对经济基础具有反作用，因而它们是相互影响的。题干中所列举的观点，是把社会历史发展中错综复杂的本质歪曲为一种单一的历史观，没有看到经济基础和上层建筑之间的辩证关系，以及两者之间的矛盾运动。因此，正确选项是ABC。【干扰项辨识】选项D，意识形态对社会历史发展并非始终是积极的作用，应该是既有积极的也有消极的，同时题干中也并没有做这样的歪曲。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2012-18-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 18 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-19",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 19
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "人们往往将汉语中的“价”、“值”二字与金银财宝等联系起来，而这两字的偏旁却都是“人”，示意价值在“人”。马克思劳动价值论透过商品交换的物与物的关系，揭示了商品价值的科学内涵，其主要观点有："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "劳动是社会财富的唯一源泉"
+            },
+            {
+              "id": "B",
+              "content": "具体劳动是商品价值的实体"
+            },
+            {
+              "id": "C",
+              "content": "价值是凝结在商品中的一般人类劳动"
+            },
+            {
+              "id": "D",
+              "content": "价值在本质上体现了生产者之间的社会关系"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "CD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.180本题考查的考点是：商品的二因素和生产商品的劳动的二重性。商品是用来交换的能满足人们某种需要的劳动产品，是使用价值和价值的矛盾统一体。使用价值是指商品能满足人们某种需要的属性，即商品的有用性，反映人与自然之间的物质关系。使用价值构成社会财富的物质内容。价值是凝结在商品中的无差别的一般人类劳动，即人类脑力和体力的耗费，是商品特有的社会属性，体现了生产者之间的社会关系。生产商品的劳动可区分为具体劳动和抽象劳动。具体劳动形成商品的使用价值，抽象劳动形成商品的价值实体。题目考查的是对商品价值内涵的理解，正确选项是CD。【干扰项辨识】选项A，阳光，空气也属于社会财富，但这不是由劳动创造出来的。劳动并不是社会财富的唯一源泉。因此，排除。选项B，抽象劳动是商品价值的实体。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2012-19-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 19 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-20",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 20
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "关于共产主义理想实现的必然性，马克思主义除了从社会形态更替规律上作了一般性的历史观论证外还通过对资本主义社会的深入实证的剖析，科学地论证了："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "资本主义的历史暂时性"
+            },
+            {
+              "id": "B",
+              "content": "资本主义发展的自我否定趋势"
+            },
+            {
+              "id": "C",
+              "content": "资本主义灭亡的具体途径和方式"
+            },
+            {
+              "id": "D",
+              "content": "工人阶级推翻旧世界建设新世界的历史使命"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.427本题考查的考点是：实现共产主义是历史发展的必然。马克思深入研究资本主义社会，特别是研究资本主义的经济运动，揭示了资本主义生产方式的特点，论证了资本主义发展的自我否定的趋势；揭示了资本主义生产社会化与生产资料私人占有的基本矛盾，论证了资本主义的历史暂时性；揭示了资本主义剥削的秘密，证明了资本主义的非正义性，论证了工人阶级推翻旧世界建设新世界的历史使命；揭示了工人阶级和资产阶级斗争的发展规律和趋势，论述了工人阶级解放斗争胜利的必然性。因此，正确选项是ABD。【干扰项辨识】选项C，马克思恩格斯在预见未来社会时立足于揭示社会的一般特征，而不作详尽的细节描述。因而论述资本主义灭亡的具体途径和方式是错误的，排除。",
+    "references": [
+      {
+        "id": "politics-2012-20-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 20 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-21",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 21
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "从中华人民共和国成立到社会主义改造基本完成，是我国从新民主主义到社会主义的过渡时期。这一时期中国社会的阶级构成主要包括："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "工人阶级"
+            },
+            {
+              "id": "B",
+              "content": "农民阶级"
+            },
+            {
+              "id": "C",
+              "content": "民族资产阶级"
+            },
+            {
+              "id": "D",
+              "content": "城市小资产阶级"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本题考查的考点是：新民主主义社会的性质和特点从中华人民 共和国成立到社会主义改造基本完成，是我国从新民主主义到社会主义过渡的时期。这一时期，我国社会的性质是新民主主义社会。此时中国社会的阶级构成主要有工人阶级、农民阶级和其他小资产阶级、民族资产阶级等。因此，正确选项是ABCD。必背金句：从中华人民共和国成立到社会主义改造基本完成，是我国从新民主主义到社会主义过渡的时期。新民主主义社会不是一个独立的社会形态，而是由新民主主义转变到社会主义的过渡性的社会形态。",
+    "references": [
+      {
+        "id": "politics-2012-21-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 21 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-22",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 22
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "加快转变经济发展方式是推动科学发展的必由之路，是我国经济社会领域的一场深刻变革，贯穿经济社会发展全过程和各领域。在当前和今后一个时期，转变经济发展方式的基本思路是，促进经济增长："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "由主要依靠投资、出口拉动向依靠消费、投资、出口协调拉动转变"
+            },
+            {
+              "id": "B",
+              "content": "由主要依靠第二产业带动向依靠第一、第二、第三产业协同带动转变"
+            },
+            {
+              "id": "C",
+              "content": "由主要依靠国有企业推动向依靠国有企业、民营企业、外资企业协调推动转变"
+            },
+            {
+              "id": "D",
+              "content": "由主要依靠增加物质资源消耗向主要依靠科技进步、劳动者素质提高、管理创新转变"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【考点点拨】加快转变经济发展方式的基本思路【试题简析】本题考查的是“毛泽东思想和中国特色社会主义理论体系概论”第十章的内容,考点是加快转变经济发展方式的基本思路。促进国民经济又好又快发展,必须加快转变经济发展方式。加快转变经济发展方式是“十二五规划”的主线。实现“三个转变”是转变经济发展方式的基本思路,是我国今后一个时期推动经济发展的重要方针。“三个转变”即促进经济增长由主要依靠投资、出口拉动向依靠消费、投资、出口协调拉动转变,由主要依靠第二产业带动向依靠第一、第二、第三产业协同带动转变,由主要依靠增加物质资源消耗向主要依靠科技进步、劳动者素质提高、管理创新转变。因此,本题正确答案是A、B、D。C不符合题意。必须指出,党的十八大报告关于加快转变经济发展方式的新提法是:要适应国内外经济形势新变化加快形成新的经济发展方式,把推动发展的立足点转到提高质量和效益上来,着力激发各类市场主体发展新活力,着力增强创新驱动发展新动力,着力构建现代产业发展新体系,着力培育开放型经济发展新优势,使经济发展更多依靠内需特别是消费需求拉动,更多依靠现代服务业和战略性新兴产业带动,更多依靠科技进步、劳动者素质提高、管理创新驱动,更多依靠节约资源和循环经济推动,更多依靠城乡区域发展协调互动,不断增强长期发展后劲。本题的难度系数为0.625",
+    "references": [
+      {
+        "id": "politics-2012-22-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 22 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-23",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 23
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "基层民主是我国广大工人、农民、知识分子和各阶层人士在城乡基层政权机关、企事业单位和基层自治组织中依法直接行使民主权利。发展基层民主："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "有利于提高全民的民族素养，为进一步发展民主创造了条件"
+            },
+            {
+              "id": "B",
+              "content": "是发展社会主义民主的基础性工程"
+            },
+            {
+              "id": "C",
+              "content": "为基层群众直接参与国家事务的管理提供了更多机会"
+            },
+            {
+              "id": "D",
+              "content": "为基层群众管理基层公共事务和公益事业创造了条件"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【难度系数】0.419.本题考查的考点是：基层群众自治制度，基层群众自治制度是我国的一项基本政治制度，是社会主义民主政治建设的基础和重要组成部分。2007年党的十七大首次把基层群众自治制度纳入中国特色社会主义民主政治制度的范畴。发扬基层民主，有利于基层群众在企事业单位和基层自治组织中依法直接行使民主权利，提高群众的主人翁精神和民主素养。作为发展社会主义民主的基础性工程，可以更好地让基层群众参与到基层事务的管理中去。因此，正确选项是ABD。【干扰项辨识】选项C.基层群众只能在企事业单位和基层自治组织中依法直接行使民主权利，而不能直接参与国家事务的管理。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2012-23-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 23 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-24",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 24
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "十七大以来，党对兴起社会主义文化建设新高潮，推动社会主义文化大发展大繁荣作出战略部署，这是基于："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "文化已经成为经济社会发展的强大动力"
+            },
+            {
+              "id": "B",
+              "content": "文化已经成为国家核心竞争力的重要因素"
+            },
+            {
+              "id": "C",
+              "content": "文化产业已经成为国家经济的支柱性产业"
+            },
+            {
+              "id": "D",
+              "content": "文化已经成为民族凝聚力和创造力的重要源泉"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>【难度系数】0.646本题考查的考点是：建设社会主义文化强国，必须大力发展文化事业和文化产业。发展文化产业，要按照全面协调可持续的要求，推动文化产业跨越式发展，在满足人民多样化精神文化需求的基础上，使之成为国民经济支柱性产业，为推动科学发展提供重要支撑。推动文化发展繁荣，可以更好促进经济的繁荣发展，推动民族凝聚力、创造力、综合国力的发展。因此，正确选项是ABD【干扰项辨识】选项C，文化产业还没有成为国家经济的支柱性产业，这是文化改革发展的目标，但还没有实现。因此，排除。</p>",
+    "references": [
+      {
+        "id": "politics-2012-24-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 24 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-25",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 25
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "随着我国改革开放的不断深入和社会主义市场经济的不断发展，各种社会矛盾日益凸显。解决这些社会矛盾，改革创新社会管理体制，需要："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "健全社会管理格局"
+            },
+            {
+              "id": "B",
+              "content": "健全基层社会管理体制"
+            },
+            {
+              "id": "C",
+              "content": "创新社会管理理念"
+            },
+            {
+              "id": "D",
+              "content": "创新社会管理方式"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【难度系数】0.659本题考查的考点是：加快推进以改善民生为重点的社会建设，推进社会管理体制改革创新，要健全党委领导、政府负责、社会协同、公众参与的社会管理格局，健全基层社会管理体制。坚持以人为本，创新社会管理理念和管理方式，在服务中实施管理，在管理中实现服务，最大限度地激发社会创造活力，最大限度地增加和谐因素，最大限度地减少不和谐因素。因此，正确选项是ABCD，需要指出的是，本题考查的考点在新大纲中已经删除。",
+    "references": [
+      {
+        "id": "politics-2012-25-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 25 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-26",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 26
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "中英《南京条约》签订后，美、法趁火打劫，相继逼迫清政府签订的不平等条约有："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "《虎门条约》"
+            },
+            {
+              "id": "B",
+              "content": "《望厦条约》"
+            },
+            {
+              "id": "C",
+              "content": "《黄埔条约》"
+            },
+            {
+              "id": "D",
+              "content": "《天津条约》"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【难度系数】0.449本题考查的考点是：资本一帝国主义列强对中国的侵略。1842年8月29日，清政府派钦差大臣耆英、伊里布与英国签订了中国近代史上第一个不平等条约《南京条约》。接着，1843年10月，签订了中英《虎门条约》。美国、法国等西方列强趁火打劫，逼迫清政府签订不平等条约，如1844年7月签订了中美《望厦条约》，10月签订了中法《黄埔条约》。因此，正确选项是BC。【干扰项辨识】选项A，《虎门条约》为中英双方签订，是《南京条约》的补充条约。因此，排除。选项D，《天津条约》是第二次鸦片战争中，英国、法国、俄国、美国强迫清政府在天津分别签.订的不平等条约，并非第一次鸦片战争战败后签订。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2012-26-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 26 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-27",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 27
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "第二次鸦片战争后，清朝统治集团内部一部分人震惊于列强的“船坚炮利”，主张学习西方以求“自强”，洋务运动由此兴起。洋务运动的一个重要内容就是创办新式学堂，主要有："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "翻译学堂"
+            },
+            {
+              "id": "B",
+              "content": "工艺学堂"
+            },
+            {
+              "id": "C",
+              "content": "军事学堂"
+            },
+            {
+              "id": "D",
+              "content": "法政学堂"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【难度系数】0.525本题考查的考点是：洋务派举办的洋务事业。在洋务运动中，兴办近代工业、训练新军，需要懂得西方先进技术的专业人才。为此，洋务派创办了新式学堂。从19世纪60年代到90年代的30多年间，创办新式学堂30多所。主要有三种：一为翻译学堂，如京师同文馆，主要培养翻译人才；一为工艺学堂，培养电报、铁路、矿务西医等专门人才；一为军事学堂，如船政学堂等，培养新式海军人才。因此，正确选项是ABC。【干扰项辨识】选项D，法政学堂是清末新政中清政府在北京、天津、广东等地建立的，与洋务运动无关。并且洋务运动主要是“改器物”而非“改制度”，像司法改革这类触动封建伦理纲常的变革不可能是洋务运动的内容。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2012-27-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 27 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-28",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 28
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "一般说来，游击战争是个战术问题。但是，在抗日战争中，游击战争具有战略地位，是因为它："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "主要是在外线单独作战，而不是在内线配合正规军作战"
+            },
+            {
+              "id": "B",
+              "content": "是抗日战争的主要作战方式，而不是次要作战方式"
+            },
+            {
+              "id": "C",
+              "content": "是大规模的，而不是小规模的"
+            },
+            {
+              "id": "D",
+              "content": "是进攻战，而不是防御战"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "AC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【难度系数】0.037本题考查的考点是：游击战争的战略地位和作用。在抗日战争的初期和中期，游击战被提到了战略的地位，具有全局性的意义。在战略防御阶段，从全局看，国民党正面战场的正规战是主要的，敌后的游击战是辅助的。在战略相持阶段，敌后游击战争成为主要的抗日作战方式。抗日战争是分阶段的，游击战尤其在相持阶段发挥了重要作用，游击战争主要是防御战，在外线的敌后战场单独作战，并非在正面战场配合国民党正规军作战。同时游击战是大规模的，有广大群众的参与。因此，正确选项是AC。【干扰项辨识】选项B，不是抗日战争时期的主要作战方式，因为抗日战争是分阶段的，所以不能一概而论。因此，排除。选项D，游击战以袭击为主要手段，主要采取积极防御战略。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2012-28-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 28 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-29",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 29
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "1957年2月，毛泽东在扩大的最高国务会议上发表《关于正确处理人民内部矛盾的问题》的讲话，强调指出："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "社会主义社会充满着矛盾"
+            },
+            {
+              "id": "B",
+              "content": "社会主义社会的基本矛盾仍然是生产关系和生产力之间、上层建筑和经济基础之间的矛盾"
+            },
+            {
+              "id": "C",
+              "content": "社会主义社会的矛盾可以通过社会主义制度本身得到解决"
+            },
+            {
+              "id": "D",
+              "content": "把正确处理人民内部矛盾作为国家政治生活的主题"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.245本题考查的考点是：正确认识和处理社会主义社会矛盾的思想。1957年2 月，毛泽东在扩大的最高国务会议上发表《关于正确处理人民内部矛盾的问题》的讲话，阐明社会主义社会的重大理论问题。他指出，第一，在社会主义社会中，基本的矛盾仍然是生产关系和生产力之间的矛盾，上层建筑和经济基础之间的矛盾。这种矛盾是非对抗性的，可以通过社会主义制度本身得到解决。第二，社会主义社会的矛盾反映在政治上可以划分为敌我矛盾和人民内部矛盾，这是两类性质完全不同的矛盾。解决敌我矛盾需要用专政的方法，解决人民内部矛盾则采用民主的方法。而正确处理人民内部矛盾问题是国家政治生活的主题。因此，正确选项是ABCD。",
+    "references": [
+      {
+        "id": "politics-2012-29-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 29 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-30",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 30
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "社会主义法治理念反映和指引着社会主义法治的性质、功能、目标方向、价值取向和实现途径，是社会主义法治的精髓和灵魂。其基本内涵包括依法治国、执法为民和"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "公平正义"
+            },
+            {
+              "id": "B",
+              "content": "自由平等"
+            },
+            {
+              "id": "C",
+              "content": "服务大局"
+            },
+            {
+              "id": "D",
+              "content": "党的领导"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ACD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.260本题考查的考点是：社会主义法治理念。社会主义法治理念是中国特色社会主义的法治理念，包含“依法治国、执法为民、公平正义、服务大局、党的领导”五大方面。因此，正确选项是ACD。需要指出的是，本考点在新大纲中已删除。【干扰项辨识】选项B，这是社会主义法治观念的内容，不符合题意。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2012-30-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 30 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-31",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 31
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "爱国主义体现了人民群众对自己祖国的深厚感情，反映了个人对祖国的依存关系，是人们对自己故土家园、民族和文化的归属感、认同感、尊严感与荣誉感的统一。在我国，爱国主义："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "既是道德要求，又是法律规范"
+            },
+            {
+              "id": "B",
+              "content": "既继承了优良传统，又具有时代特征"
+            },
+            {
+              "id": "C",
+              "content": "体现了爱国主义与爱社会主义的一致性"
+            },
+            {
+              "id": "D",
+              "content": "体现了爱国主义与拥护祖国统一的一致性"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "[难度系数]0.686本题考查的考点是：爱国主义及其时代要求。我国公民基本道德规范的第一条是“爱国守法”，我国法律规定的公民基本义务第一条是维护国家统一和全国各民族团结，所以爱国主义既是道德要求，又是法律规范。爱国主义是历史的、具体的，在不同的历史条件和文化背景下所形成的爱国主义，总是具有不同的内涵和特点。新时代的爱国主义基本要求是：坚持爱国主义和社会主义相统一、维护祖国统一和民族团结、尊重和传承中华民族历史和文化、坚持立足民族又面向世界。因此，正确选项是ABCD。",
+    "references": [
+      {
+        "id": "politics-2012-31-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 31 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-32",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 32
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "胡锦涛总书记《在庆祝中国共产党成立 90 周年大会上的讲话》中指出，经过 90 年的奋斗、创造、积累，党和人民必须倍加珍惜、长期坚持、不断发展的成就是："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "开辟了中国特色社会主义道路"
+            },
+            {
+              "id": "B",
+              "content": "形成了中国特色社会主义理论体系"
+            },
+            {
+              "id": "C",
+              "content": "确立了中国特色社会主义制度"
+            },
+            {
+              "id": "D",
+              "content": "建成了中国特色社会主义现代化国家"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【考点点拨】“形势与政策”:中国共产党90年的三大成就\n【试题简析】本题考查的是“形势与政策”的内容。胡锦涛2011年7月1日在《在庆祝中国共产党成立90周年大会上的讲话》中指出,经过90年的奋斗、创造、积累,党和人民必须倍加珍惜、长期坚持、不断发展的成就是:开辟了中国特色社会主义道路,形成了中国特色社会主义理论体系,确立了中国特色社会主义制度。所以,D不符合题意,不选。本题的难度系数为0.715",
+    "references": [
+      {
+        "id": "politics-2012-32-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 32 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-33",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 33
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "2011年1月28日—12月11日，《联合国气候变化框架公约》缔约方会议在南非德班举行。尽管对部分焦点议题分歧严重，但在各方共同努力下，大会取得了一些重要成果，包括："
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "达成涵盖所有缔约方的“国际法律框架”"
+            },
+            {
+              "id": "B",
+              "content": "成立“德班增强行动平台特设工作组”"
+            },
+            {
+              "id": "C",
+              "content": "继续《京都议定书》第二承诺期"
+            },
+            {
+              "id": "D",
+              "content": "正式启动“绿色气候基金”"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "【考点点拨】“形势与政策”:德班气候会议的成就【试题简析】本题考查的是“形势与政策”的内容。《联合国气候变化框架公约》第17次缔约方会议暨《京都议定书》第7次缔约方会议于当地时间2011年12月11日凌晨在南非德班开幕,会议原定于12月9日晚闭幕,但由于各方对部分焦点问题分歧严重,争执不下,最后拖至当地时间11日凌晨闭幕。大会通过了《议定书》工作组和《公约》之下的“长期合作行动特设工作组”的决议,宣布继续《议定书》第二承诺期,从2013年开始实施。大会还决定,建立德班增强行动平台特设工作组,并于2012年上半年投入工作,不晚于2015年制定个适用于所有《公约》缔约方的法律工具或法律成果,降低温室气体排放。与此同时,绿色气候基金正式在德班启动。但由于发达国家缺乏政治诚意,“巴厘路线图”谈判仍未完成,没有达成涵盖所有缔约方的“国际法律框架”。所以,B、C、D为正确选项。A项不符合题意,不选。本题的难度系数为0.244",
+    "references": [
+      {
+        "id": "politics-2012-33-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2012,
+        "locator": "第 33 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-34",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 34
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "结合材料回答问题：\n\n材料1\n\n有个人不小心打碎一个花瓶，但他没有陷入沮丧，而是细心地收集起满地的碎片。他把这些\n\n碎片按大小分类称出重量，结果发现：10～100 克的最少，1～10 克的稍多，0.1～1 克和0.1\n\n克以下的最多；同时他还发现这些碎片的重量之间存在着倍数关系，即较大块的重量是次大\n\n块的重量的16 倍……因此他发现了“碎花瓶理论”。这个理论可以帮助人们恢复文物、陨石\n\n等不知其原貌的物体，给考古和天体的研究带来了意想不到的效果。这个人就是丹麦的物理\n\n学家雅各布·博尔。\n\n摘编自《光明日报》（2011 年2 月21 日）\n\n材料2\n\n迪迪·艾伦年轻时到一家电影公司打工，跟着知名电影剪辑师罗伯特·怀斯学习。她在给电\n\n影《江湖浪子》剪辑时，犯了一个非常不应该的错误：在从一个镜头切换到另一个镜头时，\n\n第一个镜头中的声音竟然延续到第二个镜头中去，并且长达三秒钟，导致的结局：主人公驾\n\n驶汽车逐渐远去，镜头随之切换到达的目的地场景，而这时依旧可以听见第一个镜头中的汽\n\n车声！罗伯特·怀斯非常生气，他把这段影片往艾伦面前一扔说：“把你所犯的错误剪掉！”\n\n艾伦沮丧极了，正在她准备剪去自己所犯的那个“错误”时，她忽然看见窗台上的一个小盆\n\n景，那是一株地莓，她曾经生长在艾伦家的园子里。只是别的地莓都能长出又甜又红的果实，\n\n唯独这株地莓不会结果，可它虽然不会结果，却能开出特别鲜红的花朵！所以艾伦把它移植\n\n到了这里，成了一道美丽的风景！如果说不会结果是一种“错误”，但就在这种错误中，它\n\n却开出了最美丽的花！想到这里，艾伦怦然心动，她开始重新审视起那段影片，猛然意识到：\n\n这个错误的本身，其实就是一朵最美丽的地莓花！按照传统的技法，在镜头切换的同时声音\n\n\n\n也随之戛然而止，艾伦却把声音延续到第二个镜头中，而这不仅能巧妙糅合由镜头切换而产\n\n生的断裂感，还能更加有序地连贯电影节奏！艾伦由此想到，有些时候，把第二个镜头中的\n\n声音提前一点出现在第一个镜头的结尾处，也是一种能巧妙显示电影节奏的手法。于是，她\n\n把这种“错位剪辑”用到了这部影片的每一个切换的镜头中。影片上映后，这种剪辑效果让\n\n所有观众耳目一新，并引起了电影同行的关注和沿用，一场电影剪辑艺术的革新悄悄开始了！\n\n当86 岁高龄的艾伦病逝后，人们对艾伦的人生态度和对电影的贡献作了这样的总结：“她深\n\n信这个世界上没有真正的错误，只有被忽略的智慧！即便是一株无法结出果实的地莓，也不\n\n要轻易扔掉，因为它可能会开出最美丽的花朵！”\n\n摘编自《扬子晚报》（2011 年6 月27 日）\n\n(1)从打碎花瓶这一现象中所概括出的“碎花瓶理论”为什么能帮助人们恢复文物、陨石等\n\n不知原貌的物体？\n\n(2)如何理解“这个世界上没有真正的错误，只有被忽略的智慧”？\n\n(3)上述两例对我们增强创新意识有何启示？"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n（1）①辩证唯物主义认识论认为：实践决定认识，认识对实践具有能动的反作用，本题中，碎花瓶原理这一正\n确的认识，对人们的科学研究起到了能动的推动和促进作用。\n②马哲唯物论认为：物质决定意识，意识对于物质具有能动反作用，正确的意识起到促进作用，推动事物发展\n进程，在本题中，碎花瓶原理是正确的意识，推动科学研究发展。帮助人们进行恢复文物等科学研究。\n\n\n\n\n\n\n\n\n\n\n（2）①辩证唯物主义认识论认为：真理和谬误可以相互转化，真理是对事物正确的认识，谬误是对事物错误的\n认识，两者对立统一，在一定条件下可以相互转化。题干中，世界上没有真正的错误,只有被忽略的智慧，说明谬\n误在一定的中介和条件下，在本题中，是实践这一特殊条件，即可转化为真理。\n②辩证唯物主义认识论认为：实践决定认识，实践是认识的来源和动力，任何认识在两次飞跃的发展过程中都\n必须通过实践检验其正确性，材料也充分说明这一原理。\n③马克思哲学唯物辩证法认为：矛盾即对立统一，统一即同一性，指矛盾双方相互依存，在一定条件下发生转\n化，世界上没有真正的错误，只有被忽略的智慧，也充分说明了这一原理。（注明：考生从辩证法和认识论任一\n角度均得分）\n（3）新时期，社会主义核心价值体系的精髓是以爱国主义为核心的民族精神和以改革创新为核心的时代精神，\n要求我们必须大力推进理论创新、制度创新、科技创新、文化创新以及其他各方面的创新。我们青年学生，必须以\n创新为己任，推进科学发展观进程，提高创新意识，就像材料所指，坚持用发展和创新的眼光看问题，打破形而上学\n观点，在实践中，充分发挥主观能动性，提高实践水平。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2012-34-42",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "新东方原卷扫描，完整材料与问题",
+        "url": "https://kaoyan.xdf.cn/202411/13980233.html",
+        "year": 2012,
+        "locator": "第 34 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      },
+      {
+        "id": "politics-2012-34-74",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "考研帮公开整理参考答案",
+        "url": "https://doc.kmf.com/ky_material/4d/0a/4d0a4074e4af1ddc30e9a45428788d2a.pdf",
+        "year": 2012,
+        "locator": "第 34 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-35",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 35
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "结合材料回答问题\n\n材料1\n\n十一届全国人大常委会第二十次会议初次审议的《中华人民共和国个人所得税法修正案（草\n\n案）》将个人所得税免征额由现行的每月2000 元调至3000 元。随后，全国人大常委会通过\n\n中国人大网向社会公开征求意见，共收到82707 人提出的意见23 万余件。82536 人对个人\n\n所得税起征点发表意见，其中要求提高起征点的意见高达83%。\n\n2011 年5 月10 日和20 日，全国人大法律委员会、财政经济委员会和全国人大常委会法制\n\n工作委员会联合召开座谈会，还分别听取11 位专家和16 位来自不同地区、不同职业、不同\n\n收入群体具有一定代表性的社会公众对草案的意见。\n\n6 月27 日，个法修正案草案再次提交全国人大常委会审议时，二审稿对3000 元起征点仍未\n\n作修改。在审议过程中，有委员表示，网上征求意见中，要求提高起征点的占83%。对如\n\n此集中的意见，草案未充分回应，很难向公众解释清楚。更有委员指出，个人所得税法不是\n\n5000 元、3000 元的问题，而是如何更认真地对待群众意见和老百姓的关注问题。\n\n6 月30 日，全国人大常委会第二十一次会议以134 票赞成、6 票反对、11 票弃权，决定对\n\n《中华人民共和国个人所得税法》作如下修改：一、第三条第一项修改为：“工资、薪金所\n\n得，适用超额累进税率，税率为百分之三至百分之四十五。”二、第六条第一款第一项修改\n\n为：“工资、薪金所得，以每月收入额减除费用三千五百元后的余额，为应纳税所得额。”\n\n\n\n摘编自中国人大网（2011 年6 月30 日、2011 年7 月1 日）\n\n材料2\n\n此次个人所得税法的修改将在社会生活中发挥积极作用。首先，大幅度减轻中低收入纳税群\n\n体的负担。一方面，减除费用标准由2000 元提高到3500 元后，纳税人纳税负担普遍减轻。\n\n工薪收入者纳税面调整后，纳税人数由约8400 万人减至约2400 万人。另一方面，通过调整\n\n工薪所得税率结构，使绝大部分工薪所得纳税人在享受提高减除费用标准的同时，进一步减\n\n轻税负。这两个措施是不一样的，减除费用的提高是普惠，通过税率级距调整进行结构性的\n\n变化，是使中低收入纳税群体在减税的基础上进一步减税。此外，适当扩大低档税率和最高\n\n档税率的适用范围，使低税率向大部分纳税人倾斜。其次，适当加大对高收入者的调节力度。\n\n实行提高工薪所得减除费用标准和调整工薪所得税率结构变化联动，能够使一部分高收入者\n\n在抵消减除费用标准提高得到的减税好处以后，适当增加一些税负。\n\n摘编自中国人大网（2011 年6 月30 日）\n\n(1)此次个税法修改过程如何体现了中国特色社会主义民主？\n\n(2)结合此次个税法的修改，分析当前我国收入分配制度改革的趋向和合理调整收入分配格\n\n局的要求。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n（1）①收入是消费的基础和前提。根据居民工资水平的实际情况，提高个人所得税免征额有利于提高中低收入\n者的实际收入，改善人民的生活。\n②税收是调节个人收入分配、实现社会公平的有效手段。提高个人所得税免征额可降低中低收入者的个税负担，\n加大对高收入者的调节，有利于加快形成合理有序的收入分配格局，促进社会公平。消费对生产具有反作用。\n③科学发展观的以人为本就是以最广大人民的根本利益为本。坚持以人为本，就要始终把实现好、维护好、发\n展好最广大人民的根本利益作为党和国家一切工作的出发点和落脚点，尊重人民主体地位，发挥人民首创精神，\n保障人民各项权益，走共同富裕道路，促进人的全面发展，做到发展为了人民、发展依靠人民、发展成果由人民共\n享。税收体制改革，让全体人民共享改革发展的成果，是维护社会公平正义、促进社会和谐稳定的重要任务，正是\n体现了科学发展观以人为本的必然要求。\n④全国人大审议通过《个人所得税税法》，说明我国国家机关依照法定分工依法行使各自的职权；行政机关严格依法\n行政，依法履职。公众热情参与征集意见，说明公民依法充分行使民主权利，敢于发表自己的意见，依法治国的主\n体是人民，所依的法是人民意志的体现。\n（2）针对当前我国存在的收入分配问题，我们的合理趋向是分好社会财富这个“蛋糕”，具体措施有：\n①坚持和完善按劳分配为主体、多种分配方式并存的分配制度，健全劳动、资本、技术、管理等生产要素按贡\n献参与分配的制度。初次分配和再分配都要处理好效率和公平的关系，再分配更加注重公平。\n②逐步提高居民收入在国民收入分配中的比重，提高劳动报酬在初次分配中的比重。加大财政、税收在收入初\n次分配和再分配中的调节作用。\n③加大个人收入分配调节力度，合理调整收入分配格局。一要着力提高低收入者收入。二要努力扩大中等收入\n者比重。三要切实对过高收入进行有效调节。四要取缔非法收入。要规范垄断行业的收入，引入竞争机制，打破经\n营垄断，创造机会公平，整顿分配秩序，逐步扭转收入分配差距扩大趋势，防止两极分化，使全体社会成员逐步共\n同致富。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2012-35-42",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "新东方原卷扫描，完整材料与问题",
+        "url": "https://kaoyan.xdf.cn/202411/13980233.html",
+        "year": 2012,
+        "locator": "第 35 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      },
+      {
+        "id": "politics-2012-35-74",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "考研帮公开整理参考答案",
+        "url": "https://doc.kmf.com/ky_material/4d/0a/4d0a4074e4af1ddc30e9a45428788d2a.pdf",
+        "year": 2012,
+        "locator": "第 35 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-36",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 36
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "结合材料回答问题：\n\n材料1\n\n“余维欧美之进化，凡以三大主义：曰民族、曰民权、曰民生。罗马之亡，民族主义兴，\n\n而欧洲各国以独立。洎自帝其国，威行专制，在下者不堪其苦，则民权主义起。十八世纪之\n\n末，十九世纪之初，专制仆而立宪政体殖焉。世界开化，人智益蒸，物质发舒，百年锐于千\n\n载，经济问题继政治问题之后，则民生主义跃跃然动，二十世纪不得不为民生主义之擅场时\n\n代也。是三大主义皆基本于民，递变易，而欧洲之人种胥治化焉。”\n\n“中国数千年来都是君主专制政体，这种政体，不是平等自由的国民所堪受的，要去这\n\n种政体，不是专靠民族革命可以成功……我们推到满洲政府，从驱除满人那一面说是民族革\n\n命，从颠覆君主政体那一面说是政治革命，并不是把来分作两次去做。讲到那政治革命的结\n\n果，是建立民主政体立宪政体。照现在这样的政治论起来，就算汉人为君主，也不能不革命。”\n\n摘自《孙中山全集》第一卷\n\n材料2\n\n“一百年以来,我们的先人以不屈不挠的斗争反对内外压迫者,从来没有停止过,其中包\n\n括伟大的中国革命先行者孙中山先生所领导的辛亥革命在内,我们的先人指示我们,叫我们完\n\n\n\n成他们的遗志.我们现在是这样做了.我们团结起来,以人民解放战争和人民大革命打倒了内\n\n外压迫者,宣布中华人民共和国成立了.我们的民族将从此列入爱好和平自由的世界各民族的\n\n大家庭,以勇敢而勤劳的姿态工作着,创造自己的文明和幸福,同时也促进世界的和平和自由.\n\n我们的民族将再也不是一个被人侮辱的民族了,我们已经站起来了.”\n\n摘自《毛泽东文集》第五卷\n\n材料3\n\n孙中山先生是伟大的民族英雄、伟大的爱国主义者、中国民主革命的伟大先驱。孙中山\n\n先生站在时代前列，“适乎世界之潮流，合乎人群之需要”，大声疾呼“亟拯斯民于水火，切\n\n扶大厦之将倾”……在他领导和影响下，大批革命党人和无数爱国志士集聚在振兴中华旗帜\n\n之下，广泛传播革命思想，积极兴起进步浪潮，连续发动武装起义，有力推动了革命大势的\n\n形成。\n\n中国共产党人是孙中山先生开创的革命事业最坚定的支持者、最亲密的合作者、最忠实\n\n的继承者，不断实现和发展了孙中山先生和辛亥革命先驱的伟大抱负……。\n\n摘编自胡锦涛《在纪念辛亥革命１００周年大会上的讲话》\n\n（1）如何理解“就算是汉人为君主，也不能不革命”？\n\n（2）为什么说“中国共产党人是孙中山开创的革命事业最忠实的继承者”？"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n（1）①孙中山发展了民权主义，加入了鲜明的反帝国主义内容，从而把建立资产阶级专政的纲领发展为建立反\n帝反封建的各革命阶级联合专政的纲领，其意义在于能更广泛地动员群众参加革命。\n②在任何时候都要反对帝王思想，否则革命阵营便不能团结，革命就会造成割据，造成国家四分五裂。所以，\n一定要由平民革命，建立国民的政府。\n③民权主义是政治革命的根本，民族革命成功的同时要推翻君主专制政体。要结束君主专制政体，单靠民族革\n命不能成功，必须与政治革命并行。\n（2）这是胡锦涛同志在纪念辛亥革命100 周年讲话中提到的，孙中山先生革命事业最核心的内容就是民族、民\n权、民生的三民主义政治纲领。纵观我党成立90 年来的光辉历程，正忠诚地实践着三民主义，无疑是孙中山先\n生革命事业最忠实的继承者。\n①从民族主义来看，其核心目标就是实现民族独立团结。这个目标的实现，正是中国带领人民完成的。新中国\n成立后，我国实行民族区域自治制度，坚持各民族“共同团结进步、共同繁荣发展”，进一步巩固了民族关系。\n②从民权主义来看，其核心目标就是实现人民当家作主。这个目标的实现，也是中国带领人民完成的。中国带\n领人民建立了中华人民共和国，使得中国人民从此站立起来了，成为国家、和自己命运的主人。从根本上确保了国\n家权利掌握在中国人民手中，真正实现了人民当家做主。\n③从民生主义来看，其核心目标就是实现国家富强人民富裕。这个目标的实现，也是中国带领人民完成的。中\n国带领人民走入中国特色伟大道路，从根本上改变了中国人民的前途命运。\n总之，孙中山先生没有完成的改变旧中国半殖民地半封建的性质、改变中国人民的悲惨境遇、实现民族独立、人民\n解放的历史任务，都在中国共产党领导下实现了，中华民族伟大复兴展现出前所未有的光明前景。历史充分证明，\n中国人是孙中山先生事业最忠实的继承者。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2012-36-42",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "新东方原卷扫描，完整材料与问题",
+        "url": "https://kaoyan.xdf.cn/202411/13980233.html",
+        "year": 2012,
+        "locator": "第 36 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      },
+      {
+        "id": "politics-2012-36-74",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "考研帮公开整理参考答案",
+        "url": "https://doc.kmf.com/ky_material/4d/0a/4d0a4074e4af1ddc30e9a45428788d2a.pdf",
+        "year": 2012,
+        "locator": "第 36 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-37",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 37
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "结合材料回答问题：\n\n“新年不欠旧年账，今生不欠来生债”，这是孙东林和哥哥孙水林的共同准则。1989 年，\n\n孙东林与哥哥孙水林一同组建起建筑队伍，开始在北京、河南等地承接建筑工程和装饰工程。\n\n此后的20 年中，无论遇到什么状况，孙东林从未拖欠过工人的工资。有时工程款不能及时\n\n拿到，他四处借钱，也要坚持将工资发放。他说，“诚信，是为人之道，也是立足之本。”\n\n2010 年2 月9 日，在天津承包建筑工程的孙水林，为抢在春节前赶回武汉给先期返乡的农\n\n民工发放工资，不顾路途遥远、天气恶劣，连夜赶路千里送薪。不料，2 月10 日凌晨遭遇\n\n车祸，一家五口不幸遇难。得知噩耗，孙东林悲痛不已。为了替哥哥完成遗愿，他带上哥哥\n\n车上的26 万元钱，连续驱车15 小时，返乡代兄为农民工发放工资。两天未合眼的孙东林流\n\n着泪眼赶回家中，和老人商议决定，先替哥哥完成遗愿，年前发完工钱再办丧事。他自己垫\n\n上6 万以后，还差1 万多元。这个时候，他们的老母亲拿着1 万块现金交到儿子手上。这可\n\n是老人家的养老钱呀！\n\n随后，孙家立即让工友互相通知上门领钱。发工资的时候，孙东林和工友们找不到账单，\n\n\n\n都是凭着一本“良心账”，工友们说多少，孙东林就给多少。腊月二十九晚上，33.6 万元工\n\n钱全部发完，竟与哥哥遇难前哥俩说过的数额相差无几。69 名拿着工钱的工友对孙东林说：\n\n“明年我们跟你接着干”。\n\n（1）基于“信义兄弟”这个事例，怎样理解诚信及其道德力量？\n\n（2）在法律关系中，为什么也要坚守诚信？"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n（1）诚信即是对中华民族传统美德的弘扬，又是对当代中国道德建设实践的正确反映，社会主义市场经济构建\n社会主义和谐社会的过程中，更需大力倡导诚实守信的美德。\n第一，诚信是市场经济条件下经济活动的一项基本道德准则。\n第二，诚信是职业道德的一项基本要求和做人的一项基本道德准则。\n第三，诚信即是一个人安身立命、为人处事应当遵守的基本准则，也是一个社会维持正常秩序和有效运行的生态要\n求。\n（2）因为诚信是一个社会维持正常秩序和有效运行的必然要求，就个人而言，诚信是高尚的人格力量，就单位\n和企业而言，诚信是宝贵的无形资产，就社会而言，诚信是正常秩序的基本保证，有国家而言，诚信是良好的国际\n形象，良好的社会信用是经济社会健康发展的前提，是每个企业单位和社会成员立足于社会的必要条件。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2012-37-42",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "新东方原卷扫描，完整材料与问题",
+        "url": "https://kaoyan.xdf.cn/202411/13980233.html",
+        "year": 2012,
+        "locator": "第 37 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      },
+      {
+        "id": "politics-2012-37-74",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "考研帮公开整理参考答案",
+        "url": "https://doc.kmf.com/ky_material/4d/0a/4d0a4074e4af1ddc30e9a45428788d2a.pdf",
+        "year": 2012,
+        "locator": "第 37 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2012-38",
+    "exam": {
+      "subject": "politics",
+      "paper": "2012 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2012,
+      "question_number": 38
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "阅读下列材料\n\n材料1\n\n纽约曼哈顿的时报广场，被称为“世界的十字路口”。在胡锦涛主席2011 年访美前夕，\n\n从1 月17 日起，一抹亮丽的“中国红”在这里明艳绽放——首都中国国家形象片《人物篇》\n\n在时报广场的大屏幕上持续滚动播放，路人纷纷驻足观看。\n\n在这段时长60 秒的宣传片中，不仅有袁隆平、杨利伟、姚明等各领域杰出代表，还有“轮\n\n椅天使”金晶、“抗震小英雄”林浩、“一辈子在献血”的郭明义等感动中国的普通百姓。他\n\n们都面带微笑，神色自信，于静默之间传递着中国的声音。\n\n历史翻回到1904 年5 月的一天，在一家银行的外墙，贴出了时报广场上的第一张广告。100\n\n多年来，这里广告的每一次变幻刷新，都展示着时代的表情。可是在这当中，鲜有中国人的\n\n面孔和身影。百年沧桑，终以微笑定格，来到“世界的十字路口”，中国人自信、平和、友\n\n好。\n\n摘编自人民网（2011 年1 月20 日）\n\n材料2\n\n作为《人物篇》的姐妹篇，一部时长17 分钟的中国国家形象片《角度篇》自2011 年2\n\n月3 日起将陆续在亚洲、欧美等地的多家电视台播出。《角度篇》分为“开放而有自信”、“发\n\n展而能共享”等8 个部分，向世界展现了一个更丰富、多元的中国，其中70%以上的画面\n\n呈现的都是中国普通老百姓的生活。值得一提的是，它没有回避中国目前存在的一些问题，\n\n农民工及其家属的生存现状在片中多次出现。这部国家形象片看似一些“视觉碎片”，但能\n\n够让世人从中读出一个比较真实、鲜活的当代中国。\n\n摘编自新华网（2011 年2 月2 日）\n\n材料3\n\n从2009 年“中国制造世界合作”的广告片，到2011 年的国家形象宣传片《人物篇》和\n\n《角度篇》，如此几种地向西方展示中国国家形象还是第一次。有评论认为，这几步短片展\n\n示了中国人民的勤劳智慧和精神风貌，每个人的笑容都那么阳光，让人油然而生到中国看看\n\n\n\n的愿望；还有人认为，这是“中国国际形象公关”的又一次主动出击，愈趋自信的中国主动\n\n向世界展示自己，中国开始步入“国家公关时代”；也有报道说，中国的宣传片是中国国家\n\n领导人出访之前的“盛大派对”，展示了中国的软实力。\n\n摘编自人民网（2011 年1 月20 日）\n\n（1）分析“中国开始步入‘国家公关时代’”的原因。\n\n（2）国家形象宣传对提升中国软实力有何作用？"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n（1）外国在改革开放以后，中国和世界关系发生了变化需要中国为自己“公关”。中国不仅要作为一个政治和经\n济主体参与国际社会的构建和全球市场的博弈，还要作为一个表达主体，和世界共同协商公共事务。世界也需要\n一个在公共关系上成熟稳健的中国，共同应对全球性问题和挑战。\n让国际社会理性认识中国需要中国开展公关。一直以来，对中国的误解和偏见妨碍了中国国家形象在国际社会的树\n立和国际社会的正确认知。中国光有良好的愿望和好客的行动并不能让国际社会完全了解中国。\n（2）任何一个国家在提升本国政治、经济、军事等硬实力的同时，提升本国文化软实力也是更为特殊和重要的。\n“提高国家文化软实力”，这不仅是我国文化建设的一个战略重点，也是我国建设和谐世界战略思想的重要组成部\n分，更是实现中华民族伟大复兴的重要前提。\n提升软实力最好的办法就是加强关于中国社会进展的新闻报道的准确性、透明度和及时性，让世界更加准确地了\n解中国；其次，要“内知国情，外知世界”，“中国立场，国际表达”。我们要维护中国的利益，把准确的中国实际\n告诉外国人。这也是提高国家软实力的手段之一。\n\n\n\n\n\n\n\n\n\n",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2012-38-42",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "新东方原卷扫描，完整材料与问题",
+        "url": "https://kaoyan.xdf.cn/202411/13980233.html",
+        "year": 2012,
+        "locator": "第 38 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      },
+      {
+        "id": "politics-2012-38-74",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "考研帮公开整理参考答案",
+        "url": "https://doc.kmf.com/ky_material/4d/0a/4d0a4074e4af1ddc30e9a45428788d2a.pdf",
+        "year": 2012,
+        "locator": "第 38 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  }
+]

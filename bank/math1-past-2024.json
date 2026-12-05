@@ -1,0 +1,1462 @@
+[
+  {
+    "schema_version": "1.0",
+    "id": "math1-past-2024-01",
+    "exam": {
+      "subject": "math1",
+      "paper": "2024 年 数学一 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 1
+    },
+    "knowledge_points": [
+      "一、单项选择题"
+    ],
+    "score": 5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/math1/2024/Q01_id687.png",
+          "alt": "2024 数学一 第 1 题"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://github.com/lx-ruc/kaoyanshuxue",
+    "references": [
+      {
+        "id": "math1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://github.com/lx-ruc/kaoyanshuxue",
+        "year": 2024,
+        "locator": "第 1 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "math1-past-2024-02",
+    "exam": {
+      "subject": "math1",
+      "paper": "2024 年 数学一 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 2
+    },
+    "knowledge_points": [
+      "一、单项选择题"
+    ],
+    "score": 5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/math1/2024/Q02_id685.png",
+          "alt": "2024 数学一 第 2 题"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://github.com/lx-ruc/kaoyanshuxue",
+    "references": [
+      {
+        "id": "math1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://github.com/lx-ruc/kaoyanshuxue",
+        "year": 2024,
+        "locator": "第 2 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "math1-past-2024-03",
+    "exam": {
+      "subject": "math1",
+      "paper": "2024 年 数学一 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 3
+    },
+    "knowledge_points": [
+      "一、单项选择题"
+    ],
+    "score": 5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/math1/2024/Q03_id686.png",
+          "alt": "2024 数学一 第 3 题"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://github.com/lx-ruc/kaoyanshuxue",
+    "references": [
+      {
+        "id": "math1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://github.com/lx-ruc/kaoyanshuxue",
+        "year": 2024,
+        "locator": "第 3 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "math1-past-2024-04",
+    "exam": {
+      "subject": "math1",
+      "paper": "2024 年 数学一 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 4
+    },
+    "knowledge_points": [
+      "一、单项选择题"
+    ],
+    "score": 5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/math1/2024/Q04_id681.png",
+          "alt": "2024 数学一 第 4 题"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://github.com/lx-ruc/kaoyanshuxue",
+    "references": [
+      {
+        "id": "math1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://github.com/lx-ruc/kaoyanshuxue",
+        "year": 2024,
+        "locator": "第 4 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "math1-past-2024-05",
+    "exam": {
+      "subject": "math1",
+      "paper": "2024 年 数学一 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 5
+    },
+    "knowledge_points": [
+      "一、单项选择题"
+    ],
+    "score": 5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/math1/2024/Q05_id682.png",
+          "alt": "2024 数学一 第 5 题"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://github.com/lx-ruc/kaoyanshuxue",
+    "references": [
+      {
+        "id": "math1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://github.com/lx-ruc/kaoyanshuxue",
+        "year": 2024,
+        "locator": "第 5 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "math1-past-2024-06",
+    "exam": {
+      "subject": "math1",
+      "paper": "2024 年 数学一 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 6
+    },
+    "knowledge_points": [
+      "一、单项选择题"
+    ],
+    "score": 5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/math1/2024/Q06_id684.png",
+          "alt": "2024 数学一 第 6 题"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://github.com/lx-ruc/kaoyanshuxue",
+    "references": [
+      {
+        "id": "math1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://github.com/lx-ruc/kaoyanshuxue",
+        "year": 2024,
+        "locator": "第 6 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "math1-past-2024-07",
+    "exam": {
+      "subject": "math1",
+      "paper": "2024 年 数学一 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 7
+    },
+    "knowledge_points": [
+      "一、单项选择题"
+    ],
+    "score": 5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/math1/2024/Q07_id683.png",
+          "alt": "2024 数学一 第 7 题"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://github.com/lx-ruc/kaoyanshuxue",
+    "references": [
+      {
+        "id": "math1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://github.com/lx-ruc/kaoyanshuxue",
+        "year": 2024,
+        "locator": "第 7 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "math1-past-2024-08",
+    "exam": {
+      "subject": "math1",
+      "paper": "2024 年 数学一 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 8
+    },
+    "knowledge_points": [
+      "一、单项选择题"
+    ],
+    "score": 5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/math1/2024/Q08_id666.png",
+          "alt": "2024 数学一 第 8 题"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://github.com/lx-ruc/kaoyanshuxue",
+    "references": [
+      {
+        "id": "math1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://github.com/lx-ruc/kaoyanshuxue",
+        "year": 2024,
+        "locator": "第 8 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "math1-past-2024-09",
+    "exam": {
+      "subject": "math1",
+      "paper": "2024 年 数学一 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 9
+    },
+    "knowledge_points": [
+      "一、单项选择题"
+    ],
+    "score": 5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/math1/2024/Q09_id667.png",
+          "alt": "2024 数学一 第 9 题"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://github.com/lx-ruc/kaoyanshuxue",
+    "references": [
+      {
+        "id": "math1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://github.com/lx-ruc/kaoyanshuxue",
+        "year": 2024,
+        "locator": "第 9 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "math1-past-2024-10",
+    "exam": {
+      "subject": "math1",
+      "paper": "2024 年 数学一 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 10
+    },
+    "knowledge_points": [
+      "一、单项选择题"
+    ],
+    "score": 5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/math1/2024/Q10_id675.png",
+          "alt": "2024 数学一 第 10 题"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "按对应试题参考答案核验",
+        "points": 5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://github.com/lx-ruc/kaoyanshuxue",
+    "references": [
+      {
+        "id": "math1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://github.com/lx-ruc/kaoyanshuxue",
+        "year": 2024,
+        "locator": "第 10 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "math1-past-2024-11",
+    "exam": {
+      "subject": "math1",
+      "paper": "2024 年 数学一 真题",
+      "section": "二、填空题",
+      "question_type": "填空题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 11
+    },
+    "knowledge_points": [
+      "二、填空题"
+    ],
+    "score": 5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/math1/2024/Q11_id674.png",
+          "alt": "2024 数学一 第 11 题"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://github.com/lx-ruc/kaoyanshuxue",
+    "references": [
+      {
+        "id": "math1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://github.com/lx-ruc/kaoyanshuxue",
+        "year": 2024,
+        "locator": "第 11 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "math1-past-2024-12",
+    "exam": {
+      "subject": "math1",
+      "paper": "2024 年 数学一 真题",
+      "section": "二、填空题",
+      "question_type": "填空题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 12
+    },
+    "knowledge_points": [
+      "二、填空题"
+    ],
+    "score": 5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/math1/2024/Q12_id672.png",
+          "alt": "2024 数学一 第 12 题"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://github.com/lx-ruc/kaoyanshuxue",
+    "references": [
+      {
+        "id": "math1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://github.com/lx-ruc/kaoyanshuxue",
+        "year": 2024,
+        "locator": "第 12 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "math1-past-2024-13",
+    "exam": {
+      "subject": "math1",
+      "paper": "2024 年 数学一 真题",
+      "section": "二、填空题",
+      "question_type": "填空题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 13
+    },
+    "knowledge_points": [
+      "二、填空题"
+    ],
+    "score": 5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/math1/2024/Q13_id673.png",
+          "alt": "2024 数学一 第 13 题"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://github.com/lx-ruc/kaoyanshuxue",
+    "references": [
+      {
+        "id": "math1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://github.com/lx-ruc/kaoyanshuxue",
+        "year": 2024,
+        "locator": "第 13 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "math1-past-2024-14",
+    "exam": {
+      "subject": "math1",
+      "paper": "2024 年 数学一 真题",
+      "section": "二、填空题",
+      "question_type": "填空题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 14
+    },
+    "knowledge_points": [
+      "二、填空题"
+    ],
+    "score": 5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/math1/2024/Q14_id668.png",
+          "alt": "2024 数学一 第 14 题"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://github.com/lx-ruc/kaoyanshuxue",
+    "references": [
+      {
+        "id": "math1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://github.com/lx-ruc/kaoyanshuxue",
+        "year": 2024,
+        "locator": "第 14 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "math1-past-2024-15",
+    "exam": {
+      "subject": "math1",
+      "paper": "2024 年 数学一 真题",
+      "section": "二、填空题",
+      "question_type": "填空题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 15
+    },
+    "knowledge_points": [
+      "二、填空题"
+    ],
+    "score": 5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/math1/2024/Q15_id669.png",
+          "alt": "2024 数学一 第 15 题"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://github.com/lx-ruc/kaoyanshuxue",
+    "references": [
+      {
+        "id": "math1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://github.com/lx-ruc/kaoyanshuxue",
+        "year": 2024,
+        "locator": "第 15 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "math1-past-2024-16",
+    "exam": {
+      "subject": "math1",
+      "paper": "2024 年 数学一 真题",
+      "section": "二、填空题",
+      "question_type": "填空题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 16
+    },
+    "knowledge_points": [
+      "二、填空题"
+    ],
+    "score": 5,
+    "suggested_minutes": 3,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/math1/2024/Q16_id671.png",
+          "alt": "2024 数学一 第 16 题"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 5,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://github.com/lx-ruc/kaoyanshuxue",
+    "references": [
+      {
+        "id": "math1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://github.com/lx-ruc/kaoyanshuxue",
+        "year": 2024,
+        "locator": "第 16 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "math1-past-2024-17",
+    "exam": {
+      "subject": "math1",
+      "paper": "2024 年 数学一 真题",
+      "section": "三、解答题",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 17
+    },
+    "knowledge_points": [
+      "三、解答题"
+    ],
+    "score": 10,
+    "suggested_minutes": 12,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/math1/2024/Q17_id670.png",
+          "alt": "2024 数学一 第 17 题"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 10,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://github.com/lx-ruc/kaoyanshuxue",
+    "references": [
+      {
+        "id": "math1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://github.com/lx-ruc/kaoyanshuxue",
+        "year": 2024,
+        "locator": "第 17 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "math1-past-2024-18",
+    "exam": {
+      "subject": "math1",
+      "paper": "2024 年 数学一 真题",
+      "section": "三、解答题",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 18
+    },
+    "knowledge_points": [
+      "三、解答题"
+    ],
+    "score": 12,
+    "suggested_minutes": 12,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/math1/2024/Q18_id679.png",
+          "alt": "2024 数学一 第 18 题"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 12,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://github.com/lx-ruc/kaoyanshuxue",
+    "references": [
+      {
+        "id": "math1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://github.com/lx-ruc/kaoyanshuxue",
+        "year": 2024,
+        "locator": "第 18 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "math1-past-2024-19",
+    "exam": {
+      "subject": "math1",
+      "paper": "2024 年 数学一 真题",
+      "section": "三、解答题",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 19
+    },
+    "knowledge_points": [
+      "三、解答题"
+    ],
+    "score": 12,
+    "suggested_minutes": 12,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/math1/2024/Q19_id680.png",
+          "alt": "2024 数学一 第 19 题"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 12,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://github.com/lx-ruc/kaoyanshuxue",
+    "references": [
+      {
+        "id": "math1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://github.com/lx-ruc/kaoyanshuxue",
+        "year": 2024,
+        "locator": "第 19 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "math1-past-2024-20",
+    "exam": {
+      "subject": "math1",
+      "paper": "2024 年 数学一 真题",
+      "section": "三、解答题",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 20
+    },
+    "knowledge_points": [
+      "三、解答题"
+    ],
+    "score": 12,
+    "suggested_minutes": 12,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/math1/2024/Q20_id677.png",
+          "alt": "2024 数学一 第 20 题"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 12,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://github.com/lx-ruc/kaoyanshuxue",
+    "references": [
+      {
+        "id": "math1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://github.com/lx-ruc/kaoyanshuxue",
+        "year": 2024,
+        "locator": "第 20 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "math1-past-2024-21",
+    "exam": {
+      "subject": "math1",
+      "paper": "2024 年 数学一 真题",
+      "section": "三、解答题",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 21
+    },
+    "knowledge_points": [
+      "三、解答题"
+    ],
+    "score": 12,
+    "suggested_minutes": 12,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/math1/2024/Q21_id676.png",
+          "alt": "2024 数学一 第 21 题"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 12,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://github.com/lx-ruc/kaoyanshuxue",
+    "references": [
+      {
+        "id": "math1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://github.com/lx-ruc/kaoyanshuxue",
+        "year": 2024,
+        "locator": "第 21 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "math1-past-2024-22",
+    "exam": {
+      "subject": "math1",
+      "paper": "2024 年 数学一 真题",
+      "section": "三、解答题",
+      "question_type": "解答题",
+      "year_style": "past-paper-community-archive",
+      "year": 2024,
+      "question_number": 22
+    },
+    "knowledge_points": [
+      "三、解答题"
+    ],
+    "score": 12,
+    "suggested_minutes": 12,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/local-paper-images/math1/2024/Q22_id678.png",
+          "alt": "2024 数学一 第 22 题"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "待人工阅卷；参照对应年份原题，不虚构官方步骤分。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "人工核验作答内容与过程，评分依据不足时注明估分",
+        "points": 12,
+        "evidence": "公开整理来源；不是官方内部评分细则"
+      }
+    ],
+    "explanation": "参考来源：https://github.com/lx-ruc/kaoyanshuxue",
+    "references": [
+      {
+        "id": "math1-2024-source",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2024 年真题公开整理来源",
+        "url": "https://github.com/lx-ruc/kaoyanshuxue",
+        "year": 2024,
+        "locator": "第 22 题",
+        "relation": "题面与参考答案来源，可能有校对错误"
+      }
+    ]
+  }
+]

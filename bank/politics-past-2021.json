@@ -1,0 +1,2914 @@
+[
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-01",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 1
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "1844年8月底，马克思和恩格斯在巴黎会面。这次会面使他们发现彼此的基本观点完全一致，于是开始了在科学理论研究和革命活动中的长期合作。马克思和恩格斯首次系统阐述历史唯物主义基本观点的著作是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "《哲学的贫困》"
+            },
+            {
+              "id": "B",
+              "content": "《德意志意识形态》"
+            },
+            {
+              "id": "C",
+              "content": "《神圣家族》"
+            },
+            {
+              "id": "D",
+              "content": "《共产党宣言》"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本题考查的考点是：马克思主义的创立和发展。《德意志意识形态》是马克思主义诞生时期的科学巨著之一，它进一步发展了《神圣家族》和《关于费尔巴哈的提纲》的天才思想，第一次系统地阐述了历史唯物主义的基本观点，完成了自《神圣家族》开始的对青年黑格尔派和费尔巴哈人本主义的批判，同时也标志着马克思和恩格斯完成了对自己从前的哲学信仰的清算，标志着马克思主义哲学已经成熟。因此，正确选项是B。【干扰项辨识】选项A，1847年，马克思撰写并发表了《哲学的贫困》，是第一部公开阐述马克思主义主要观点的重要文献，不符合题意，排除。选项C，1845年2月，马克思、恩格斯第一次合作撰写的《神圣家族》出版，标志着他们在创立马克思主义科学体系方面迈进了一大步，不符合题意，排除。选项D，1848年正式公开出版的《共产党宣言》，第一次全面系统地阐述了科学社会主义理论，是马克思主义诞生的标志，不符合题意，排除。",
+    "references": [
+      {
+        "id": "politics-2021-1-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 1 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-02",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 2
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "习近平强调，“历史是最好的教科书”，“历史的经验值得注意，历史的教训更应引以为戒”，“中国革命历史是最好的营养剂”。人们能够从历史中汲取经验教训，是因为"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "历史总是在循环往复中不断向前发展"
+            },
+            {
+              "id": "B",
+              "content": "历史规律和自然规律存在着惊人的相似性"
+            },
+            {
+              "id": "C",
+              "content": "人类历史发展存在着不以人的意志为转移的规律"
+            },
+            {
+              "id": "D",
+              "content": "人类已经完全掌握了历史发展的内在规律"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查的考点是：历史规律的客观性。唯物史观认为，社会历史的发展也是有规律的，是不以人的意志为转移的。人们能够从历史中汲取经验教训，是因为历史发展的规律性使得人们&ldquo;有迹可循&rdquo;。因此，正确选项是C。【干扰项辨识】选项A，表述错误，历史发展不是&ldquo;循环往复&rdquo;，而是在曲折中前进。因此，排除。选项B，与题意无关。历史规律与自然规律既有相似也有不同。相似之处在于它们都具有客观性，是不以人的意志为转移的。不同之处在于历史规律不是自发发挥作用的，需要人参与。但本题并非讨论两者的异同。因此，排除。选项D，表述错误，人类尚未完全掌握历史发展的内在规律。因此，排除。</p>",
+    "references": [
+      {
+        "id": "politics-2021-2-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 2 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-03",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 3
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "智能生物识别等人工智能新技术快速走进老百姓的生活。然而，在新技术快速发展应用的同时，也因法律法规相对滞后而引发人们对信息安全和隐私保护的担忧。有专家呼吁，在发展新技术时，要划定法律禁区，制定行业规范，构建一个新技术健康发展的法律法规体系。从社会意识和社会存在的关系看，法律法规"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "与新技术发展具有不平衡性"
+            },
+            {
+              "id": "B",
+              "content": "总是阻碍新技术的健康发展"
+            },
+            {
+              "id": "C",
+              "content": "只能落后于新技术发展"
+            },
+            {
+              "id": "D",
+              "content": "归根到底是新技术发展的内在动力"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本题考查的考点是：社会存在与社会意识的关系。社会存在决定社会意识，随着社会存在的发展，社会意识也相应地、或早或迟地发生变化和发展。社会意识依赖于社会存在，又有其相对独立性。其一，社会意识与社会存在发展的不完全同步性和不平衡性。其二，社会意识内部各种形式之间的相互影响及各自具有的历史继承性。其三，社会意识对社会存在的能动的反作用，这是社会意识相对独立性的突出表现。题干中的法律法规就属于社会意识的范畴，其发展与社会存在（技术）的发展具有不平衡性，二者并非完全同步。因此，正确选项是A【干扰项辨识】选项B、C，表述错误，法律法规作为社会意识，对社会存在具有能动反作用，既可以促进社会发展，也可能阻碍社会发展。并不“总是阻碍”，或者“只能落后”。因此，排除。选项D，表述错误。法律法规作为社会意识，能够促进新技术发展，但不是“内在动力”。一般而言，在唯物史观中，“归根到底”和“内在动力”两个词，一般对应的是社会历史的两大矛盾运动，即生产力与生产关系、经济基础与上层建筑的矛盾运动。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2021-3-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 3 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-04",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 4
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "马克思指出，资本主义生产在“发展社会劳动的生产力”的同时，也“不自觉地创造着一种更高级的生产形式的物质条件”。这表明"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "资本越扩张越不利于创造更多的物质财富"
+            },
+            {
+              "id": "B",
+              "content": "资本主义生产方式能够无限制地解放和发展社会生产力"
+            },
+            {
+              "id": "C",
+              "content": "资本越发展越有利于巩固资本主义"
+            },
+            {
+              "id": "D",
+              "content": "资本主义生产是一种历史的过渡性的生产方式"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本题考查的考点是：资本主义的生产方式。资本主义生产方式一方面生产着物质资料与生产力即客观上推动了物质财富的积累与生产力的进步，但另一方面，由于生产资料被少数人占有以内在包含着不可调和的矛盾，也会最终推动资本主义走向灭亡。因为当生产力不断提高时，越需要生产社会化，但在资本主义生产方式条件下，生产资料归私人占有，使得生产社会化无法进行。因此，资本主义生产方式不利于生产力的持续解放和发展，只能最终走向灭亡，从而由更高级的生产方式所取代。而资本主义生产方式也为这个更高级的（即社会主义）生产方式准备了物质条件和社会条件。因此，正确选项是D。【干扰辨识】选项A，表述错误，资本的扩张会促进生产力的发展，因此会创造更多的物质财富。因此，排除。选项B、C，表述错误。资本主义生产方式相较于前资本主义社会，能够解放和发展社会生产力，但随着生产力的不断发展，生产社会化需要生产资料在更大范围内被支配，而不是被少数资本家所占有，因此，随着资本主义的不断发展，资本主义被社会主义取代是必然趋势。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2021-4-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 4 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-05",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 5
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "毛泽东思想作为马克思主义中国化的第一个重大理论成果，是由一系列相互联系的重要理论观点所构成的完整的科学思想体系。这一科学思想体系所围绕的主题是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "中国社会性质和阶级状况"
+            },
+            {
+              "id": "B",
+              "content": "中国革命和建设"
+            },
+            {
+              "id": "C",
+              "content": "中国命运和前途"
+            },
+            {
+              "id": "D",
+              "content": "中国改革和发展"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本题考查的考点是：毛泽东思想的形成背景。中国共产党领导的革命与建设的实践，是毛泽东思想形成的实践基础，毛泽东思想是对中国革命、建设经验的总结。因此，正确选项是B。【干扰项辨识】选项A、C，与题意无关。中国社会性质和阶级状况、中国命运和前途，都是毛泽东思想对中国革命、建设的具体论述。因此，排除。选项D，与题意无关。中国改革和发展是中国特色社会主义理论体系围绕的主题。",
+    "references": [
+      {
+        "id": "politics-2021-5-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 5 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-06",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 6
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "构建新发展格局，是以习近平同志为核心的党中央积极应对国际国内形势变化、与时俱进提升我国经济发展水平、塑造国际经济合作和竞争新优势作出的战略抉择。这一新发展格局是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "以国内大循环为主体、国内国际双循环相互促进"
+            },
+            {
+              "id": "B",
+              "content": "以体制机制创新为主体、利用好国际国内两个市场"
+            },
+            {
+              "id": "C",
+              "content": "以维护产业链供应链稳定为主体，促进国内国际经济复苏"
+            },
+            {
+              "id": "D",
+              "content": "以发展先进制造业为主体、促进产业结构优化升级"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本题考查的考点是：新发展格局的内涵（时政考点）。加快形成以国内大循环为主体、国内国际双循环相互促进的新发展格局，是根据我囯发展阶段、环境、条件变化作出的战略决策，是事关全局的系统性深层次变革。因此，正确选项是A。【干扰项辨识】选项B、C、D，与题意无关，均为促进新发展格局形成的具体措施。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2021-6-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 6 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-07",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 7
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "改革开放以来，我们党总结正反两方面经验，确立了公有制为主体、多种所有制经济共同发展，按劳分配为主体、多种分配方式并存，社会主义市场经济体制等社会主义基本经济制度。在这一基本经济制度中，坚持公有制的主体地位，是因为"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "生产资料所有制决定社会的基本性质和发展方向"
+            },
+            {
+              "id": "B",
+              "content": "公有制是我国经济社会发展的重要基础"
+            },
+            {
+              "id": "C",
+              "content": "公有制经济是社会主义市场经济的重要组成部分"
+            },
+            {
+              "id": "D",
+              "content": "由生产资料所有制决定的分配方式能使一切社会成员实现全面发展"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本题考查的考点是：社会主义初级阶段基本经济制度。生产资料所有制在生产关系中起着决定性作用，是经济制度的基础，不同社会的生产资料所有制形式不同，同一社会可以有不同形式的生产资料所有制，其中，占支配地位的生产资料所有制决定着一个社会的基本性质和发展方向。因此，正确选项是A【干扰项辨识】选项B，与题意无关。公有制是我国社会发展的重要基础，但不是公有制占主体地位的原因。因此，排除。选项C，与题意无关。公有制经济和非公有制经济都是社会主义市场经济的重要组成部分，但这不是公有制占主体地位的原因。因此，排除。选顼D，表述错误。只有社会主义性质的生产资料所有制决定的分配方式才能使一切社会成员实现全面发展，资本主义的生产资料所有制是不可能实现社会成员全面发展的。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2021-7-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 7 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-08",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 8
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "创新是引领发展的第一动力，必须把创新摆在我国现代化建设全局的核心地位。2020年9月11日，习近平在《在科学家座谈会上的讲话》中指出，我国经济社会发展和民生改善比过去任何时候都更加需要增强创新这个第一动力，努力实现更多“从0到1”的突破。实现这一突破需要摆在更加突出位置的是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "强化企业创新主体地位"
+            },
+            {
+              "id": "B",
+              "content": "加快推进引进消化吸收再创新"
+            },
+            {
+              "id": "C",
+              "content": "提升原始创新能力"
+            },
+            {
+              "id": "D",
+              "content": "改善科技创新生态"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查的考点是：创新发展理念。在2020年科学家座谈会上，习近平主席在讲话中提道：现在，我国经济社会发展和民生改善比过去任何时候都更加需要科学技术解决方案，都更加需要增强创新这个第一动力。同时，在激烈的国际竞争面前，在单边主义、保护主义上升的大背景下，我们必须走出适合国情的创新路子，特別别是要把原始创新能力提升摆在更加突出的位置，努力实现更多&lsquo;从0到1&rsquo;的突破。&rdquo;因此，正确选项是C。【干扰项辨识】选项A、B、D，与题意无关，选项内容是创新在各个领域的措施。因此，排除。</p>",
+    "references": [
+      {
+        "id": "politics-2021-8-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 8 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-09",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 9
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "洋务运动时期，洋务派兴办了一些民用企业，这些企业除少数采取官办或官商合办的方一式外，多数都采取官督商办的方式。这些官督商办的民用企业基本上是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "资本主义性质的企业"
+            },
+            {
+              "id": "B",
+              "content": "半封建性质的企业"
+            },
+            {
+              "id": "C",
+              "content": "封建主义性质的企业"
+            },
+            {
+              "id": "D",
+              "content": "行会性质的企业"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本題考查的考点是：洋务运动的内容。洋务运动在兴办近代企业中，除了前期兴办的军用工业以外，后期还兴办了民用企业。官督商办，意味着是由清政府洋务派官僚委派商人招徕民间資金，雇佣工人使用机器或机械动力进行生产，虽然受官僚控制，但基本上是资本主义性质的企业。因此正确选项是A。【干扰项辨识】选项B、C、D，与题意无关。民用企业并不具有封建性质和行会性质。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2021-9-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 9 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-10",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 10
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "中国人民抗日战争是近代以来中国人民反抗外敌入侵持续时间最长、规模最大、牺牲最多的民族解放斗争，也是第一次取得完全胜利的民族解放斗争。中国人民抗日战争胜利的关键是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "民族意识的觉醒与全民族抗战"
+            },
+            {
+              "id": "B",
+              "content": "反侵略战争的正义性与进步性"
+            },
+            {
+              "id": "C",
+              "content": "世界反法西斯力量的同情和支持"
+            },
+            {
+              "id": "D",
+              "content": "中国共产党的中流砥柱作用"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本题考查的考点是：抗日战争胜利的原因。抗日战争胜利的原因：以爱国主义为核心的民族精神是决定因素，中国共产党的中流砥柱作用是关键，全民族抗战是重要法宝，同时拥有世界所有爱好和平和正义的国家和人民、国际组织以及各种反法西斯力量的同情和支持。因此，正确选项是D。【干扰项辨识】选项A，与题意无关。全民族抗战是抗日战争胜利的重要法宝。因此，排除。选项B、C，与题意无关。B、C均是中国在抗日战争中胜利的原因，但并不是胜利的关键。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2021-10-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 10 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-11",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 11
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "人民政协是中国共产党把马克思列宁主义统一战线理论、政党理论、民主政治理论同中国实际相结合的伟大成果，是中国共产党领导各民主党派、无党派人士、人民团体和各族各界人士在政治制度上进行的伟大创造。1949年9月21日，中国人民政治协商会议第一届全体会议在北平开幕。人民政协的召开，标志着中国"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "民族区域自治制度的确立"
+            },
+            {
+              "id": "B",
+              "content": "工农兵代表大会制度的确立"
+            },
+            {
+              "id": "C",
+              "content": "人民代表会议制度的确立"
+            },
+            {
+              "id": "D",
+              "content": "新型政党制度的确立"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本题考查的考点是：人民政协的创立。1949年9月21日的中国人民政治协商会议第一届全体会议在北平开幕，会议通过了《中国人民政治协商会议共同纲领》，指出中华人民共和国的性质是以工人阶级为领导的、工农联盟为基础的、团结各民主阶级和少数民族的人民民主专政国家，并为新中国的政权机关、军事制度、经济政策、文教政策、民族政策和外交政策制定了总原则。因此，人民政协的召开，标志着中国新型政党制度的确立。因此，正确选项是D。【干扰项辨识】选项A，与题意无关。民族区域自治制度是在1949年《中国人民政治协商会议共同纲领》中明确规定的。因此，排除。选项B，与题意无关。工农兵代表大会制度是第二次国内革命战争时期苏维埃政权的政治制度。因此，排除。选项C，与题意无关。人民代表大会制度是在1949年《中国人民政治协商会议共同纲领》中明确规定的。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2021-11-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 11 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-12",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 12
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "邓小平在谈到我国对资本主义工商业进行社会主义改造时说：“我国资本主义工商业社会主义改造的胜利完成，是我国和世界社会主义历史上最光辉的胜利之一。这个胜利的取得，是由于中国共产党领导全体工人阶级执行了毛泽东同志根据我国情况制定的马克思主义政策，同时，资本家阶级中的进步分子和大多数人在接受改造方面也起了有益的配合作用。”我国对资本主义工商业的社会主义改造执行的是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "互助合作的政策"
+            },
+            {
+              "id": "B",
+              "content": "调整巩固的政策"
+            },
+            {
+              "id": "C",
+              "content": "和平赎买的政策"
+            },
+            {
+              "id": "D",
+              "content": "剥夺没收的政策"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本题考查的考点是：社会主义工商业改造。社会主义改造时期，资本主义工商业的改造方式是和平赎买。所谓赎买，就是囯家有偿地将私营企业变为国营企业，将资本主义私有制变为社会主义公有制。因此，正确选项是C。【干扰项辨识】选项A，与题意无关。农业、手工业的改造采取的是互助合作的政策。因此，排除。选项B，与題意无关。中共八届九中全会的经济政策是调整、巩固、充实、提高。因此，排除。选项D，与题意无关。我囯对官僚资本采取的是剥夺没收的政策。因此，排除",
+    "references": [
+      {
+        "id": "politics-2021-12-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 12 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-13",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 13
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "人是社会的人，每一个人都存在和活动于具体的、基于特定历史的现实社会当中。个人与社会是对立统一的关系，两者相互依存、相互制约、相互促进。个人与社会的关系最根本的是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "个人理想与社会理想的关系"
+            },
+            {
+              "id": "B",
+              "content": "个人利益与社会利益的关系"
+            },
+            {
+              "id": "C",
+              "content": "个人价值与社会价值的关系"
+            },
+            {
+              "id": "D",
+              "content": "个人存在与社会存在的关系"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本题考查的考点是：个人利益与集体利益的关系。个人与社会的关系，归根到底是个人利益与社会整体利益的关系。个人与社会都有生存和发展的需要，个人生存和发展的需要体现在社会关系中就是个人利益，社会生存和发展的需要体现在社会关系中就是社会整体利益。因此，正确选项是B。【干扰项辨识】选项A、C、D，与题意无关。个人理想与社会理想、个人价值与社会价值、个人存在与社会存在都不是个人与社会最根本的关系。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2021-13-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 13 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-14",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 14
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "中国特色社会主义进入新时代。为了大力弘扬爱国主义精神，中共中央、国务院印发了《新时代爱国主义教育实施纲要》，明确规定新时代爱国主义教育的着力点是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "坚持维护祖国统一和民族团结"
+            },
+            {
+              "id": "B",
+              "content": "坚持依法治国和以德治国相结合"
+            },
+            {
+              "id": "C",
+              "content": "坚持实现中华民族伟大复兴的中国梦"
+            },
+            {
+              "id": "D",
+              "content": "坚持立足中国又面向世界"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本題考查的考点是：新时代爱国主义的基本要求。2019年11月12日，中共中央、国务院印发了《新时代爱国主义教育实施纲要》，明确规定新时代爱囯主义教育的着力点是坚持维护祖国统一和民族团结。因此，正确选项是A。【干扰项辨识】选顼B，与题意无关。《新时代爱国主义教育实施纲要》总体要求不包括坚持依法治国和以德治国相结合。因此，排除。选项C，与題意无关。实现中华民族伟大复兴的中国梦，是当代中国爱国主义的鲜明主题。因此，排除。选项D，与题意无关。坚持立足中国又面向世界是《新时代爱国主义教育实施纲要》总体要求之一。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2021-14-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 14 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-15",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 15
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "2020年7月31日，中共中央总书记、国家主席、中央军委主席习近平出席北斗三号全球卫星导航系统建成暨开通仪式，宣布北斗三号全球卫星导航系统正式开通。北斗三号全球卫星导航系统建成并开通服务，标志着"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "世界所有国家都已使用我国北斗导航系统"
+            },
+            {
+              "id": "B",
+              "content": "我国成为世界上第三个独立拥有全球卫星导航系统的国家"
+            },
+            {
+              "id": "C",
+              "content": "我国卫星导航系统实现了零的突破"
+            },
+            {
+              "id": "D",
+              "content": "我国全球卫星导航系统建设实现了第二步目标"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>时政热点。2020年7月31日，北斗三号全球卫星导航系统正式开通，标志着工程&ldquo;三步走&rdquo;发展战略取得决战决胜，我国成为世界上第三个独立拥有全球卫星导航系统的国家。故B正确，【干扰项辨识】ACD与题干无关，错误。</p>",
+    "references": [
+      {
+        "id": "politics-2021-15-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 15 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-16",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "一、单项选择题",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 16
+    },
+    "knowledge_points": [
+      "单项选择题"
+    ],
+    "score": 1,
+    "suggested_minutes": 1.5,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "2020年中国国际服务贸易交易会（服贸会）于9月4日至9日在北京成功举办。作为新冠疫情发生以来我国在线下举办的第一场重大国际经贸活动，本届服贸会受到全球瞩目，具有非同寻常的重大意义，也为世界经济注入了中国动力。本届服贸会的主题是"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "齐心协力 携手前行"
+            },
+            {
+              "id": "B",
+              "content": "全球服务 互惠共享"
+            },
+            {
+              "id": "C",
+              "content": "文化融合 创新发展"
+            },
+            {
+              "id": "D",
+              "content": "开放包容 团结合作"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 1,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "时政热点。2020年中国国际服务贸易交易会(简称服贸会)于9月4日在北京举办，主题为“全球服务，互惠共享”。B正确【干扰项辨识】ACD与题干无关。多选",
+    "references": [
+      {
+        "id": "politics-2021-16-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 16 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-17",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 17
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "最近，科学家利用宇宙三维地图发现了迄今为止最大的宇宙结构之一—包含了数十万个星系、长达14亿光年的“南极墙”。类似于“南极墙”的宇宙大尺度结构，是宇宙中一些密度较高的区域。中国科学家表示，由于万有引力，密度较高的区域会产生较强的引力，将周围物质吸引过来，逐渐形成了星系以及更大尺度的结构。现代宇宙学表明，宇宙是由暗物质、暗能量主导的但暗物质究竟是什么，目前不得而知，在“南极墙等宇宙大尺度结构中，很可能藏匿着大量的暗物质，这是研究宇宙演化历史的重要探针。“南极墙”的发现表明"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "未知世界与已知世界都是客观存在的"
+            },
+            {
+              "id": "B",
+              "content": "整个物质世界的时间和空间是有限的"
+            },
+            {
+              "id": "C",
+              "content": "世界的本原是暗物质暗能量"
+            },
+            {
+              "id": "D",
+              "content": "世界上只有尚未认识之物，没有不可认识之物"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "AD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本题考查的考点是：马克思主义物质观、可知论与不可知论。世界的统一性在于它的物质性，物质是客观的，无论是未知世界还是已知世界都是客观存在的。因此，A选项正确。马克思主义的可知论认为，世界是可以被认识的，世界上只有尚未认识之物，没有不可认识之物。因此，D选项正确。因此，正确选项是AD。【干扰项辨识】选项B，表述错误。时间和空间是有限性和无限性的统一。因此，排除。选项C，表述错误。马克思主义认为世界的本原是物质。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2021-17-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 17 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-18",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 18
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "人的身体是抗击病毒的“机器”。当病原体进入人体，人会发烧，升高的体温刺激免疫系统打败病毒。在理想的情况下，热量创造了一个环境，让病原体难以生存。科学家研究发现，随着自然界的温度不断升高，病原体生存的环境也在整体升温，在这种情况下，它们更加能够适应人体发烧的体温。一旦病原体适应更高的温度，人的免疫系统就无法发挥作用。人的免疫系统与自然环境之间的关系表明"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "人类只能适应自然环境变化而不能改变自然环境"
+            },
+            {
+              "id": "B",
+              "content": "自然环境对人类发展具有决定性作用"
+            },
+            {
+              "id": "C",
+              "content": "自然环境是人类生存和发展的重要前提"
+            },
+            {
+              "id": "D",
+              "content": "人类在受自然环境制约的同时也改变自然环境"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "CD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本题考查的考点是：人与自然的关系。自然界是人类生存和发展的重要前提，人类也是自然界的一部分，人们从自然界获取直接的生活资料，又把自然界作为自己生命活动的对象和工具。因此，C选项正确。人类为了更好地生存和发展，又必须不断改变自然环境，通过认识自然界的规律，从自然界中获取更多的物质生活资料。人类在受自然规律制约的时候，自然环境也被人类改变着。因此，D选项正确。因此，正确选项是CD。【干扰项辨识】选项A，表述错误。人们可以发挥主观能动性，通过实践改变自然环境。因此，排除。选项B，表述错误。物质资料生产方式对人类的生存和发展具有决定性作用。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2021-18-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 18 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-19",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 19
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "商品经济是一定社会历史条件的产物。商品经济得以产生的社会历史条件有"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "生产资料和劳动产品属于不同的所有者"
+            },
+            {
+              "id": "B",
+              "content": "社会分工的出现及其存在"
+            },
+            {
+              "id": "C",
+              "content": "商品具有了使用价值与价值两个因素"
+            },
+            {
+              "id": "D",
+              "content": "交换过程中形成了充当一般等价物的商品"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "AB",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本题考查的考点是：商品经济产生的历史条件。商品经济是以交换为目的而进行生产的经济形式。商品经济得以产生的社会历史条件有两个：一是存在社会分工，二是生产资料和劳动产品属于不同的所有者。因此，正确选项是AB【干扰项辨识】选项C，与题意无关。使用价值和价值是商品的二因素。因此，排除。选项D，与题意无关。货币是交换过程中形成的充当一般等价物的商品。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2021-19-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 19 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-20",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 20
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "某服装厂为了实现更高的盈利，将原本依靠人工进行生产的流水线改造成了完全依靠机器进行生产的流水线。与此同时，由于受经济危机的影响，该服装厂从市场上采购的布料等生产原料价格也出现了大幅度的下降。在这种情况下，该服装厂资本构成会发生变化的是"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "资本有机构成"
+            },
+            {
+              "id": "B",
+              "content": "资本积累构成"
+            },
+            {
+              "id": "C",
+              "content": "资本技术构成"
+            },
+            {
+              "id": "D",
+              "content": "资本价值构成"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ACD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本题考查的考点是：资本有机构成。该工厂为了实现盈利，用机器代替人工进行生产，资本技术构成发生了变化。由于经济危机的影响，原材料的价格下降，资本价值构成发生了变化。资本有机构成是由资本技术构成决定并反映技术构成变化的资本价值构成，资本技术构成变化了，资本有机构成随之变化。因此，正确选项是ACD。【干扰项辨识】选项B，表述错误。没有资本积累构成这一说法。因此，排除",
+    "references": [
+      {
+        "id": "politics-2021-20-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 20 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-21",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 21
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "1871年爆发的巴黎公社革命，是无产阶级夺取政权的第一次伟大尝试。马克思、恩格斯深刻总结了巴黎公社的经验，高度评价了巴黎公社的意义。马克思、恩格斯总结的巴黎一公社的经验主要有"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "无产阶级政权是为人民服务的机关"
+            },
+            {
+              "id": "B",
+              "content": "必须打碎旧的国家机器，建立无产阶级的新型国家"
+            },
+            {
+              "id": "C",
+              "content": "无产阶级革命取得成功并保持胜利果实的首要条件是要有革命的武装"
+            },
+            {
+              "id": "D",
+              "content": "必须建立无产阶级政党，发挥党的政治领导作用"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本题考查的考点是：巴黎公社的基本经验。马克思、恩格斯高度评价巴黎公社革命的意义，总结其经验包括无产阶级革命取得成功并保持胜利果实的首要条件是要有革命的武装；必须打碎旧的国家机器，建立无产阶级的新型国家；无产阶级政权是为人民服务的机关；必须建立无产阶级政党，发挥党的政治领导作用。因此，正确选项是ABCD。",
+    "references": [
+      {
+        "id": "politics-2021-21-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 21 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-22",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 22
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "社会主义基本制度确立以后，如何在中国这样一个经济文化比较落后的东方大国建设和巩固社会主义，是党面临的一项崭新课题。为找到一条适合中国国情的社会主义建设道路，党带领人民进行了艰难曲折的初步探索。这一初步探索的意义主要体现在"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "实现了马克思主义中国化的第二次飞跃"
+            },
+            {
+              "id": "B",
+              "content": "丰富了科学社会主义的理论和实践"
+            },
+            {
+              "id": "C",
+              "content": "巩固和发展了我国的社会主义制度"
+            },
+            {
+              "id": "D",
+              "content": "为开创中国特色社会主义提供了宝贵经验、理论准备和物质基础"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "BCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本题考查的考点是：社会主义建设初步探索的意义。社会主义初步探索的意义主要表现在巩固和发展了我国的社会主义制度；为开创中国特色社会主义提供了宝贵经验、理论准备和物质基础；丰富了科学社会主义的理论和实践。因此，正确选项是BCD。【干扰项辨识】选项A，表述错误。中国特色社会主义理论体系是马克思主义中国化笫二次飞跃的理论成果。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2021-22-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 22 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-23",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 23
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "培育壮大发展新动能是促进经济增长、推动结构调整、实现高质量发展的重要支撑。2019年我国新产业、新业态、新商业模式经济增加值超过16万亿元，占GDP比重为16.3%；数字经济增加值规模达358万亿元，占GDP比重达36.2%。我国经济发展新动能的持续壮大表明"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "创新驱动引领作用进一步增强"
+            },
+            {
+              "id": "B",
+              "content": "供给侧结构性改革取得了显著成效"
+            },
+            {
+              "id": "C",
+              "content": "数字经济已成为我国经济高质量发展的新引擎"
+            },
+            {
+              "id": "D",
+              "content": "现代化经济体系已经形成"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本题考查的考点是：创新驱动发展战略、现代化经济体系。我国经济发展新动能持续壮大表明我国的新产业、新业态、新商业模式加快成长，经济活力进一步增强，有力推动经济迈向高质量发展，创新驱动引领作用进一步増强，供给侧结构性改革取得了显著成效，经济活力得到有效释放。其中，数字经济増加值规模达35.8万亿元，占GDP比重达36.2%。数字经济所带来的经济増长成为推动经济发展的重要新动能。因此，正确选项是ABC。\n【干扰项辨识】选项D，表述错误。现代化经济体系正在发展之中，并没有形成。因此，排除。\n",
+    "references": [
+      {
+        "id": "politics-2021-23-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 23 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-24",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 24
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "“十三五”时期，我国大气污染治理取得明显成效。来自生态环境部的数据显示，与2015年相比，2019年细颗粒物（PM25）未达标地级及以上城市年均浓度下降23.1%，全国337个地级及以上城市年均优良天数比例达到82%。2020年1月至8月，这一比例达到86.7%，PM25浓度为31微克/立方米，同比下降11.4%，蓝天白云的好天气正在成为常态。我国大气污染治理取得明显成效，主要得益于"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "坚持全民共治、源头防治"
+            },
+            {
+              "id": "B",
+              "content": "把突出环境问题作为生态文明建设的着力点"
+            },
+            {
+              "id": "C",
+              "content": "构建生态廊道和生物多样性保护网络"
+            },
+            {
+              "id": "D",
+              "content": "不断完善生态环境保护制度和强化环保督察"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本题考查的考点是：生态文明建设的措施（时政）。党的十八大以来，推进生态文明建设的个鲜明特色就是注重发挥制度管根本、管长远的作用。相继出台《关于加快推进生态文明建设的意见》《生态文眀体制改革总体方案》等宏观层面改革方案，建立生态文明建设目标评价考核、生态环境损害责任追究等中观层面制度设计，把突岀环境问题作为生态文明建设的着力点，坚持全民共治、源头防治，不断完善生态环境保护制度和强化环保督察制度。因此，正确选项是ABD。【干扰项辨识】选项C，与题意无关。生物多样性是人类赖以生存的条件，是经济社会持续稳定发展的基础，是生态安全和粮食安全的保障，并非大气污染治理的措施或前提。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2021-24-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 24 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-25",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 25
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "就业，一头牵着千万家庭，一头连着经济大势，是最大的民生工程，是社会稳定的重要保障。近五年，我国城镇新增就业累计超过6000万人。目前全国依托互联网平台就业约7800万人。在力促“好就业”“稳就业”的基础上，我国还不断在“就好业”方面下功夫，推动实现更高质量就业。我国提高就业质量的主要举措是"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "构建和谐劳动关系"
+            },
+            {
+              "id": "B",
+              "content": "提供全方位公共就业服务"
+            },
+            {
+              "id": "C",
+              "content": "开展大规模职业技能培训"
+            },
+            {
+              "id": "D",
+              "content": "使失业率保持在合理区间"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本题考查的考点是：就业与社会建设（时政）。就业质量不高已成为就业领域的主要矛盾之一，同时给经济社会发展带来诸多问题。解决其问题的措施包括：构建和谐劳动关系，加大公共财政对促进就业的支持，完善财税金融扶持政策。开展大规模职业技能培训，让更多的劳动者享有充分的就业机会、公平的就业环境、良好的就业能力、合法权益得到有效保护。提供全方位公共就业服务，注重就业规模的持续扩大、注重就业质量的不断提升，增强就业的稳定性，让就业优先政策真正得到落实。因此，正确选项是ABC。【干扰项辨识】选项D，不合题意。失业率保持在合理区间并不能够提高就业质量，不能成为举措。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2021-25-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 25 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-26",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 26
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "党的十八大以来，习近平总书记多次强调，要“促进各民族像石榴籽一样紧紧抱在一起”，这句话还被郑重写入党的十九大报告。“促进各民族像石榴籽一样紧紧抱在一起”旨在"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "巩固和发展平等团结互助和谐的社会主义民族关系"
+            },
+            {
+              "id": "B",
+              "content": "建设各民族共有精神家园"
+            },
+            {
+              "id": "C",
+              "content": "铸牢中华民族共同体意识"
+            },
+            {
+              "id": "D",
+              "content": "使各民族在中华民族大家庭中手足相亲、守望相助"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本题考查的考点是：民族统一战线。“促进各民族像石榴籽一样紧紧抱在一起”的提出目的是为了巩固和发展平等团结互助和谐的社会主义民族关系，建设各民族共有精神家园从而凝聚社会主义意识形态，铸牢中华民族共同体意识从而团结一致，使各民族在中华民族大家庭中手足相亲、守望相助。因此，正确选项是ABCD。",
+    "references": [
+      {
+        "id": "politics-2021-26-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 26 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-27",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 27
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "1840年，英国发动了鸦片战争，中国历史的发展从此发生重大转折。鸦片战争成为中国近代史的起点，这是因为，随着西方列强的入侵"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "中国人民逐渐开始了反帝反封建的资产阶级民主革命"
+            },
+            {
+              "id": "B",
+              "content": "中国开始落后于西方资本主义国家"
+            },
+            {
+              "id": "C",
+              "content": "中国的封建社会逐步变成了半殖民地半封建社会"
+            },
+            {
+              "id": "D",
+              "content": "无产阶级与资产阶级的矛盾上升为占支配地位的主要矛盾"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "AC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查的考点是：鸦片战争与民族意识觉醒。1840年鸦片战争爆发后，我国开始沦为半殖民地半封建社会，随着民族意识的觉醒，中国人民逐渐开始了反帝反封建的资产阶级民主革命。因此，正确选项是AC。【干扰项辨识】选项B，表述错误。从现代化的进程而言，中国落后于西方资本主义国家并不是鸦片战争后开始的，鸦片战争前夕已远远落后于西方。因此，排除。选项D，表述错误。新中国成立后，无产阶级与资产阶级的矛盾才上升为占支配地位的主要矛盾。在近代，中国社会的主要矛盾是帝国主义同中华民族的矛盾、封建主义同人民大众的矛盾。因此，排除。</p>",
+    "references": [
+      {
+        "id": "politics-2021-27-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 27 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-28",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 28
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "五四运动以后，社会主义思潮在中国蓬勃兴起，马克思主义开始在知识界得到传播。中国早期信仰马克思主义的人物，就类型而言，主要包括"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "原中国同盟会会员、辛亥革命时期的活动家"
+            },
+            {
+              "id": "B",
+              "content": "五四运动的左翼骨干"
+            },
+            {
+              "id": "C",
+              "content": "五四以前的新文化运动的精神领袖"
+            },
+            {
+              "id": "D",
+              "content": "工人群众中的活跃分子"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "<p>本题考查的考点是：早期马克思主义的传播。早期信仰马克思主义的人物包括原中国同盟会会员、辛亥革命时期的活动家，如董必武。五四运动的左翼骨干，如毛泽东。五四以前的新文化运动的精神领袖，如李大钊。因此，正确选项是ABC。〖干扰项辨识】选项D，与题意无关。工人群众中的活跃分子不属于早期信仰马克思主义的人物。因此，排除。</p>",
+    "references": [
+      {
+        "id": "politics-2021-28-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 28 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-29",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 29
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "中国从开始全面建设社会主义到1976年，尽管经历过严重的曲折，但从总体上说，社会主义建设取得的成就是巨大的。这主要表现在"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "国际地位的提高与国际环境的改善"
+            },
+            {
+              "id": "B",
+              "content": "人民生活水平的提高与文化、教育、医疗、科技事业的发展"
+            },
+            {
+              "id": "C",
+              "content": "独立的、比较完整的工业体系和国民经济体系的建立"
+            },
+            {
+              "id": "D",
+              "content": "探索中形成的建设社会主义的若干重要原则"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本题考查的考点是：社会主义初步探索的成就。我国自1956年确立社会主义制度以来，在各个方面都取得了突出成就。人民生活水平的提高与文化、教育、医疗、科技事业的发屐；独立的、比较完整的工业体系和国民经济体系的建立；国际地位的提高与国际环境的改善；探索中形成的建设社会主义的若干重要原则。因此，正确选项是ABCD。",
+    "references": [
+      {
+        "id": "politics-2021-29-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 29 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-30",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 30
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "2020年颁布的《中华人民共和国民法典》是新中国第一部以法典命名的法律。这部法典共7编1260条，包括总则、物权、合同、人格权、婚姻家庭、继承、侵权责任以及附则，被称为“社会生活的百科全书”。它系统地整合了新中国成立70多年来司法实践中形成的民事法律规范，汲取和借鉴了中外优秀法治文明建设的有益成果，是一部具有鲜明中国特色、实践特色、时代特色的民法典，开创了我国法典编纂立法的先河。编纂民法典的重大意义是"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "坚持和完善社会主义基本经济制度、推动经济高质量发展的客观要求"
+            },
+            {
+              "id": "B",
+              "content": "推进全面依法治国、推进国家治理体系和治理能力现代化的重大举措"
+            },
+            {
+              "id": "C",
+              "content": "坚持和完善中国特色社会主义制度的现实需要"
+            },
+            {
+              "id": "D",
+              "content": "增进人民福祉、维护最广大人民根本利益的必然要求"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本题考查的考点是：民法典颁行的重大意义。民法典在中国特色社会主义法律体系中具有重要地位，是一部固根本、稳预期、利长远的基础性法律。它是增进人民福祉、维护最广大人民根本利益的必然要求，民法典调整的民事主体之间的关系，是社会生活和经济生活中最普通、最常见的社会关系和经济关系。它是坚持和完善社会主义基本经济制度、推动经济高质量发展的客观要求，是推进全面依法治国、推进国家治理体系和治理能力现代化的重大举措，是坚持和完善中国特色社会主义制度的现实需要，是提高我们党治国理政水平的必然要求。因此，正确选项是ABCD。",
+    "references": [
+      {
+        "id": "politics-2021-30-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 30 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-31",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 31
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "法律权威是指法律在社会生活中的作用力、影响力和公信力，是法律应有的尊严和生命。法律是否具有权威取决于"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "法律在实践中的实施程度"
+            },
+            {
+              "id": "B",
+              "content": "法律本身的科学程度"
+            },
+            {
+              "id": "C",
+              "content": "法律在国家和社会治理体系中的地位和作用"
+            },
+            {
+              "id": "D",
+              "content": "法律被国际社会认可和尊崇的程度"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABC",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "本题考查的考点是：法律权威的内涵。法律权威是指法律作为社会行为规范在社会中具有崇高地位和庄严力量，守法者得到保护，违法者受到制裁。法律是否具有权威取决于法律在国家和社会治理体系中的地位和作用、法律本身的科学程度、法律在实践中的实施程度、法律被社会成员尊崇或信仰的程度。因此，正确选项是ABC【干扰项辨识】选项D，表述错误。法律是否具有权威与被国际社会认可程度无关，需要的是社会成员的认可。因此，排除。",
+    "references": [
+      {
+        "id": "politics-2021-31-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 31 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-32",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 32
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "2020年6月30日，十三届全国人大常委会第二十次会议表决通过的《中华人民共和国香港特别行政区维护国家安全法》，是新形势下坚持和完善“一国两制”制度体系的标志性法律。其重大作用在于"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "有效应对各种反中乱港势力"
+            },
+            {
+              "id": "B",
+              "content": "确保国家主权在香港受到严格保护"
+            },
+            {
+              "id": "C",
+              "content": "弥补香港国安方面的立法缺失"
+            },
+            {
+              "id": "D",
+              "content": "保障香港长治久安和长期繁荣稳定"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABCD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "时政热点。十三届全国人大常委会第二十次会议表决通过的《中华人民共和国香港特别行政区维护国家安全法》，是新形势下坚持和完善“一国两制”制度体系的标志性法律，它能够有效应对各种反中乱港势力，确保国家主权在香港受到严格保护。它的设立弥补了香港国安方面的立法缺失，有利于香港社会止暴制乱，从而有效保障香港长治久安和长期繁荣稳定。ABCD正确。",
+    "references": [
+      {
+        "id": "politics-2021-32-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 32 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-33",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "二、多项选择题",
+      "question_type": "多项选择题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 33
+    },
+    "knowledge_points": [
+      "多项选择题"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "2020年11月15日，东盟10国与中国、日本、韩国、澳大利亚和新西兰正式签署《区域全面经济伙伴关系协定》（RCEP），全球最大自贸区诞生。其重要意义主要体现在"
+        },
+        {
+          "type": "choice",
+          "selection": "multiple",
+          "options": [
+            {
+              "id": "A",
+              "content": "将为区域乃至全球经济复苏注入新动能"
+            },
+            {
+              "id": "B",
+              "content": "开启了区域经济一体化新篇章"
+            },
+            {
+              "id": "C",
+              "content": "全球贸易投资自由化、便利化取得压倒性优势"
+            },
+            {
+              "id": "D",
+              "content": "将更好地发挥中国作为亚太地区价值链中心节点的作用"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "multiple_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "ABD",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选项与对应题面参考答案完全一致；多选、少选或错选不得分",
+        "points": 2,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "时政热点。2020年11月15日，签署《区域全面经济伙伴关系稳定》(RECP)，全球最大贸易区诞生，意义是开启了区域经济一体化新篇章，将为区域乃至全球经济复苏注入新动能，更好的发挥中国作为亚太地区价值链中心节点的作用。ABD正确。【干扰项辨识】最大贸易区的诞生不能为全球贸易投资自由化、便利化取得压倒性优势，C说法过于绝对，错误。",
+    "references": [
+      {
+        "id": "politics-2021-33-30",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "对应年度真题题面与选择题解析",
+        "url": "https://github.com/mrwoov/kyzz",
+        "year": 2021,
+        "locator": "第 33 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-34",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 34
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "结合材料回答问题：\n\n当今世界正经历百年未有之大变局，不稳定性不确定性明显增强。当前和今后一个时期，我国发展仍然处于重要战略机遇期，但机遇和挑战都有新的发展变化。面对严峻复杂的形势，我国要赢得优势、赢得主动、赢得未来，就必须准确识变、科学应变、主动求变，善于从眼前的危机、眼前的困难中捕捉和创造机遇\n\n我国已进入高质量发展阶段，发展具有多方面优势和条件，同时发展不平衡不充分问题仍然突出，重点领域关键环节改革任务仍然艰巨，创新能力不适应高质量发展要求，农业基础还不稳固，城乡区域发展和收入分配差距较大，生态环保任重道远，民生保障存在短板，社会治理还有弱项。\n\n“智者虑事，虽处利地，必思所以害;虽处害地，必思所以利”。习近平总书记指出：“从哲学意义上讲，‘难’，是任何领域前进道路上永恒的命题。”...同时也催生出一些新型经济业态，如“指尖交易”“云端销售”“宅经济”等，给我国加快科技发展、推动产业优化升级带来新机遇。作为矛盾的双方，危和机在一定条件下可以相互转化，关键是要主动求变，充分发挥主观能动性，认清“危”中之需、找准发展之“机”，积极创造条件，做到因势利导，打好化危为机的战略主动仗。\n\n变局因其复杂多变而充满不确定性...只有准确把握分析我国发展阶段、环境、条件变化，看清变局本质和发展大势，顺势而为、谋事而动，提升危中寻机、化危为机的能力，沉稳应对变局、开拓新局，集中力量办好自己的事，推动形成新发展格局，才能牢牢把握化危为机的主动权，为不确定的世界增加确定性。\n\n摘编自《人民日报》(2020年4月3日、4月16日、9月25日)\n\n(1)分析“在危机中育新机、于变局中开新局”，这一论断蕴含的唯物辩证法原理。(5分)\n\n(2)运用主观能动性与客观规律性相统一的原理，说明“主动求变”与“准确识变”之间的关系。(5分)"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n(1)“在危机中育新机、于变局中开新局”体现了矛盾同一性与斗争性辩证关系原理。(1分)\n矛盾是反映事物内部和事物之间对立统一关系的哲学范畴。同一性和斗争性是矛盾的两种基本属性，是矛盾双方相互联系的两个方面。同一性和是指矛盾上方相互依存、相互贯通的性质和趋势。它有两个方面的含义：一是矛盾着的对立面相互依存，互为存在的前提，并共处于一个统一体中;二是矛盾着的对立面之间相互贯通，在一定条件下相互转化。(2分)\n当今世界正经历百年未有之大变局，不确定性不稳定性显著增强，为我国现阶段的发展带来一系列挑战的同时，也带来新的机遇，是一个危中有机、危机并存的局面。但只要准确分析和把握我国发展阶段、环境、条件的变化，看清变局本质并把握发展大势，就能够危中寻机，化危为机，应对变局，开拓新局。(2分)\n(2)“主动求变”体现了充分发挥主观能动性，“准确识变”体现了尊重客观规律性。“主动求变”与“准确识变”反映了主观能动性与客观规律性的辩证关系原理。(1分)\n尊重客观规律是正确发挥主观能动性的前提。只有充分发挥主观能动性，才能正确认识和利用客观规律。实践是客观规律性与主观能动性统一的基础。(2分)\n当今世界面临的大变局和我国发展面临的复杂形势是客观存在的，我国已进入高质量发展阶段，但发展不平衡不充分的问题仍然很突出，机遇和挑战并存。要求我们在发展中既要尊重客观规律，做到“准确识变”，同时也要充分发挥主观能动性，科学应变、“主动求变”，才能从当前的危机困难中抓住和创造机遇，打好化危为机的战略主动仗。(2分)\n以上为新东方在线考研频道小编整理的\"2021考研政治真题：政治分析题34试题附答案详解\"的相关内容，预祝大家都能考上理想的学校!更多相关内容尽在新东方在线考研政治频道!\n【政治真题】资料这里有↑↑↑",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2021-34-49",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "新东方在线分析题题面与解析",
+        "url": "https://kaoyan.koolearn.com/20210916/1471213.html",
+        "year": 2021,
+        "locator": "第 34 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-35",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 35
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "结合材料回答问题：\n\n材料1\n\n1979年12月6日，邓小平同志在会见日本首相大平正芳时谈到了二十世纪末我国的奋斗目标：“我们要实现的四个现代化，是中国式的四个现代化。我们的四个现代化的概念，不是像你们那样的现代化的概念，而是‘小康之家’”。从此，小康成为我国经济社会发展战略中的重要概念。党的十三大确立了从“解决人民的温饱问题”，到二十世纪末：“人民生活达到小康水平”，再到二十一世纪中叶“人民生活比较富裕，基本实现现代化”的战略目标。党的十五大提出到二〇一〇年建党一百年和新中国成立一百年的发展目标，要求在新世纪头十年使人民的小康生活更加宽裕。党的十六大进一步提出要在本世纪头二十年全面建设惠及十几亿人口的更高水平的小康社会。...，在全面建成小康社会的基础上，分两步走全面建成社会主义现代化强国。\n\n党的十九届五中全会通过的《中共中央关于制定国民经济和社会发展第十四个五年规划和二〇三五年远景目标的建议》宣告：“十三五”规划目标任务即将完成，全面建成小康社会胜利在望，中华民族伟大复兴向前迈出了新的一大步，社会主义中国以更加雄伟的身姿屹立于世界东方。”\n\n材料2\n\n“人民对美好生活的向往，就是我们的奋斗目标。”新中国成立后特别是改革开放以来，中国共产党人秉持为中国人民谋幸福，为中华民族谋复兴的初心和使命，始终与人民想在一起、干在一起。党的十八大以来，以习近平同志为核心的党中央顺应我国经济社会新发展和广大人民群众新期待，提出了全面建成小康社会新的目标要求，赋予了“小康”更高的标准、更丰富的内涵。为决胜全面建成小康社会，党领导人民聚焦短板弱项，攻坚克难，砥砺前行，经济社会实现了跨越式发展。2014年，我国国内生产总值达99.0865万亿元，预计2020年实破100万亿元，稳居世界第二;居民恩格尔系数下降到28.2%，居民消费结构加快从生存型向发展型进而向享受型转变;...，基本医疗保险覆盖超过13亿人，基本养老保险覆盖近10亿人，14亿中国人民即将过上殷实宽裕的生活。这无疑是中华民族发展史上亘古未有的伟大跨越。\n\n全面建成小康社会不是终点，而是新生活、新奋斗的起点。我们既要为全面建成小康社会跑好“最后一公里”，又要乘势而上开启全面建设社会主义现代化国家新征程，实现“两个一百年”奋斗目标有机衔接。这是恢弘壮丽的新征程、又是任重道远的新征程!\n\n摘编自《人民日报》(2020年6月30日、7月20日)\n\n(1)从人民生活水平不断提高的视角，分析我国从“解决温饱”到“达到小康水平”再到“全面建成小康社会”中所体现的中国特色社会主义制度优势。(6分)\n\n(2)如何理解“全面建成小康社会不是终点，而是新生活，新奋斗的起点”?(4分)"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【参考答案】\n(1)党的十一届三中全会以来，我国人民生活水平实现了由贫困到温饱，再由温饱到小康的历史性跨越，体现了中国特色社会主义的制度优势。(1分)\n第一，党的领导是中国特色社会主义制度的最大优势。第二，中国特色社会主义制度优势表现在坚持人民当家作主，发展人民民主，密切联系群众，紧紧依靠人民推动国家发展的显著优势。第三，中国特色社会主义制度优势表现在坚持全国一盘棋，调动各方面积极性，集中力量办大事的显著优势。第四，中国特色社会主义制度优势表现在坚持公有制为主体、多种所有制经济共同发展和按劳分配为主体、多种分配方式并存，把社会主义制度和市场经济有机结合起来，不断解放和发展社会生产力的显著优势。第五，中国特色社会主义制度优势表现在坚持以人民为中心的发展思想，不断保障和改善民生、增进人民福祉，走共同富裕道路的显著优势。(5分)\n因此，我们要不断坚持和完善中国特色社会主义制度。\n(2)首先，全面实现小康社会不是终点。我们要全面建成小康社会、实现第一个百年奋斗目标，然后再乘势而上开启全面建设社会主义现代化国家新征程，向第二个百年奋斗目标进军。全面建设社会主义现代化国家的进程分两个阶段来安排。第一个阶段，从2020年到2035年，在全面建成小康社会的基础上，再奋斗15年，基本实现社会主义现代化。第二个阶段，从2035年到本世纪中叶，在基本实现现代化的基础上，再奋斗15年，把我国建成富强民主文明和谐美丽的社会主义现代化强国。(2分)\n其次，全面实现小康社会是新生活新奋斗的起点。我国正处于并将长期处于社会主义初级阶段的基本国情没有变，我国是世界上最大的发展中国家的国际地位没有变。中国特色社会主义进入新时代，我国社会主要矛盾已经转化为人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾。全面建成小康社会、实现第一个百年奋斗目标，为开启全面建设社会主义现代化国家新征程奠定了坚实基础。全面建成小康社会后，我们将开启全面建设社会主义现代化国家新征程。(2分)\n因此，全面建成小康社会不是终点，而是新生活新奋斗的起点。\n【政治真题】资料这里有↑↑↑",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2021-35-49",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "新东方在线分析题题面与解析",
+        "url": "https://kaoyan.koolearn.com/20210817/1465069.html",
+        "year": 2021,
+        "locator": "第 35 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-36",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 36
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "结合材料回答问题\n\n1950年6月25日，朝鲜内战爆发。美国政府从其全球战略和冷战思维出发，做出武装干涉朝鲜内战的决定，并派遣第七舰队侵入台湾海峡。1950年10月初，美军不顾中国政府一再警告，悍然越过三八线，把战火烧到中朝边境。侵朝美军飞机多次轰炸中国东北边境地区，给人民生命财产造成严重损失，我国安全面临严重威胁。\n\n值此危急关头，应朝鲜党和政府请求，中国党和政府以非凡气魄和胆略做出抗美援朝保家卫国的历史性决策。1950年10月19日，中国人民志愿军在彭德怀司令员兼政治委员率领下进入朝鲜战场。这是以正义之师行正义之举。\n\n抗美援朝战争，是在交战双方力量极其悬殊条件下进行的一场现代化战争。当时，中美两国国力相差巨大。在这样极不对称、极为艰难的情况下，中国人民志愿军同朝鲜军民密切配合，首战两水洞、激战云山城、会战清川江、鏖战长津湖等，连续进行5次战役，此后又构筑起铜墙铁壁般的纵深防御阵地，实施多次进攻战役，粉碎“绞杀战”、抵御“细菌战”、血战上甘岭，创造了威武雄壮的战争伟业。全国各族人民由衷称赞志愿军将士为“最可爱的人”!经过艰苦卓绝的战斗，中朝军队打败了武装到牙齿的对手，打破了美军不可战胜的神话，迫使不可一世的侵略者于1953年7月27日在停战协定上签字。1950年6月朝鲜内战爆发。在抗美援朝战争期间，党中央统揽全局，实施有力的战争动员和正确的战争指导，采取边打、边稳、边建的方针，开展了波澜壮阔的抗美援朝运动，全国各族人民举国同心支撑起这场事关国家和民族前途命运的伟大抗争，最终用伟大胜利向世界宣告“西方侵略者几百年来只要在东方一个海岸上架起几尊大炮就可霸占一个国家的时代是一去不复返了”!\n\n抗美援朝战争伟大胜利，是中国人民站起来站立于世界东方的宣言书，是中华民族走向伟大复兴的主要里程碑，对中国和世界都有重大而深远的意义。\n\n——摘编自《习近平在纪念中国人民志愿军抗美援朝出国作战70周年大会上的讲话》\n\n(1)党和政府作出抗美援朝，保家卫国的历史决策需要“非凡气魄和胆略”，请结合新中国成立初期的形势和党的任务，加以分析说明。\n\n(2)为什么说“抗美援朝战争伟大胜利对于中国和世界都有重大和深远的意义”?"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【答案要点】(1)第一，新民主主义革命胜利时期，党的工作重心实现由乡村到城市战略转党从革命党成为执政党，中国进入由新民主主义向社会主义过渡时期，主要矛盾成为工人阶级与资产阶级，走社会主义和走资本主义道路的矛盾，主要任务是进行社会主义革命。第二，解放全中国任务还没有结束，民主革命遗留任务尚未完全完成，中国经济十分落后，百废待兴，党还面临着执政的艰巨考验。第三，以美国为首的西方资本主义阵营，实行强硬的对华政策，即政治上孤立、经济上封锁、军事上威胁，企图从根本上搞垮新中国。第四，面对如此严峻的环境，党和政府为了完成社会主义革命，实现建立社会主义制度的伟大目标;为了完成历史遗留任务，捍卫新生的人民政权，做出了抗美援朝，保家卫国的历史决策。(2)第一，抗美援朝是一场抗击美国侵略者的正义战争，打出新中国的国威和人民军队的军威，创造以弱胜强的范例。抵御了帝国主义侵略扩张，捍卫了新中国安全，保卫了中国人民和平生活，稳定了朝鲜半岛局势，维护了亚洲和世界和平，打破了美军不可战胜的神话。增强中国人民自信心自豪感，提高我国国际威望，为我国经济建设和社会改革赢得了一个相对稳定的和平环境。第二，抗美援朝后，我们党继续带领人民，进行社会主义革命，建立社会主义基本制度，进行社会主义探索建设，进行改革开放，开辟中国特色社会主义道路，在新时代，脱贫攻坚战、全面建成小康社会胜利在望，中华民族伟大复兴迎来了光明前景。因此，抗美援朝战争伟大胜利对于中国和世界都有重大和深远的意义。\n【政治真题】资料这里有↑↑↑",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2021-36-49",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "新东方在线分析题题面与解析",
+        "url": "https://kaoyan.koolearn.com/20210908/1468420.html",
+        "year": 2021,
+        "locator": "第 36 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-37",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 37
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "结合材料回答问题\n\n面对突如其来的严重疫情，中国人民风雨同舟、众志成城，构筑起疫情防控的坚固防线。武汉和湖北是疫情防控阻击战的主战场，武汉胜则湖北胜、湖北胜则全国胜。一方有难，八方支援。我们举全国之力实施规模空前的生命大救援，用10多天时间先后建成火神山医院和雷神山医院、大规模改建16座方舱医院、迅速开辟600多个集中隔离点，19个省区市对口帮扶除武汉以外的16个市州，最优秀的人员、最急需的资源、最先进的设备千里驰援，在最短时间内实现了医疗资源和物资供应从紧缺向动态平衡的跨越式提升。各行各业扛起责任，国有企业、公立医院勇挑重担，460多万个基层党组织冲锋陷阵，400多万名社区工作者在全国65万个城乡社区日夜值守，各类民营企业、民办医院、慈善机构、养老院、福利院等积极出力，广大党员、干部带头拼搏，人民解放军指战员、武警部队官兵、公安民警奋勇当先，广大科研人员奋力攻关，数百万快递员冒疫奔忙，180万名环卫工人起早贪黑，新闻工作者深入一线，千千万万志愿者和普通人默默奉献……全国人民都“为热干面加油”!大家都说：“全中国等你痊愈，我们相约春天赏樱花。”武汉的患病者也毫不气馁，说“谢谢你们，没有放弃我们，病好了我要去献血”。“武汉必胜、湖北胜、中国必胜”的强音响彻中华大地。武汉人民、湖北人民识大体、顾大局，不畏艰险、顽强不屈，自觉服从疫情防控大局需要，主动投身疫情防控斗争，为阻断疫情蔓延、为全国抗疫争取了战略主动，做出了巨大牺牲和重大贡献!\n\n1979年12月6小平同志在会见日本首相大平正芳时谈到了二十世纪末我过的奋斗目标：“我们要实现四个现代化，是中国式的现代化。”\n\n党的十九届五中全会通过的《中共中央关于制定…目标的建议》宣告：“‘十三五’规划目标任务即将完成。社会主义中国以更加雄伟的身姿屹立于世界东方。”\n\n——摘编自《人民日报》(2020年7月15日、11月4日)\n\n人对美好生活的向往，就是我们的奋斗目标。”这是恢弘壮丽的新征程，又是任重道远的新征程。\n\n——摘编自《人民日报》(2020年6月30日，7月20日)\n\n(1)伟大抗疫精神是中国精神的生动诠释，“全国人民都在为‘武汉热干面’加油，其中体现了什么样的中国精神?\n\n(2)伟大抗疫精神将激励新时代青年如何负担民族复兴的时代使命?"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【答案要点】(1)第一，抗疫精神是中国人民在同严重疫情的殊死较量中，形成的生命至上、举国同心、舍生忘死、尊重科学、命运与共的伟大精神。第二，中国精神是以爱国主义为核心的民族精神和以改革创新为核心的时代精神的统一。第三，伟大抗疫精神是爱国主义、集体主义的传承和发展，是中国精神的生动诠释，丰富了民族精神和时代精神的内涵，赋予了中国精神不断前进的动力。第四，伟大抗疫精神，是中国人民的精神财富，是凝聚中国力量的精神纽带，有利于积极践行社会主义核心价值观，弘扬社会主义道德，凝聚正能量，形成良好的社会新风尚，为实现中华民族伟大复兴提供强大的精神动力。(2)第一，在新时代，青年人以民族复兴为己任，坚持自我价值与社会价值的有机统一，正确处理好个人与社会的关系，树立正确的价值观，坚持服务人民，奉献社会的人生追求。第二，青年人要坚持个人理想与社会理想相统一，把个人理想融入到国家和民族的前途和命运中，在实现中国梦的实践中放飞自己的青春梦。第三，青年人要坚持爱国主义，弘扬中国精神，展现中国力量，做到与历史同向，与祖国同行，与人民同在，担负起民族伟大复兴的时代使命。\n【政治真题】资料这里有↑↑↑",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2021-37-49",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "新东方在线分析题题面与解析",
+        "url": "https://kaoyan.koolearn.com/20210909/1468421.html",
+        "year": 2021,
+        "locator": "第 37 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "politics-past-2021-38",
+    "exam": {
+      "subject": "politics",
+      "paper": "2021 年 政治 真题",
+      "section": "三、材料分析题",
+      "question_type": "材料分析题",
+      "year_style": "past-paper-public-compilation",
+      "year": 2021,
+      "question_number": 38
+    },
+    "knowledge_points": [
+      "材料分析题"
+    ],
+    "score": 10,
+    "suggested_minutes": 20,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "markdown",
+          "content": "结合材料回答问题\n\n材料1\n\n美国政府宣布将正式退出世界卫生组织。此举迅速引发国际社会强烈不满，许多美国和欧洲的知名每题也在报道中对美国政府进行了指责与批评。事实上，从今年四月初第一次威胁要“断供”世卫组织以来，美国政府每一次对世卫组织的“甩锅”和“问责”都招致了各国和国际组织领导人、国际专家学者以及媒体的批评。\n\n人类正在经历第二次世界大战结束以来最严重的全球公共卫生突发事件。新冠肺炎疫情突如其来，现在已波及210多个国家和地区，影响70多亿人口，夺走了30余万人的宝贵生命。在此，我谨向不幸最难者表示哀!向他们的家属表示慰问!\n\n人类文明史也是一部同疾病和灾难的斗争史。病毒没有国界，疫病不分种族。面对来势汹汹的新冠肺炎疫情，国际社会没有退缩，各国人民勇敢前行，守望相助、风雨同舟，展现了人间大爱，汇聚起同疫情斗争的磅礴之力。\n\n经过艰苦卓绝努力，付出巨大代价，中国有力扭转了疫情局势，维护了人民生命安全和身体健康。中方始终本着公开、透明、负责任的态度，及时向世卫组织及相关国家通报疫情信息，第一时间发布病毒基因序列等信息，毫无保留同各方分享防控和救治经验，尽己所能为有需要的国家提供了大量支持和帮助。\n\n材料2\n\n当今世界正经历百年未有之大变局，突如其来的新冠肺炎疫情对全世界是一次严峻考验。人类已经进入互联互通的新时代，各国利益休戚相关、命运紧密相连。全球性威胁和挑战需要强有力的全球性应对。面对新形势新挑战，我们必须严肃思考：世界需要一个什么样的联合国?在后疫情时代，联合国应该如何发挥作用?\n\n习近平就此提出4点建议。\n\n习近平强调，中国是第一个在联合国宪章上签字的国家，是联合国创始会员国，也是安理会常任理事国中唯一一个发展中国家。我们将始终做多边主义的践行者，积极参与全球治理体系改革和建设，坚定维护以联合国为核心的国际体系，坚定维护以国际法为基础的国际秩序，坚定维护联合国在国际事务中的核心作用。\n\n习近平最后强调，世界正站在一个新的历史起点上。让我们重申对多边主义的坚定承诺，推动构建人类命运共同体，在联合国旗帜下实现更大团结和进步!\n\n(1)分析中美两国政府对待国际组织和国际事务态度的差异，并指出这种差异的实质。\n\n(2)习近平主席所提“四点建议”对于后疫情时代全球治理体系改革和建设何意义?"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "【答案要点】(1)第一，在全人类共同抗击新冠病毒的紧张“战争”中，美国退出世卫组织的举动无异于临阵脱。新冠肺炎疫情再次证明，全球各国是命运与共的共同体，任何国家都无法独善其身。面对肆虐的疫情，全球比任何时候都更需要一个积极作为又强有力的世卫组织，为共抗疫情提供及时有效的协调指导。第二，美国作为世界最大的发达国家，肩负着推动国际合作、为国际社会提供公共产品的责任。在全球抗疫的关键时刻，美国退出世卫组织，本质是在逃避现实问题，推诿自身责任。第三，中国秉持人类命运共同体理念，同国际社会携手应对疫情。中国将继续推进疫情防控国际合作，支持世界卫生组织发挥全球抗疫领导作用，同各国分享防控和救治经验，继续向应对疫情能力薄弱的国家和地区提供帮助，发挥全球抗疫物资最大供应国作用，推动构建人类卫生健康共同体。(2)第一，当今世界正经历百年未有之大变局，不稳定性不确定性明显增加，新冠肺炎疫情影响广泛深远，经济全球化遭遇逆流世界进入动荡变革期，单边主义、保护主义、霸权主义对世界和平与发展构成威胁。第二，我们要坚持走多边主义道路维护以联合国为核心的国际体系。第三，应该秉持共商共建共享原则，推动各国权利平等、机会平等、规则平等，使全球治理体系符合变化了的世界政治经济，满足应对全球性挑战的现实需要，顺应和平发展合作共赢的历史趋势。第四，国家之间的分歧是正常的，应该通过对话协商妥善化解。国家之间的竞争必须是积极和良性的，要守住道德底线和国际规范。第五，大国更应该有大的样子，要提供更多全球公共产品，承担大国责任，展现大国担当。后疫情时代一个坚持做世界和平的建设者、全球发展的贡献者、国际秩序的维护者的中国，将继续同各方共同促进全球治理体系不断完善。\n【政治真题】资料这里有↑↑↑",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "结合材料逐问人工核验，接受言之有理的等价表述；无内部细则时给训练估分",
+        "points": 10,
+        "evidence": "对应年份公开整理资料；主观题不虚构逐点分值"
+      }
+    ],
+    "explanation": "参考答案见对应年份的公开整理资料；材料分析题需人工阅卷。",
+    "references": [
+      {
+        "id": "politics-2021-38-49",
+        "kind": "publisher_analysis",
+        "evidence_level": "secondary",
+        "title": "新东方在线分析题题面与解析",
+        "url": "https://kaoyan.koolearn.com/20210909/1468422.html",
+        "year": 2021,
+        "locator": "第 38 题",
+        "relation": "公开整理的题面或参考答案；不是官方内部评分细则"
+      }
+    ]
+  }
+]
