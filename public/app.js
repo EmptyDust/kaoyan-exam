@@ -1,5 +1,6 @@
 const state = { questions: [], allQuestions: [], catalog: null, session: null, index: 0, changingSession: false, sources: [], markedQuestions: new Set(), pendingMarks: new Set(), marksOnly: false, timer: null, timerMarks: [], timerOffsetMs: 0, timerBusy: false, timerMarkBusy: false, timerCollapsed: false, submitting: false, timerWarningLevel: "normal", imagePreview: { src: "", alt: "", caption: "", scale: 1, rotation: 0 } };
 const timerCollapsedKey = "kaoyan.exam.timerCollapsed.v1";
+const themeKey = "kaoyan.exam.theme.v1";
 try { state.timerCollapsed = localStorage.getItem(timerCollapsedKey) === "true"; } catch {}
 const $ = (id) => document.getElementById(id);
 const subjectNames = { math1: "数学一", math2: "数学二", math3: "数学三", english1: "英语一", english2: "英语二", politics: "政治", "408": "408", other: "其他" };
@@ -7,6 +8,23 @@ const sessionControlsSelector = "#practice-view button, #practice-view select, #
 const paperLibrary = { entries: [], subject: "全部", type: "全部类型", query: "", page: 0, pageSize: 5, selectedPaper: null };
 const markdown = window.markdownit({ html: false, breaks: true, linkify: false })
   .use(window.texmath, { engine: window.katex, delimiters: ["dollars", "brackets"], katexOptions: { trust: false, throwOnError: false, strict: "warn", maxExpand: 1000 } });
+
+function applyTheme(theme) {
+  const dark = theme === "dark";
+  document.documentElement.dataset.theme = dark ? "dark" : "light";
+  const toggle = $("theme-toggle");
+  if (!toggle) return;
+  toggle.setAttribute("aria-pressed", String(dark));
+  toggle.title = dark ? "切换为浅色模式" : "切换为黑暗模式";
+  toggle.querySelector(".theme-toggle-icon").textContent = dark ? "☀" : "☾";
+  toggle.querySelector(".theme-toggle-label").textContent = dark ? "浅色模式" : "黑暗模式";
+}
+
+let theme = "light";
+try {
+  if (localStorage.getItem(themeKey) === "dark") theme = "dark";
+} catch {}
+applyTheme(theme);
 
 async function api(path, body) {
   const response = await fetch(path, body ? { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) } : {});
@@ -1184,6 +1202,11 @@ function gradingRequest() {
   const images = state.session.uploads.map(item => `- ${item.question_id}：${folder}/${item.file}`).join("\n");
   return `请批改我的考研练习答卷：${state.session.answer_file}\n请先读取 answers.json，按 question_ids 和 uploads[].question_id 关联题目与作答，再逐张打开同目录的答题原图，结合文字作答批改。仅有图片的题目也属于已作答；不要只读取 JSON 或缩略图。\n${images ? `答题原图清单：\n${images}\n` : ""}题干位于同项目 bank/ 中，请按题目 ID 查找；交卷后的 grading 包含客观题判分和主观题评分蓝图。选择题给出正确选项和错因；综合题按分问、步骤与关键结论给分。区分概念错误、计算错误、条件漏读、题面歧义和尚未作答。图像或笔迹不清时说明无法确认的部分，不要直接判为概念错误。必要时核查可靠来源，区分官方依据与训练估分。`;
 }
+$("theme-toggle").addEventListener("click", () => {
+  theme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  applyTheme(theme);
+  try { localStorage.setItem(themeKey, theme); } catch {}
+});
 document.querySelectorAll(".view-toggle").forEach(button => button.addEventListener("click", () => {
   const sources = button.dataset.view === "sources";
   $("practice-view").hidden = sources;

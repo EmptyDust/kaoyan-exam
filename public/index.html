@@ -4,6 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>考研复习 · 练习台</title>
+  <script>
+    try {
+      if (localStorage.getItem("kaoyan.exam.theme.v1") === "dark") document.documentElement.dataset.theme = "dark";
+    } catch {}
+  </script>
   <link rel="stylesheet" href="/styles.css">
   <link rel="stylesheet" href="/vendor/katex/dist/katex.min.css">
   <link rel="stylesheet" href="/vendor/markdown-it-texmath/css/texmath.css">
@@ -16,6 +21,7 @@
         <div class="top-actions">
           <a class="utility-link" href="/local-materials.html">本地资料</a>
           <div class="paper-picker"><span>当前试卷</span><button id="open-paper-library" class="paper-switch" type="button" aria-haspopup="dialog" aria-controls="paper-library-dialog" disabled><span id="current-paper-label">加载题库…</span><span class="paper-switch-action">切换试卷 ⇄</span></button><select id="paper-select" hidden aria-hidden="true"></select></div>
+          <button id="theme-toggle" class="utility-link theme-toggle" type="button" aria-label="黑暗模式" aria-pressed="false" title="切换为黑暗模式"><span class="theme-toggle-icon" aria-hidden="true">☾</span><span class="theme-toggle-label">黑暗模式</span></button>
           <button class="utility-link view-toggle" data-view="sources"><span aria-hidden="true">↗</span> 真题与阅卷依据</button>
           <span class="save-state"><span class="save-dot"></span><span id="save-state">本地自动保存</span></span>
           <button id="new-session" class="button button-outline" title="另建一份空白答卷，原答卷保留在答卷记录中"><span>＋</span> 新建练习</button>

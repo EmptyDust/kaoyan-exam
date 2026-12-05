@@ -226,3 +226,172 @@
 @keyframes notice-in{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){.timer-notice{animation:none}.timer-progress span{transition:none}}
 @media(max-width:700px){.timer-notice{top:12px;right:16px}.image-preview-caption{font-size:9px}.timer-mark-row span{font-size:10px}}
+
+/* User-selectable dark theme. Keep the preference local to this browser. */
+:root{color-scheme:light}
+.theme-toggle{display:inline-flex;align-items:center;gap:5px}
+.theme-toggle span{margin:0;color:inherit}
+.theme-toggle-icon{font-size:14px;line-height:1}
+html[data-theme="dark"]{
+  color-scheme:dark;
+  --ink:#e6eee9;
+  --muted:#aab9b0;
+  --line:#35463d;
+  --green:#75c49d;
+  --light-green:#1e3d30;
+  --amber:#e0a267;
+  --paper:#1e2a25;
+  --page:#111815;
+  --control:#22332b;
+  --surface-muted:#17211d;
+  --surface-subtle:#1a2921;
+}
+html[data-theme="dark"],html[data-theme="dark"] body{background:var(--page);color:var(--ink)}
+html[data-theme="dark"] a{color:var(--green)}
+html[data-theme="dark"] .button-primary{color:#102019}
+html[data-theme="dark"] .button-primary:hover{background:#8fd6b2}
+html[data-theme="dark"] .score-chip{background:var(--light-green)}
+html[data-theme="dark"] .utility-link,
+html[data-theme="dark"] .utility-link span,
+html[data-theme="dark"] .paper-picker,
+html[data-theme="dark"] .save-state,
+html[data-theme="dark"] .eyebrow,
+html[data-theme="dark"] .question-group-title,
+html[data-theme="dark"] .question-group-title span:last-child,
+html[data-theme="dark"] .mark-filter,
+html[data-theme="dark"] .mark-empty,
+html[data-theme="dark"] .reading-question-head span,
+html[data-theme="dark"] .option-exclude,
+html[data-theme="dark"] .timer-settings,
+html[data-theme="dark"] .timer-mark-empty,
+html[data-theme="dark"] .library-filter-line,
+html[data-theme="dark"] .library-close{color:var(--muted)}
+html[data-theme="dark"] .utility-link:hover,
+html[data-theme="dark"] .utility-link:hover span{color:var(--green)}
+html[data-theme="dark"] textarea::placeholder,
+html[data-theme="dark"] input::placeholder{color:#93a69a}
+html[data-theme="dark"] :is(button,a,input,select,textarea):focus-visible{outline:2px solid var(--green);outline-offset:3px}
+html[data-theme="dark"] :is(textarea,.timer-settings input,.timer-mark-entry input):focus{border-color:var(--green);box-shadow:0 0 0 2px #315c48}
+html[data-theme="dark"] .topbar{border-color:var(--line)}
+html[data-theme="dark"] .button-outline,
+html[data-theme="dark"] .icon-button,
+html[data-theme="dark"] .paper-switch,
+html[data-theme="dark"] #session-select,
+html[data-theme="dark"] textarea,
+html[data-theme="dark"] .source-card,
+html[data-theme="dark"] .option,
+html[data-theme="dark"] .q-row,
+html[data-theme="dark"] .image-drop-zone,
+html[data-theme="dark"] .annotation-tool,
+html[data-theme="dark"] .timer-settings input,
+html[data-theme="dark"] .timer-mark-entry input,
+html[data-theme="dark"] #library-type,
+html[data-theme="dark"] .library-page-button{
+  background:var(--control);border-color:var(--line);color:var(--ink)
+}
+html[data-theme="dark"] .button-outline:hover,
+html[data-theme="dark"] .icon-button:hover,
+html[data-theme="dark"] .paper-switch:hover,
+html[data-theme="dark"] .q-row:hover,
+html[data-theme="dark"] .annotation-tool:hover:not(:disabled){background:#2a4035}
+html[data-theme="dark"] .paper-panel,
+html[data-theme="dark"] .rail-section,
+html[data-theme="dark"] .submit-box,
+html[data-theme="dark"] .paper-library-dialog,
+html[data-theme="dark"] dialog{background:var(--paper);border-color:var(--line);color:var(--ink)}
+html[data-theme="dark"] .question-body{color:#d6e2da}
+html[data-theme="dark"] .paper-overview p,
+html[data-theme="dark"] .source-intro p,
+html[data-theme="dark"] .submit-box p,
+html[data-theme="dark"] .session-note,
+html[data-theme="dark"] .paper-library-header p,
+html[data-theme="dark"] .library-row-subtitle,
+html[data-theme="dark"] .library-row-stats,
+html[data-theme="dark"] .library-selection>span,
+html[data-theme="dark"] .library-pagination,
+html[data-theme="dark"] .library-empty,
+html[data-theme="dark"] .muted,
+html[data-theme="dark"] .progress-row,
+html[data-theme="dark"] .answer-foot,
+html[data-theme="dark"] .image-upload-note,
+html[data-theme="dark"] .annotation-hint,
+html[data-theme="dark"] .annotation-status,
+html[data-theme="dark"] .timer-sound,
+html[data-theme="dark"] .timer-reminder,
+html[data-theme="dark"] .source-meta{color:var(--muted)}
+html[data-theme="dark"] .question-body th{background:#263a30;color:#d6e2da;border-color:var(--line)}
+html[data-theme="dark"] .question-body td,
+html[data-theme="dark"] .question-body table{border-color:var(--line)}
+html[data-theme="dark"] .chart-wrap{background:var(--surface-muted);border-color:var(--line)}
+html[data-theme="dark"] .chart-title,
+html[data-theme="dark"] .chart-row,
+html[data-theme="dark"] .bar-legend{color:var(--muted)}
+html[data-theme="dark"] .progress-track,
+html[data-theme="dark"] .timer-progress{background:#293a32}
+html[data-theme="dark"] .question-group+.question-group,
+html[data-theme="dark"] .timer-settings,
+html[data-theme="dark"] .timer-mark-box,
+html[data-theme="dark"] .source-item{border-color:var(--line)}
+html[data-theme="dark"] .q-row.active{background:var(--green);border-color:var(--green);color:#102019;box-shadow:0 0 0 2px #315c48}
+html[data-theme="dark"] .q-row.done:not(.active){background:#244335;border-color:#4e8468;color:#bfe3ce}
+html[data-theme="dark"] .q-row.wrong:not(.active){border-color:#c18a80}
+html[data-theme="dark"] .q-row.wrong::before{color:#ffb6a9}
+html[data-theme="dark"] .q-row.wrong.active::before{color:#792c24}
+html[data-theme="dark"] .q-row.marked::after{color:#f3d582}
+html[data-theme="dark"] .q-row.marked.active::after{color:#60480d}
+html[data-theme="dark"] .option:has(input:checked){background:#234332;border-color:#62a782}
+html[data-theme="dark"] .option.is-excluded{background:#202a26;border-color:#3b4942}
+html[data-theme="dark"] .option-exclude:hover:not(:disabled){background:#30483b;color:#d8e6dd}
+html[data-theme="dark"] .option.is-excluded .option-exclude{background:#304238;color:#9ed1b3}
+html[data-theme="dark"] .annotation-toolbar{background:var(--surface-subtle);border-color:var(--line);color:#c2d1c8}
+html[data-theme="dark"] .annotation-tool{background:var(--control);border-color:#496254;color:#c7dfd0}
+html[data-theme="dark"] .annotation-highlight-tool{background:#5e5220;border-color:#9c8737;color:#fff0a4}
+html[data-theme="dark"] .annotation-highlight-tool:hover:not(:disabled){background:#78692c;border-color:#c2a74e}
+html[data-theme="dark"] .annotation-clear-tool{color:#f0b0a5}
+html[data-theme="dark"] .annotation-toolbar.has-selection .annotation-status{color:var(--green)}
+html[data-theme="dark"] .annotation-highlight{background:#806d18}
+html[data-theme="dark"] .image-drop-zone:focus,
+html[data-theme="dark"] .image-drop-zone.drag-active{background:#214333;box-shadow:0 0 0 2px #315c48}
+html[data-theme="dark"] .image-list img{background:#101713}
+html[data-theme="dark"] .reading-question{border-color:var(--line)}
+html[data-theme="dark"] .reading-question.focused{border-color:#79b694}
+html[data-theme="dark"] .paper-library-header,
+html[data-theme="dark"] .paper-library-footer,
+html[data-theme="dark"] .paper-library-body{border-color:var(--line)}
+html[data-theme="dark"] .library-search-field{background:var(--surface-muted);border-color:var(--line);color:var(--muted)}
+html[data-theme="dark"] .library-subject-button{color:#c5d5cb}
+html[data-theme="dark"] .library-subject-button:hover{background:#2a4035}
+html[data-theme="dark"] .library-close:hover{background:#2a4035}
+html[data-theme="dark"] .library-search-field:focus-within{border-color:var(--green);outline:2px solid var(--green);outline-offset:2px}
+html[data-theme="dark"] .library-subject-button[aria-pressed="true"]{background:var(--green);color:#102019}
+html[data-theme="dark"] .library-paper-row{border-color:var(--line)}
+html[data-theme="dark"] .library-paper-row:hover{background:#22372c}
+html[data-theme="dark"] .library-paper-row.is-selected{background:#264735}
+html[data-theme="dark"] .library-current-tag{color:var(--green)}
+html[data-theme="dark"] .section-instructions{background:#1c3026;border-color:#6e997e;color:#c1d2c7}
+html[data-theme="dark"] .markdown-content pre{background:#17231e;border-color:var(--line)}
+html[data-theme="dark"] .question-body pre code{color:#d5e4db}
+html[data-theme="dark"] .question-body :not(pre)>code{background:#263831;color:#d5e4db}
+html[data-theme="dark"] .markdown-content blockquote{border-color:#5f866e;color:#b8c9bf}
+html[data-theme="dark"] .timer-mark-row{background:#22372c}
+html[data-theme="dark"] .timer-mark-row strong{color:#cbe0d2}
+html[data-theme="dark"] .timer-mark-row span{color:#9db4a6}
+html[data-theme="dark"] #timer-status.running,
+html[data-theme="dark"] .upload-status{color:var(--green)}
+html[data-theme="dark"] #timer-countdown.warning{color:#f0c27f}
+html[data-theme="dark"] #timer-countdown.overdue,
+html[data-theme="dark"] :is(.image-delete,.timer-mark-remove,.upload-error,#library-error){color:#f0aaa0}
+html[data-theme="dark"] .timer-reminder.warning{background:#4a391d;color:#f0c27f}
+html[data-theme="dark"] .timer-reminder.overdue{background:#482623;color:#f0aaa0}
+html[data-theme="dark"] .timer-notice{background:#40331d;border-color:#876c36;color:#f0c27f}
+html[data-theme="dark"] .timer-notice.overdue{background:#422522;border-color:#87504a;color:#f0aaa0}
+html[data-theme="dark"] .wrong-badge{background:#482623;border-color:#87504a;color:#f0aaa0}
+html[data-theme="dark"] .mark-button{background:#3e351d;border-color:#806d32;color:#eac87a}
+html[data-theme="dark"] .mark-button[aria-pressed="true"]{background:#5a4820;border-color:#b3943d;color:#ffe39a}
+html[data-theme="dark"] .mark-filter button[aria-pressed="true"]{background:#5a4820;color:#ffe39a}
+html[data-theme="dark"] .evidence-tag{background:#304037;color:#c1d0c6}
+html[data-theme="dark"] .evidence-tag.primary{background:var(--light-green);color:var(--green)}
+html[data-theme="dark"] .grading-note{background:#1d3829;color:#c7dccd}
+html[data-theme="dark"] .grading-note p{color:#b3c6b9}
+html[data-theme="dark"] .dialog-content p{color:var(--muted)}
+html[data-theme="dark"] .grade-row{border-color:var(--line)}

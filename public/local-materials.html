@@ -3,9 +3,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>本地资料 · 考研练习台</title>
+<script>
+try {
+  if (localStorage.getItem("kaoyan.exam.theme.v1") === "dark") document.documentElement.dataset.theme = "dark";
+} catch {}
+</script>
 <style>
+:root { color-scheme: light; }
 body { max-width: 44rem; margin: 3rem auto; padding: 0 1.2rem; font: 17px/1.8 system-ui, sans-serif; color: #243040; }
 a { color: #285cb7; } code { background: #f0f3f7; padding: .1rem .3rem; } li { margin: .6rem 0; }
+html[data-theme="dark"] { color-scheme: dark; background: #111815; }
+html[data-theme="dark"] body { color: #e6eee9; }
+html[data-theme="dark"] a { color: #75c49d; }
+html[data-theme="dark"] code { background: #263831; }
 </style>
 <h1>本地资料</h1>
 <p>练习台支持使用你自己的题目。公开仓库提供程序源码，题库和试卷需要在本机准备。</p>
