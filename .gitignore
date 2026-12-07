@@ -14,6 +14,7 @@
 !/public/index.html
 !/public/local-materials.html
 !/public/styles.css
+!/public/theme.js
 !/public/vendor/
 /public/vendor/*
 !/public/vendor/katex/
@@ -136,6 +137,8 @@ node_modules/
 # Selected past-paper data; every file must also be listed in the publication manifest.
 !/BANK-SOURCES.md
 !/tests/test_bundled_bank.py
+!/tests/test_ai_review.py
+!/tests/annotations.browser.mjs
 !/tests/test_publication.py
 !/bank/
 /bank/*

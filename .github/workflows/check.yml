@@ -12,4 +12,6 @@ jobs:
       - name: Test without local papers or user data
         run: python3 -m unittest discover -s tests -v
       - name: Check JavaScript syntax
-        run: node --check public/app.js
+        run: |
+          node --check public/app.js
+          node --check public/theme.js

@@ -1,6 +1,5 @@
-const state = { questions: [], allQuestions: [], catalog: null, session: null, index: 0, changingSession: false, sources: [], markedQuestions: new Set(), pendingMarks: new Set(), marksOnly: false, timer: null, timerMarks: [], timerOffsetMs: 0, timerBusy: false, timerMarkBusy: false, timerCollapsed: false, submitting: false, timerWarningLevel: "normal", imagePreview: { src: "", alt: "", caption: "", scale: 1, rotation: 0 } };
+const state = { questions: [], allQuestions: [], catalog: null, session: null, aiReview: null, index: 0, changingSession: false, sources: [], markedQuestions: new Set(), pendingMarks: new Set(), marksOnly: false, timer: null, timerMarks: [], timerOffsetMs: 0, timerBusy: false, timerMarkBusy: false, timerCollapsed: false, submitting: false, timerWarningLevel: "normal", imagePreview: { src: "", alt: "", caption: "", scale: 1, rotation: 0 } };
 const timerCollapsedKey = "kaoyan.exam.timerCollapsed.v1";
-const themeKey = "kaoyan.exam.theme.v1";
 try { state.timerCollapsed = localStorage.getItem(timerCollapsedKey) === "true"; } catch {}
 const $ = (id) => document.getElementById(id);
 const subjectNames = { math1: "数学一", math2: "数学二", math3: "数学三", english1: "英语一", english2: "英语二", politics: "政治", "408": "408", other: "其他" };
@@ -8,23 +7,6 @@ const sessionControlsSelector = "#practice-view button, #practice-view select, #
 const paperLibrary = { entries: [], subject: "全部", type: "全部类型", query: "", page: 0, pageSize: 5, selectedPaper: null };
 const markdown = window.markdownit({ html: false, breaks: true, linkify: false })
   .use(window.texmath, { engine: window.katex, delimiters: ["dollars", "brackets"], katexOptions: { trust: false, throwOnError: false, strict: "warn", maxExpand: 1000 } });
-
-function applyTheme(theme) {
-  const dark = theme === "dark";
-  document.documentElement.dataset.theme = dark ? "dark" : "light";
-  const toggle = $("theme-toggle");
-  if (!toggle) return;
-  toggle.setAttribute("aria-pressed", String(dark));
-  toggle.title = dark ? "切换为浅色模式" : "切换为黑暗模式";
-  toggle.querySelector(".theme-toggle-icon").textContent = dark ? "☀" : "☾";
-  toggle.querySelector(".theme-toggle-label").textContent = dark ? "浅色模式" : "黑暗模式";
-}
-
-let theme = "light";
-try {
-  if (localStorage.getItem(themeKey) === "dark") theme = "dark";
-} catch {}
-applyTheme(theme);
 
 async function api(path, body) {
   const response = await fetch(path, body ? { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) } : {});
@@ -134,24 +116,53 @@ function annotationRangeForOffsets(start, end) {
 function wrapAnnotation(annotation) {
   const range = annotationRangeForOffsets(annotation.start, annotation.end);
   if (!range || annotationTextForRange(range) !== annotation.text) return false;
-  const wrapper = document.createElement(annotation.style === "underline" ? "span" : "mark");
-  wrapper.className = `question-annotation annotation-${annotation.style}`;
-  wrapper.dataset.annotationId = annotation.id;
-  wrapper.title = `${annotation.style === "underline" ? "下划线" : "标亮"}：${annotationLabel(annotation)}`;
-  try {
-    wrapper.append(range.extractContents());
-    range.insertNode(wrapper);
-    return true;
-  } catch {
-    return false;
+  const walker = document.createTreeWalker($("question-body"), NodeFilter.SHOW_TEXT, {
+    acceptNode: node => node.parentElement.closest(".option-exclude") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+  });
+  const fragments = [];
+  while (walker.nextNode()) {
+    const node = walker.currentNode;
+    if (!range.intersectsNode(node)) continue;
+    if (node.parentElement.namespaceURI !== "http://www.w3.org/1999/xhtml") continue;
+    const start = node === range.startContainer ? range.startOffset : 0;
+    const end = node === range.endContainer ? range.endOffset : node.length;
+    // Leave formatting whitespace between paragraphs/list items alone. Wrapping it
+    // would create an inline box between blocks and introduce extra blank lines.
+    if (end <= start || !node.nodeValue.slice(start, end).trim()) continue;
+    fragments.push({ node, start, end });
   }
+  // Wrap text inside its original inline parent, never extract a cross-block
+  // fragment: Range.extractContents() would clone and split paragraphs/lists.
+  for (const { node, start, end } of fragments.reverse()) {
+    const fragment = document.createRange();
+    fragment.setStart(node, start);
+    fragment.setEnd(node, end);
+    const wrapper = document.createElement(annotation.style === "underline" ? "span" : "mark");
+    wrapper.className = `question-annotation annotation-${annotation.style}`;
+    wrapper.dataset.annotationId = annotation.id;
+    wrapper.title = `${annotation.style === "underline" ? "下划线" : "标亮"}：${annotationLabel(annotation)}`;
+    wrapper.append(fragment.extractContents());
+    fragment.insertNode(wrapper);
+  }
+  return true;
 }
 function renderAnnotations() {
   const body = $("question-body");
   if (!body) return;
   const annotations = annotationsFor().filter(annotation => Number.isInteger(annotation.start) && Number.isInteger(annotation.end) && annotation.end > annotation.start && annotation.text);
-  // Apply from right to left so saved offsets remain stable as wrappers are inserted.
-  [...annotations].sort((a, b) => b.start - a.start).forEach(wrapAnnotation);
+  if (window.CSS?.highlights && typeof Highlight === "function") {
+    // Paint ranges without changing paragraph, inline, or formula markup.
+    for (const style of ["highlight", "underline"]) {
+      const ranges = annotations.filter(annotation => annotation.style === style).map(annotation => {
+        const range = annotationRangeForOffsets(annotation.start, annotation.end);
+        return range && annotationTextForRange(range) === annotation.text ? range : null;
+      }).filter(Boolean);
+      CSS.highlights.set(`question-${style}`, new Highlight(...ranges));
+    }
+  } else {
+    // Older browsers use inline text fragments, applied from right to left.
+    [...annotations].sort((a, b) => b.start - a.start).forEach(wrapAnnotation);
+  }
   renderAnnotationToolbar();
 }
 function annotationChanges(style) {
@@ -655,6 +666,7 @@ async function deleteImage(item, button) {
   try {
     await api("/api/delete-upload", { session_id: state.session.session_id, file: item.file });
     state.session.uploads = state.session.uploads.filter(upload => upload.file !== item.file);
+    markAIReviewStale();
     renderImages();
     updateProgress();
     setSaveLabel("答题图片已删除");
@@ -662,6 +674,56 @@ async function deleteImage(item, button) {
     button.disabled = false;
     setSaveLabel(`图片删除失败：${error.message}`);
   }
+}
+function reviewText(value) {
+  if (typeof value === "string" || typeof value === "number") return String(value);
+  return Array.isArray(value) ? value.map(reviewText).filter(Boolean).join("；") : "";
+}
+function reviewSection(title, value) {
+  const text = reviewText(value);
+  return text ? `<section class="review-section"><h4>${title}</h4>${markdown.render(text)}</section>` : "";
+}
+function markAIReviewStale() {
+  if (!state.aiReview?.questions?.length || state.aiReview.stale) return;
+  state.aiReview.stale = true;
+  renderAIReview();
+}
+function renderAIReview() {
+  if (!q()) return;
+  const panel = $("ai-review-panel");
+  const context = `${state.session.session_id}:${q().id}`;
+  if (panel.dataset.context !== context) panel.open = false;
+  panel.dataset.context = context;
+  const data = state.aiReview || {};
+  const items = q().exam.material_group && q().prompt.shared_material_blocks
+    ? state.questions.filter(item => item.exam.material_group === q().exam.material_group) : [q()];
+  const reviews = new Map((data.questions || []).map(item => [item.question_id, item]));
+  const header = data.stale ? '<p class="review-version-note" role="status">作答已更新，以下是之前版本的 AI 批改结论。</p>' : "";
+  const date = data.reviewed_at ? `<p class="review-meta">批改时间：${escapeAttribute(data.reviewed_at)}</p>` : "";
+  const body = items.map(item => {
+    const review = reviews.get(item.id);
+    const title = items.length > 1 ? `<h3>第 ${questionNumber(item, state.questions.indexOf(item))} 题</h3>` : "";
+    if (!review) return `<section class="review-question">${title}<p class="review-empty">${escapeAttribute(data.error || "本题还没有 AI 批改结论。批改完成后刷新页面可查看。")}</p></section>`;
+    const score = review.score ?? review.training_score;
+    const scoreLine = Number.isFinite(score) ? `<p class="review-score">训练得分 <strong>${score}${Number.isFinite(review.max_score) ? ` / ${review.max_score}` : ""}</strong> 分</p>` : "";
+    const range = review.score_range || review.scoring_range;
+    const rangeLine = Array.isArray(range) && range.length === 2 && range.every(Number.isFinite) && range[0] !== range[1]
+      ? `<p class="review-meta">参考范围：${range[0]}—${range[1]} 分</p>` : "";
+    const feedback = [...new Set([review.review_evidence_and_scoring, review.feedback, review.comment, review.notes, review.explanation, review.detailed_feedback].map(reviewText).filter(Boolean))].join("\n\n");
+    const options = review.correct_option_ids || review.reference_option_ids;
+    const answer = Array.isArray(options) && options.length ? options.join("、") : review.correct_answer ?? review.reference_answer ?? review.correct_option;
+    const steps = [review.steps, review.training_steps, review.training_rubric, review.rubric, review.criteria].find(value => Array.isArray(value) && value.length) || [];
+    const rows = steps.filter(step => step && typeof step === "object").map(step => {
+      const earned = step.score ?? step.awarded ?? step.awarded_points ?? step.earned;
+      const total = step.max_score ?? step.max_points ?? step.points;
+      const label = step.criterion || (step.part != null ? `第 ${step.part} 问` : "评分项");
+      return `<tr><td>${stripMarkdown(label)}${step.feedback ? `<p>${stripMarkdown(step.feedback)}</p>` : ""}</td><td>${Number.isFinite(earned) ? earned : "—"}${Number.isFinite(total) ? ` / ${total}` : ""}</td></tr>`;
+    }).join("");
+    const corrections = (data.corrections || []).filter(entry => entry.question_id === item.id).map(entry => entry.correction || entry.reason).filter(Boolean);
+    return `<section class="review-question">${title}${scoreLine}${rangeLine}${reviewSection("批改结论", feedback)}${reviewSection("参考答案", answer)}${rows ? `<section class="review-section"><h4>得分明细</h4><table><thead><tr><th>评分项</th><th>训练得分</th></tr></thead><tbody>${rows}</tbody></table></section>` : ""}${reviewSection("问题与错因", review.error_types || review.error_type)}${reviewSection("识别与评分说明", [review.recognition_limit, review.image_uncertainty, review.image_uncertainties, review.uncertainties, review.cause_certainty])}${reviewSection("补充更正", corrections)}</section>`;
+  }).join("");
+  const link = data.report_url ? `<a class="review-report-link" href="${escapeAttribute(data.report_url)}" target="_blank" rel="noreferrer">查看完整批改报告 ↗</a>` : "";
+  $("ai-review-content").innerHTML = `${header}${date}${body}${link}`;
 }
 function renderQuestion() {
   if (!q()) return;
@@ -697,6 +759,7 @@ function renderQuestion() {
   $("answer-input").placeholder = writing ? "输入中文构思或英文草稿，也可以上传答题图片。" : "写下你的推导、分析或答案。支持逐题修改。";
   $("word-count").textContent = `${(ans.text || "").trim().length} 字`;
   renderImages();
+  renderAIReview();
   updateProgress();
 }
 function renderSharedQuestions(item, siblings) {
@@ -775,6 +838,7 @@ async function saveQuestion(questionId, changes = {}) {
   const key = `${sessionId}:${questionId}`;
   clearTimeout(pendingSaves.get(key)?.timer);
   state.session.responses[questionId] = { ...(state.session.responses[questionId] || {}), ...changes };
+  markAIReviewStale();
   setSaveLabel("正在保存…");
   const pending = {
     body: { session_id: sessionId, question_id: questionId, response: structuredClone(state.session.responses[questionId]) },
@@ -837,12 +901,14 @@ async function startSession({ newAttempt = false, sessionId = null } = {}) {
     }
     const restored = Boolean(record);
     if (!record) record = await api("/api/session", { question_ids: items.map(item => item.id), explicit_new: newAttempt });
-    const [records, progress] = await Promise.all([
+    const [records, progress, review] = await Promise.all([
       api(`/api/sessions?${sessionFilter(items)}`),
-      api(`/api/study-state?session_id=${record.session_id}`)
+      api(`/api/study-state?session_id=${record.session_id}`),
+      api(`/api/ai-review?session_id=${record.session_id}`).catch(() => ({ questions: [], error: "暂时无法读取 AI 批改结论，请稍后刷新。" }))
     ]);
     state.questions = items;
     state.session = record;
+    state.aiReview = review;
     state.markedQuestions = new Set(progress.marked_question_ids);
     state.marksOnly = false;
     const savedQuestion = sessionPositions[record.session_id] || (sessionPreferences[paper]?.sessionId === record.session_id ? sessionPreferences[paper]?.questionId : null);
@@ -896,6 +962,7 @@ async function submitExam() {
     state.session.submitted = true;
     state.session.grading = result.results;
     state.session.answer_file = result.file;
+    markAIReviewStale();
     updateProgress();
     const auto = result.results.filter(item => item.status === "auto_graded");
     const points = auto.reduce((sum, item) => sum + item.score, 0);
@@ -928,6 +995,7 @@ async function withdrawExam() {
     await flushPendingSaves();
     await flushImageUploads();
     state.session = await api("/api/withdraw", { session_id: state.session.session_id });
+    markAIReviewStale();
     $("answer-file-link").hidden = true;
     $("grading-summary").replaceChildren();
     $("submit-dialog").close();
@@ -1117,6 +1185,7 @@ async function uploadImage(job) {
     uploadMessages.set(imageContextKey(job), "图片已保存到当前题目，点击缩略图可查看原图。");
     if (state.session?.session_id === job.sessionId) {
       state.session.uploads.push(uploaded);
+      markAIReviewStale();
       renderImages();
       updateProgress();
     }
@@ -1200,13 +1269,8 @@ document.addEventListener("paste", event => {
 function gradingRequest() {
   const folder = state.session.answer_file.replace(/[/\\][^/\\]+$/, "");
   const images = state.session.uploads.map(item => `- ${item.question_id}：${folder}/${item.file}`).join("\n");
-  return `请批改我的考研练习答卷：${state.session.answer_file}\n请先读取 answers.json，按 question_ids 和 uploads[].question_id 关联题目与作答，再逐张打开同目录的答题原图，结合文字作答批改。仅有图片的题目也属于已作答；不要只读取 JSON 或缩略图。\n${images ? `答题原图清单：\n${images}\n` : ""}题干位于同项目 bank/ 中，请按题目 ID 查找；交卷后的 grading 包含客观题判分和主观题评分蓝图。选择题给出正确选项和错因；综合题按分问、步骤与关键结论给分。区分概念错误、计算错误、条件漏读、题面歧义和尚未作答。图像或笔迹不清时说明无法确认的部分，不要直接判为概念错误。必要时核查可靠来源，区分官方依据与训练估分。`;
+  return `请批改我的考研练习答卷：${state.session.answer_file}\n请先读取 answers.json，按 question_ids 和 uploads[].question_id 关联题目与作答，再逐张打开同目录的答题原图，结合文字作答批改。仅有图片的题目也属于已作答；不要只读取 JSON 或缩略图。\n${images ? `答题原图清单：\n${images}\n` : ""}题干位于同项目 bank/ 中，请按题目 ID 查找；交卷后的 grading 包含客观题判分和主观题评分蓝图。选择题给出正确选项和错因；综合题按分问、步骤与关键结论给分。区分概念错误、计算错误、条件漏读、题面歧义和尚未作答。图像或笔迹不清时说明无法确认的部分，不要直接判为概念错误。必要时核查可靠来源，区分官方依据与训练估分。\n请将最终逐题结论保存为同目录 grading-review.json，顶层包含 session_id、reviewed_at、原答卷的 answers_sha256，以及 questions 数组；每项包含 question_id、score、max_score、feedback，可附 steps 分点明细。文本使用 Markdown；数学公式必须用 $...$ 包围，独立公式用单独成行的 $$...$$，矩阵使用 LaTeX 矩阵环境。公式不要放进代码行或代码块，JSON 中的 LaTeX 反斜杠须正确转义。另存 Markdown 报告时保留相同的公式格式。保留原答卷和原图，供做题台按题展示批改结论。`;
 }
-$("theme-toggle").addEventListener("click", () => {
-  theme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-  applyTheme(theme);
-  try { localStorage.setItem(themeKey, theme); } catch {}
-});
 document.querySelectorAll(".view-toggle").forEach(button => button.addEventListener("click", () => {
   const sources = button.dataset.view === "sources";
   $("practice-view").hidden = sources;

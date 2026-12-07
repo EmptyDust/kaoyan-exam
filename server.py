@@ -2,6 +2,7 @@
 """Loopback-only local exam runner with editable answer files."""
 
 import base64
+import hashlib
 import json
 import mimetypes
 import os
@@ -219,6 +220,42 @@ def public_session(record):
     return record
 
 
+def ai_review(sid):
+    """Read saved AI feedback without treating automatic answer keys as AI reviews."""
+    folder = session_path(sid)
+    answer_file = folder / "answers.json"
+    record = read_json(answer_file)
+    result = {"questions": [], "reviewed_at": None, "stale": False, "report_url": None}
+    review_file = folder / "grading-review.json"
+    if not review_file.is_file():
+        return result
+    try:
+        review = read_json(review_file)
+        if not isinstance(review, dict) or review.get("session_id", sid) != sid:
+            raise ValueError("Review belongs to a different session")
+        entries = next((review[key] for key in ("questions", "question_results", "question_reviews", "entries", "grading", "items")
+                        if isinstance(review.get(key), list)), [])
+        known = set(record["question_ids"])
+        result["questions"] = [item for item in entries if isinstance(item, dict) and item.get("question_id") in known]
+        result["reviewed_at"] = review.get("reviewed_at") or review.get("review_date") or review.get("reviewed_on")
+        result["corrections"] = [item for item in review.get("review_corrections", [])
+                                 if isinstance(item, dict) and item.get("question_id") in known]
+        fingerprints = ("input_sha256", "answers_sha256", "source_answer_sha256", "source_answers_sha256",
+                        "original_answer_sha256", "original_file_sha256", "answers_json_sha256")
+        fingerprint = next((review[key] for key in fingerprints if review.get(key)), None)
+        if not fingerprint and isinstance(review.get("input_manifest"), dict):
+            fingerprint = review["input_manifest"].get("answers_sha256")
+        if isinstance(fingerprint, str) and re.fullmatch(r"[0-9a-fA-F]{64}", fingerprint):
+            result["stale"] = hashlib.sha256(answer_file.read_bytes()).hexdigest() != fingerprint.lower()
+        for name in ("grading-review.md", "review.md"):
+            if (folder / name).is_file():
+                result["report_url"] = f"/session-files/{sid}/{name}"
+                break
+    except (ValueError, TypeError, KeyError, OSError):
+        result.update(questions=[], error="暂时无法读取 AI 批改结论，请稍后刷新。")
+    return result
+
+
 def questions():
     items = []
     for path in sorted(BANK.glob("*.json")):
@@ -284,6 +321,12 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_GET(self):
         parsed = urlparse(self.path)
+        if parsed.path == "/api/ai-review":
+            try:
+                sid = parse_qs(parsed.query).get("session_id", [""])[0]
+                return self._send(200, ai_review(sid))
+            except (ValueError, KeyError, OSError) as exc:
+                return self._send(400, {"error": str(exc)})
         if parsed.path.startswith("/local-paper-images/"):
             if self.client_address[0] != "127.0.0.1":
                 return self._send(403, {"error": "Local access only"})
@@ -358,7 +401,7 @@ class Handler(BaseHTTPRequestHandler):
             except (ValueError, OSError):
                 return self._send(404, {"error": "Not found"})
         path = "/index.html" if parsed.path == "/" else parsed.path
-        allowed = {"/index.html", "/app.js", "/styles.css", "/local-materials.html"}
+        allowed = {"/index.html", "/app.js", "/theme.js", "/styles.css", "/local-materials.html"}
         public_root = (ROOT / "public").resolve()
         asset = (public_root / unquote(path).lstrip("/")).resolve()
         vendor_root = public_root / "vendor"
