@@ -34,6 +34,30 @@ def read_json(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def local_paper_path(name):
+    if not re.fullmatch(r"(?:english1|math1|politics|408)-20\d{2}\.pdf", name):
+        return None
+    if name.startswith("408-"):
+        year = int(name[4:8])
+        if year == 2026:
+            return ROOT / "resources/past-papers/408-2026-public/upstream-2026.pdf"
+        if 2009 <= year <= 2025:
+            return ROOT / "resources/past-papers/408-Foeny1017/papers-rebuild" / f"{year}.pdf"
+        return None
+    archive = "politics-2009-2026" if name.startswith("politics-") else "math-english-2010-2026"
+    return ROOT / "resources/past-papers" / archive / "files" / name
+
+
+def paper_library():
+    catalog = read_json(ROOT / "public/assets/paper-library/catalog.json")
+    for paper in catalog["papers"]:
+        local_url = paper.get("file", "")
+        path = local_paper_path(local_url.removeprefix("/local-papers/"))
+        if not local_url.startswith("/local-papers/") or path is None or not path.is_file():
+            paper.pop("file", None)
+    return catalog
+
+
 def time_ms():
     return time.time_ns() // 1_000_000
 
@@ -321,6 +345,13 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_GET(self):
         parsed = urlparse(self.path)
+        if parsed.path == "/api/paper-library":
+            if self.client_address[0] != "127.0.0.1":
+                return self._send(403, {"error": "Local access only"})
+            try:
+                return self._send(200, paper_library())
+            except (ValueError, KeyError, OSError):
+                return self._send(404, {"error": "Paper catalog not found"})
         if parsed.path == "/api/ai-review":
             try:
                 sid = parse_qs(parsed.query).get("session_id", [""])[0]
@@ -343,11 +374,8 @@ class Handler(BaseHTTPRequestHandler):
             if self.client_address[0] != "127.0.0.1":
                 return self._send(403, {"error": "Local access only"})
             name = unquote(parsed.path.removeprefix("/local-papers/"))
-            if not re.fullmatch(r"(?:english1|math1|politics)-20\d{2}\.pdf", name):
-                return self._send(404, {"error": "Not found"})
-            archive = "politics-2009-2026" if name.startswith("politics-") else "math-english-2010-2026"
-            paper = ROOT / "resources/past-papers" / archive / "files" / name
-            if not paper.is_file():
+            paper = local_paper_path(name)
+            if paper is None or not paper.is_file():
                 return self._send(404, {"error": "Not found"})
             return self._send(200, paper.read_bytes(), "application/pdf")
         if parsed.path == "/api/study-state":

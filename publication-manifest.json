@@ -1,6 +1,6 @@
 {
-  "description": "Reviewed practice app, tests, rendering dependencies, and explicitly listed past-paper questions and figures. Personal answers and study data stay local.",
-  "reviewed_on": "2026-12-05",
+  "description": "Reviewed practice app, tests, rendering dependencies, past-paper source links, and explicitly listed past-paper questions and figures. Personal answers, study data, and original PDFs stay local.",
+  "reviewed_on": "2026-12-14",
   "files": [
     ".github/workflows/check.yml",
     ".gitignore",
@@ -78,6 +78,10 @@
     "bank/politics-past-2026.json",
     "public/app.js",
     "public/assets/metadata/past-paper-catalog.json",
+    "public/assets/paper-library/catalog.json",
+    "public/assets/paper-library/index.html",
+    "public/assets/paper-library/library.css",
+    "public/assets/paper-library/library.js",
     "public/assets/past-papers/2009/01-1.png",
     "public/assets/past-papers/2009/02-1.png",
     "public/assets/past-papers/2009/03-1.png",

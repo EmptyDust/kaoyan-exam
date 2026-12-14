@@ -1,0 +1,715 @@
+{
+  "updated_at": "2026-12-14",
+  "papers": [
+    {
+      "subject": "408",
+      "year": 2026,
+      "url": "https://github.com/DzmingLi/408-official-resources/releases/download/pdf-latest/2026.pdf",
+      "source": "https://github.com/DzmingLi/408-official-resources",
+      "contains_answers": false,
+      "source_format": "community_rebuild",
+      "coverage_note": "按大纲真题转录重排版",
+      "file": "/local-papers/408-2026.pdf",
+      "sha256": "d7cff58e46b2b41e7f06d2ac64548bdc30f38c0aef5eaf0997deb430ac0298af"
+    },
+    {
+      "subject": "408",
+      "year": 2025,
+      "url": "https://raw.githubusercontent.com/neville-studio/408-exam-paper/2d481c457e8b9386f512e1a818b7df0f92888ba8/papers-rebuild/2025.pdf",
+      "source": "https://github.com/neville-studio/408-exam-paper",
+      "upstream_commit": "2d481c457e8b9386f512e1a818b7df0f92888ba8",
+      "contains_answers": false,
+      "source_format": "community_rebuild",
+      "coverage_note": "社区转录重排版",
+      "file": "/local-papers/408-2025.pdf",
+      "sha256": "28f4fd31bb5ee1a72a839c939b713ef1729271e676d99291df0df26f8ef90b37"
+    },
+    {
+      "subject": "408",
+      "year": 2024,
+      "url": "https://raw.githubusercontent.com/neville-studio/408-exam-paper/2d481c457e8b9386f512e1a818b7df0f92888ba8/papers-rebuild/2024.pdf",
+      "source": "https://github.com/neville-studio/408-exam-paper",
+      "upstream_commit": "2d481c457e8b9386f512e1a818b7df0f92888ba8",
+      "contains_answers": false,
+      "source_format": "community_rebuild",
+      "coverage_note": "社区转录重排版",
+      "file": "/local-papers/408-2024.pdf",
+      "sha256": "12b00d267c59232e763d94341b05823e73ecda732694686775d48c27142151f1"
+    },
+    {
+      "subject": "408",
+      "year": 2023,
+      "url": "https://raw.githubusercontent.com/neville-studio/408-exam-paper/2d481c457e8b9386f512e1a818b7df0f92888ba8/papers-rebuild/2023.pdf",
+      "source": "https://github.com/neville-studio/408-exam-paper",
+      "upstream_commit": "2d481c457e8b9386f512e1a818b7df0f92888ba8",
+      "contains_answers": false,
+      "source_format": "community_rebuild",
+      "coverage_note": "社区转录重排版",
+      "file": "/local-papers/408-2023.pdf",
+      "sha256": "4c061880c25df3827374406426a315ec170270ac4b5c900de3dae5a5849b9cd5"
+    },
+    {
+      "subject": "408",
+      "year": 2022,
+      "url": "https://raw.githubusercontent.com/neville-studio/408-exam-paper/2d481c457e8b9386f512e1a818b7df0f92888ba8/papers-rebuild/2022.pdf",
+      "source": "https://github.com/neville-studio/408-exam-paper",
+      "upstream_commit": "2d481c457e8b9386f512e1a818b7df0f92888ba8",
+      "contains_answers": false,
+      "source_format": "community_rebuild",
+      "coverage_note": "社区转录重排版",
+      "file": "/local-papers/408-2022.pdf",
+      "sha256": "6850a0c624b1ec419114ed9f366cdab0b9bd7e3ad00375ba5a9dba7a3a76eecb"
+    },
+    {
+      "subject": "408",
+      "year": 2021,
+      "url": "https://raw.githubusercontent.com/neville-studio/408-exam-paper/2d481c457e8b9386f512e1a818b7df0f92888ba8/papers-rebuild/2021.pdf",
+      "source": "https://github.com/neville-studio/408-exam-paper",
+      "upstream_commit": "2d481c457e8b9386f512e1a818b7df0f92888ba8",
+      "contains_answers": false,
+      "source_format": "community_rebuild",
+      "coverage_note": "社区转录重排版",
+      "file": "/local-papers/408-2021.pdf",
+      "sha256": "d26b51a98a162c1239df3aded10dba92fc94886090e044393bab2ed840fb7ea3"
+    },
+    {
+      "subject": "408",
+      "year": 2020,
+      "url": "https://raw.githubusercontent.com/neville-studio/408-exam-paper/2d481c457e8b9386f512e1a818b7df0f92888ba8/papers-rebuild/2020.pdf",
+      "source": "https://github.com/neville-studio/408-exam-paper",
+      "upstream_commit": "2d481c457e8b9386f512e1a818b7df0f92888ba8",
+      "contains_answers": false,
+      "source_format": "community_rebuild",
+      "coverage_note": "社区转录重排版",
+      "file": "/local-papers/408-2020.pdf",
+      "sha256": "3471eff98676125de3bc5f9b5eb9113cdf3388d13f86e02aba93b22402164401"
+    },
+    {
+      "subject": "408",
+      "year": 2019,
+      "url": "https://raw.githubusercontent.com/neville-studio/408-exam-paper/2d481c457e8b9386f512e1a818b7df0f92888ba8/papers-rebuild/2019.pdf",
+      "source": "https://github.com/neville-studio/408-exam-paper",
+      "upstream_commit": "2d481c457e8b9386f512e1a818b7df0f92888ba8",
+      "contains_answers": false,
+      "source_format": "community_rebuild",
+      "coverage_note": "社区转录重排版",
+      "file": "/local-papers/408-2019.pdf",
+      "sha256": "46e45d5c4bb5afce467e6cd0228fa64c90ab2ceb138e2f8b17a9eb0747542057"
+    },
+    {
+      "subject": "408",
+      "year": 2018,
+      "url": "https://raw.githubusercontent.com/neville-studio/408-exam-paper/2d481c457e8b9386f512e1a818b7df0f92888ba8/papers-rebuild/2018.pdf",
+      "source": "https://github.com/neville-studio/408-exam-paper",
+      "upstream_commit": "2d481c457e8b9386f512e1a818b7df0f92888ba8",
+      "contains_answers": false,
+      "source_format": "community_rebuild",
+      "coverage_note": "社区转录重排版",
+      "file": "/local-papers/408-2018.pdf",
+      "sha256": "1f47b4d36458b68d261f8e58b459fc5bf7b5fba3da40075f8ade36faeb7ec5ec"
+    },
+    {
+      "subject": "408",
+      "year": 2017,
+      "url": "https://raw.githubusercontent.com/neville-studio/408-exam-paper/2d481c457e8b9386f512e1a818b7df0f92888ba8/papers-rebuild/2017.pdf",
+      "source": "https://github.com/neville-studio/408-exam-paper",
+      "upstream_commit": "2d481c457e8b9386f512e1a818b7df0f92888ba8",
+      "contains_answers": false,
+      "source_format": "community_rebuild",
+      "coverage_note": "社区转录重排版",
+      "file": "/local-papers/408-2017.pdf",
+      "sha256": "be9d174cfb6018c945066c94aa501675be4f3106a187037ab26757823fb51715"
+    },
+    {
+      "subject": "408",
+      "year": 2016,
+      "url": "https://raw.githubusercontent.com/neville-studio/408-exam-paper/2d481c457e8b9386f512e1a818b7df0f92888ba8/papers-rebuild/2016.pdf",
+      "source": "https://github.com/neville-studio/408-exam-paper",
+      "upstream_commit": "2d481c457e8b9386f512e1a818b7df0f92888ba8",
+      "contains_answers": false,
+      "source_format": "community_rebuild",
+      "coverage_note": "社区转录重排版",
+      "file": "/local-papers/408-2016.pdf",
+      "sha256": "727216ad7a903fa94bd8d596fecc43f4d6a731c49c3757ff638b48314d5eb9be"
+    },
+    {
+      "subject": "408",
+      "year": 2015,
+      "url": "https://raw.githubusercontent.com/neville-studio/408-exam-paper/2d481c457e8b9386f512e1a818b7df0f92888ba8/papers-rebuild/2015.pdf",
+      "source": "https://github.com/neville-studio/408-exam-paper",
+      "upstream_commit": "2d481c457e8b9386f512e1a818b7df0f92888ba8",
+      "contains_answers": false,
+      "source_format": "community_rebuild",
+      "coverage_note": "社区转录重排版",
+      "file": "/local-papers/408-2015.pdf",
+      "sha256": "8cf2a777421d0f9b2515e90a4cd3582f072150cdcdce9b8ce09bf543c7994abb"
+    },
+    {
+      "subject": "408",
+      "year": 2014,
+      "url": "https://raw.githubusercontent.com/neville-studio/408-exam-paper/2d481c457e8b9386f512e1a818b7df0f92888ba8/papers-rebuild/2014.pdf",
+      "source": "https://github.com/neville-studio/408-exam-paper",
+      "upstream_commit": "2d481c457e8b9386f512e1a818b7df0f92888ba8",
+      "contains_answers": false,
+      "source_format": "community_rebuild",
+      "coverage_note": "社区转录重排版",
+      "file": "/local-papers/408-2014.pdf",
+      "sha256": "ae9a35cdf1e765cc80e4a14e4c15bc6ba9ceabcde1cb1f65d0c839d7a3f4f3c0"
+    },
+    {
+      "subject": "408",
+      "year": 2013,
+      "url": "https://raw.githubusercontent.com/neville-studio/408-exam-paper/2d481c457e8b9386f512e1a818b7df0f92888ba8/papers-rebuild/2013.pdf",
+      "source": "https://github.com/neville-studio/408-exam-paper",
+      "upstream_commit": "2d481c457e8b9386f512e1a818b7df0f92888ba8",
+      "contains_answers": false,
+      "source_format": "community_rebuild",
+      "coverage_note": "社区转录重排版",
+      "file": "/local-papers/408-2013.pdf",
+      "sha256": "d514c3080e05bd73d12148dbe91ce850d67964a8fd0a3fc64174e3369b6dcf41"
+    },
+    {
+      "subject": "408",
+      "year": 2012,
+      "url": "https://raw.githubusercontent.com/neville-studio/408-exam-paper/2d481c457e8b9386f512e1a818b7df0f92888ba8/papers-rebuild/2012.pdf",
+      "source": "https://github.com/neville-studio/408-exam-paper",
+      "upstream_commit": "2d481c457e8b9386f512e1a818b7df0f92888ba8",
+      "contains_answers": false,
+      "source_format": "community_rebuild",
+      "coverage_note": "社区转录重排版",
+      "file": "/local-papers/408-2012.pdf",
+      "sha256": "63f7ba2f6cf8b10da27eb7ed8b30f87f6edfa918ec3fedad38de82d6d8355fe9"
+    },
+    {
+      "subject": "408",
+      "year": 2011,
+      "url": "https://raw.githubusercontent.com/neville-studio/408-exam-paper/2d481c457e8b9386f512e1a818b7df0f92888ba8/papers-rebuild/2011.pdf",
+      "source": "https://github.com/neville-studio/408-exam-paper",
+      "upstream_commit": "2d481c457e8b9386f512e1a818b7df0f92888ba8",
+      "contains_answers": false,
+      "source_format": "community_rebuild",
+      "coverage_note": "社区转录重排版",
+      "file": "/local-papers/408-2011.pdf",
+      "sha256": "bd65487c3a2a55a2dd822560d91e2ad42439b48dd5e42adf814f22152d44de4d"
+    },
+    {
+      "subject": "408",
+      "year": 2010,
+      "url": "https://raw.githubusercontent.com/neville-studio/408-exam-paper/2d481c457e8b9386f512e1a818b7df0f92888ba8/papers-rebuild/2010.pdf",
+      "source": "https://github.com/neville-studio/408-exam-paper",
+      "upstream_commit": "2d481c457e8b9386f512e1a818b7df0f92888ba8",
+      "contains_answers": false,
+      "source_format": "community_rebuild",
+      "coverage_note": "社区转录重排版",
+      "file": "/local-papers/408-2010.pdf",
+      "sha256": "0c744666761bc9d4870862927c9649683ce7a7d9954d75e5ef05b60a7388ed6e"
+    },
+    {
+      "subject": "408",
+      "year": 2009,
+      "url": "https://raw.githubusercontent.com/neville-studio/408-exam-paper/2d481c457e8b9386f512e1a818b7df0f92888ba8/papers-rebuild/2009.pdf",
+      "source": "https://github.com/neville-studio/408-exam-paper",
+      "upstream_commit": "2d481c457e8b9386f512e1a818b7df0f92888ba8",
+      "contains_answers": false,
+      "source_format": "community_rebuild",
+      "coverage_note": "社区转录重排版",
+      "file": "/local-papers/408-2009.pdf",
+      "sha256": "222dfedecf96d36ce036b7671e004fc48c8c5a173d28d87e8f36e9d2c9d6f7b9"
+    },
+    {
+      "subject": "english1",
+      "year": 2026,
+      "url": "https://raw.githubusercontent.com/Destinnnnn/kaoyan-english-1-2005-2026/90b39d12d0d801585efed6ece63662a3d3e77a0a/%E7%9C%9F%E9%A2%98/2026%E5%B9%B4%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%B8%80%E7%9C%9F%E9%A2%98.pdf",
+      "source": "https://github.com/Destinnnnn/kaoyan-english-1-2005-2026",
+      "contains_answers": false,
+      "upstream_commit": "90b39d12d0d801585efed6ece63662a3d3e77a0a",
+      "file": "/local-papers/english1-2026.pdf",
+      "sha256": "df5647a6e9d6e11c1fc40867d647b56f0e35a5067c7ba2637997d99d72adac1a"
+    },
+    {
+      "subject": "english1",
+      "year": 2025,
+      "url": "https://raw.githubusercontent.com/Destinnnnn/kaoyan-english-1-2005-2026/90b39d12d0d801585efed6ece63662a3d3e77a0a/%E7%9C%9F%E9%A2%98/2025%E5%B9%B4%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%B8%80%E7%9C%9F%E9%A2%98.pdf",
+      "source": "https://github.com/Destinnnnn/kaoyan-english-1-2005-2026",
+      "contains_answers": false,
+      "upstream_commit": "90b39d12d0d801585efed6ece63662a3d3e77a0a",
+      "file": "/local-papers/english1-2025.pdf",
+      "sha256": "019b369a53fff9b9a9917b6e5dce88f68e96eefed020eec05f15dbad64469c03"
+    },
+    {
+      "subject": "english1",
+      "year": 2024,
+      "url": "https://raw.githubusercontent.com/Destinnnnn/kaoyan-english-1-2005-2026/90b39d12d0d801585efed6ece63662a3d3e77a0a/%E7%9C%9F%E9%A2%98/2024%E5%B9%B4%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%B8%80%E7%9C%9F%E9%A2%98.pdf",
+      "source": "https://github.com/Destinnnnn/kaoyan-english-1-2005-2026",
+      "contains_answers": false,
+      "upstream_commit": "90b39d12d0d801585efed6ece63662a3d3e77a0a",
+      "file": "/local-papers/english1-2024.pdf",
+      "sha256": "4a1f2ef37c2470c6719c84c23d334b7b3921b4ce565eade6805bcb457f3da092"
+    },
+    {
+      "subject": "english1",
+      "year": 2023,
+      "url": "https://raw.githubusercontent.com/Destinnnnn/kaoyan-english-1-2005-2026/90b39d12d0d801585efed6ece63662a3d3e77a0a/%E7%9C%9F%E9%A2%98/2023%E5%B9%B4%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%B8%80%E7%9C%9F%E9%A2%98.pdf",
+      "source": "https://github.com/Destinnnnn/kaoyan-english-1-2005-2026",
+      "contains_answers": false,
+      "upstream_commit": "90b39d12d0d801585efed6ece63662a3d3e77a0a",
+      "file": "/local-papers/english1-2023.pdf",
+      "sha256": "0b140886f70339bb5d4b4053460008729e1a401e11ea38f2b17509df3cba59f6"
+    },
+    {
+      "subject": "english1",
+      "year": 2022,
+      "url": "https://raw.githubusercontent.com/Destinnnnn/kaoyan-english-1-2005-2026/90b39d12d0d801585efed6ece63662a3d3e77a0a/%E7%9C%9F%E9%A2%98/2022%E5%B9%B4%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%B8%80%E7%9C%9F%E9%A2%98.pdf",
+      "source": "https://github.com/Destinnnnn/kaoyan-english-1-2005-2026",
+      "contains_answers": false,
+      "upstream_commit": "90b39d12d0d801585efed6ece63662a3d3e77a0a",
+      "file": "/local-papers/english1-2022.pdf",
+      "sha256": "2edf411b1afbcd5625150e6bfc83138951a15f9f1cb2f4b2b3e223a5a35571f4"
+    },
+    {
+      "subject": "english1",
+      "year": 2021,
+      "url": "https://raw.githubusercontent.com/Destinnnnn/kaoyan-english-1-2005-2026/90b39d12d0d801585efed6ece63662a3d3e77a0a/%E7%9C%9F%E9%A2%98/2021%E5%B9%B4%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%B8%80%E7%9C%9F%E9%A2%98.pdf",
+      "source": "https://github.com/Destinnnnn/kaoyan-english-1-2005-2026",
+      "contains_answers": false,
+      "upstream_commit": "90b39d12d0d801585efed6ece63662a3d3e77a0a",
+      "file": "/local-papers/english1-2021.pdf",
+      "sha256": "422cb57e1f703b2c1b9942db9df74f4fa6291cb6af7d8af03eaa3e9ba51bea65"
+    },
+    {
+      "subject": "english1",
+      "year": 2020,
+      "url": "https://raw.githubusercontent.com/Destinnnnn/kaoyan-english-1-2005-2026/90b39d12d0d801585efed6ece63662a3d3e77a0a/%E7%9C%9F%E9%A2%98/2020%E5%B9%B4%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%B8%80%E7%9C%9F%E9%A2%98.pdf",
+      "source": "https://github.com/Destinnnnn/kaoyan-english-1-2005-2026",
+      "contains_answers": false,
+      "upstream_commit": "90b39d12d0d801585efed6ece63662a3d3e77a0a",
+      "file": "/local-papers/english1-2020.pdf",
+      "sha256": "eb0fa0a5725e2ad9f0b2089f591c31e7f404d28570703169e0b17687747aea7d"
+    },
+    {
+      "subject": "english1",
+      "year": 2019,
+      "url": "https://raw.githubusercontent.com/Destinnnnn/kaoyan-english-1-2005-2026/90b39d12d0d801585efed6ece63662a3d3e77a0a/%E7%9C%9F%E9%A2%98/2019%E5%B9%B4%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%B8%80%E7%9C%9F%E9%A2%98.pdf",
+      "source": "https://github.com/Destinnnnn/kaoyan-english-1-2005-2026",
+      "contains_answers": false,
+      "upstream_commit": "90b39d12d0d801585efed6ece63662a3d3e77a0a",
+      "file": "/local-papers/english1-2019.pdf",
+      "sha256": "79d5840239240092264ae31b4b641bb6d3ff2131e08d9cd7b9ae4bbc69c27941"
+    },
+    {
+      "subject": "english1",
+      "year": 2018,
+      "url": "https://raw.githubusercontent.com/Destinnnnn/kaoyan-english-1-2005-2026/90b39d12d0d801585efed6ece63662a3d3e77a0a/%E7%9C%9F%E9%A2%98/2018%E5%B9%B4%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%B8%80%E7%9C%9F%E9%A2%98.pdf",
+      "source": "https://github.com/Destinnnnn/kaoyan-english-1-2005-2026",
+      "contains_answers": false,
+      "upstream_commit": "90b39d12d0d801585efed6ece63662a3d3e77a0a",
+      "file": "/local-papers/english1-2018.pdf",
+      "sha256": "c7b0c7efee3a1b45806659c9099e01fa09fa520f2f1aaa16a68af4c87e8f0047"
+    },
+    {
+      "subject": "english1",
+      "year": 2017,
+      "url": "https://raw.githubusercontent.com/Destinnnnn/kaoyan-english-1-2005-2026/90b39d12d0d801585efed6ece63662a3d3e77a0a/%E7%9C%9F%E9%A2%98/2017%E5%B9%B4%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%B8%80%E7%9C%9F%E9%A2%98.pdf",
+      "source": "https://github.com/Destinnnnn/kaoyan-english-1-2005-2026",
+      "contains_answers": false,
+      "upstream_commit": "90b39d12d0d801585efed6ece63662a3d3e77a0a",
+      "file": "/local-papers/english1-2017.pdf",
+      "sha256": "cfee114d60f42a8217cfb110b75484167a590a28b6bc570cbe357fa85f981b43"
+    },
+    {
+      "subject": "english1",
+      "year": 2016,
+      "url": "https://raw.githubusercontent.com/Destinnnnn/kaoyan-english-1-2005-2026/90b39d12d0d801585efed6ece63662a3d3e77a0a/%E7%9C%9F%E9%A2%98/2016%E5%B9%B4%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%B8%80%E7%9C%9F%E9%A2%98.pdf",
+      "source": "https://github.com/Destinnnnn/kaoyan-english-1-2005-2026",
+      "contains_answers": false,
+      "upstream_commit": "90b39d12d0d801585efed6ece63662a3d3e77a0a",
+      "file": "/local-papers/english1-2016.pdf",
+      "sha256": "b1358504fc1c7d6b74e7ad9fae2cb8b346725dee1b69f476c13281330d92932a"
+    },
+    {
+      "subject": "english1",
+      "year": 2015,
+      "url": "https://raw.githubusercontent.com/Destinnnnn/kaoyan-english-1-2005-2026/90b39d12d0d801585efed6ece63662a3d3e77a0a/%E7%9C%9F%E9%A2%98/2015%E5%B9%B4%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%B8%80%E7%9C%9F%E9%A2%98.pdf",
+      "source": "https://github.com/Destinnnnn/kaoyan-english-1-2005-2026",
+      "contains_answers": false,
+      "upstream_commit": "90b39d12d0d801585efed6ece63662a3d3e77a0a",
+      "file": "/local-papers/english1-2015.pdf",
+      "sha256": "1feadabbd01ff26ba167b6bdee2af0c31bed3d05f2c230d9565ff1a246bf3234"
+    },
+    {
+      "subject": "english1",
+      "year": 2014,
+      "url": "https://raw.githubusercontent.com/Destinnnnn/kaoyan-english-1-2005-2026/90b39d12d0d801585efed6ece63662a3d3e77a0a/%E7%9C%9F%E9%A2%98/2014%E5%B9%B4%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%B8%80%E7%9C%9F%E9%A2%98.pdf",
+      "source": "https://github.com/Destinnnnn/kaoyan-english-1-2005-2026",
+      "contains_answers": false,
+      "upstream_commit": "90b39d12d0d801585efed6ece63662a3d3e77a0a",
+      "file": "/local-papers/english1-2014.pdf",
+      "sha256": "e183d3fa01363c13d4faa6b86814f2e1e0b6af510c9ad98d4d14f21354410b9b"
+    },
+    {
+      "subject": "english1",
+      "year": 2013,
+      "url": "https://raw.githubusercontent.com/Destinnnnn/kaoyan-english-1-2005-2026/90b39d12d0d801585efed6ece63662a3d3e77a0a/%E7%9C%9F%E9%A2%98/2013%E5%B9%B4%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%B8%80%E7%9C%9F%E9%A2%98.pdf",
+      "source": "https://github.com/Destinnnnn/kaoyan-english-1-2005-2026",
+      "contains_answers": false,
+      "upstream_commit": "90b39d12d0d801585efed6ece63662a3d3e77a0a",
+      "file": "/local-papers/english1-2013.pdf",
+      "sha256": "aed5841767e3864cb28b0f3ff9aa6358b684f3334d3bce218a15a3569641de87"
+    },
+    {
+      "subject": "english1",
+      "year": 2012,
+      "url": "https://raw.githubusercontent.com/Destinnnnn/kaoyan-english-1-2005-2026/90b39d12d0d801585efed6ece63662a3d3e77a0a/%E7%9C%9F%E9%A2%98/2012%E5%B9%B4%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%B8%80%E7%9C%9F%E9%A2%98.pdf",
+      "source": "https://github.com/Destinnnnn/kaoyan-english-1-2005-2026",
+      "contains_answers": false,
+      "upstream_commit": "90b39d12d0d801585efed6ece63662a3d3e77a0a",
+      "file": "/local-papers/english1-2012.pdf",
+      "sha256": "0bcb9b1593f5a80aa255a7eef0ec4b03ff6b8b7162915f3edfc6fb8437ff44cf"
+    },
+    {
+      "subject": "english1",
+      "year": 2011,
+      "url": "https://raw.githubusercontent.com/Destinnnnn/kaoyan-english-1-2005-2026/90b39d12d0d801585efed6ece63662a3d3e77a0a/%E7%9C%9F%E9%A2%98/2011%E5%B9%B4%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%B8%80%E7%9C%9F%E9%A2%98.pdf",
+      "source": "https://github.com/Destinnnnn/kaoyan-english-1-2005-2026",
+      "contains_answers": false,
+      "upstream_commit": "90b39d12d0d801585efed6ece63662a3d3e77a0a",
+      "file": "/local-papers/english1-2011.pdf",
+      "sha256": "45411127c9ee1293253cc97d6aab5703127d053337554a11a3a69ef74a008c68"
+    },
+    {
+      "subject": "english1",
+      "year": 2010,
+      "url": "https://raw.githubusercontent.com/Destinnnnn/kaoyan-english-1-2005-2026/90b39d12d0d801585efed6ece63662a3d3e77a0a/%E7%9C%9F%E9%A2%98/2010%E5%B9%B4%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%B8%80%E7%9C%9F%E9%A2%98.pdf",
+      "source": "https://github.com/Destinnnnn/kaoyan-english-1-2005-2026",
+      "contains_answers": false,
+      "upstream_commit": "90b39d12d0d801585efed6ece63662a3d3e77a0a",
+      "file": "/local-papers/english1-2010.pdf",
+      "sha256": "d1c9607e1e78d1cd4ae8a2461740a0c195e043d76b56cefc4a3c72f9d3bf6995"
+    },
+    {
+      "subject": "math1",
+      "year": 2026,
+      "url": "https://raw.githubusercontent.com/fjw345/mathonline/88a784403ccf8acb8161b6c43142116b88a62b6f/resource/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%20%28%E4%B8%80%29%20%E7%9C%9F%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90%EF%BC%881987-2026%EF%BC%89/2026%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E7%9C%9F%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%EF%BC%88%E6%95%B0%E4%B8%80%EF%BC%89/26%E6%95%B0%E4%B8%80%E7%9C%9F%E9%A2%98.pdf",
+      "source": "https://github.com/fjw345/mathonline",
+      "contains_answers": false,
+      "file": "/local-papers/math1-2026.pdf",
+      "sha256": "73adc808f1228b5d65ce1419a884219c101a6349f6c120ce1a01131fc6cccb67"
+    },
+    {
+      "subject": "math1",
+      "year": 2025,
+      "url": "https://raw.githubusercontent.com/fjw345/mathonline/88a784403ccf8acb8161b6c43142116b88a62b6f/resource/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%20%28%E4%B8%80%29%20%E7%9C%9F%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90%EF%BC%881987-2026%EF%BC%89/2025%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89%E7%9C%9F%E9%A2%98%E8%AF%95%E5%8D%B7%E5%8F%8A%E8%A7%A3%E6%9E%90%E8%AF%A6%E7%BB%86%E7%89%88.pdf",
+      "source": "https://github.com/fjw345/mathonline",
+      "contains_answers": true,
+      "file": "/local-papers/math1-2025.pdf",
+      "sha256": "6353d8b12315c9236cf35f030969d083557447e4bf8696cfa190bed7015a03ae"
+    },
+    {
+      "subject": "math1",
+      "year": 2024,
+      "url": "https://raw.githubusercontent.com/fjw345/mathonline/88a784403ccf8acb8161b6c43142116b88a62b6f/resource/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%20%28%E4%B8%80%29%20%E7%9C%9F%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90%EF%BC%881987-2026%EF%BC%89/2021-2024%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89%E7%9C%9F%E9%A2%98%2B%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2024%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E4%B8%80%E7%9C%9F%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
+      "source": "https://github.com/fjw345/mathonline",
+      "contains_answers": true,
+      "file": "/local-papers/math1-2024.pdf",
+      "sha256": "e96120aa9badaa6b9047ab79089b1cb662c2ad0924a066bed38a303aeaabcded"
+    },
+    {
+      "subject": "math1",
+      "year": 2023,
+      "url": "https://raw.githubusercontent.com/fjw345/mathonline/88a784403ccf8acb8161b6c43142116b88a62b6f/resource/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%20%28%E4%B8%80%29%20%E7%9C%9F%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90%EF%BC%881987-2026%EF%BC%89/2021-2024%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89%E7%9C%9F%E9%A2%98%2B%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2023%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E4%B8%80%E7%9C%9F%E9%A2%98%E5%8F%8A%E8%A7%A3%E6%9E%90.pdf",
+      "source": "https://github.com/fjw345/mathonline",
+      "contains_answers": true,
+      "file": "/local-papers/math1-2023.pdf",
+      "sha256": "e2516598d0147f4790cf4ebd09ea79fb9544df935b6b6d9dadd9be52e2a62cf2"
+    },
+    {
+      "subject": "math1",
+      "year": 2022,
+      "url": "https://raw.githubusercontent.com/fjw345/mathonline/88a784403ccf8acb8161b6c43142116b88a62b6f/resource/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%20%28%E4%B8%80%29%20%E7%9C%9F%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90%EF%BC%881987-2026%EF%BC%89/2021-2024%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89%E7%9C%9F%E9%A2%98%2B%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2022%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%28%E5%8D%B7%E4%B8%80%29%E7%9C%9F%E9%A2%98%2B%E7%AD%94%E6%A1%88.pdf",
+      "source": "https://github.com/fjw345/mathonline",
+      "contains_answers": true,
+      "file": "/local-papers/math1-2022.pdf",
+      "sha256": "1a741fbb146a8f0db057df1e4581d4a148b77a82f75d3a050c94785eab19273b"
+    },
+    {
+      "subject": "math1",
+      "year": 2021,
+      "url": "https://raw.githubusercontent.com/fjw345/mathonline/88a784403ccf8acb8161b6c43142116b88a62b6f/resource/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%20%28%E4%B8%80%29%20%E7%9C%9F%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90%EF%BC%881987-2026%EF%BC%89/2021-2024%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89%E7%9C%9F%E9%A2%98%2B%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2021%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E4%B8%80%E7%9C%9F%E9%A2%98%EF%BC%88%E5%90%AB%E8%A7%A3%E6%9E%90%EF%BC%89.pdf",
+      "source": "https://github.com/fjw345/mathonline",
+      "contains_answers": true,
+      "file": "/local-papers/math1-2021.pdf",
+      "sha256": "8fd095493cb621f497a5f30d0b36f73e7b94071d8cd650687bac812618fe0e65"
+    },
+    {
+      "subject": "math1",
+      "year": 2020,
+      "url": "https://raw.githubusercontent.com/fjw345/mathonline/88a784403ccf8acb8161b6c43142116b88a62b6f/resource/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%20%28%E4%B8%80%29%20%E7%9C%9F%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90%EF%BC%881987-2026%EF%BC%89/2017-2020%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%EF%BC%88%E4%B8%80%EF%BC%89%E7%9C%9F%E9%A2%98%2B%E7%AD%94%E6%A1%88%E8%A7%A3%E6%9E%90/2020%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E4%B8%80%E7%9C%9F%E9%A2%98.pdf",
+      "source": "https://github.com/fjw345/mathonline",
+      "contains_answers": false,
+      "file": "/local-papers/math1-2020.pdf",
+      "sha256": "dc30319f16ec90106b1a1f70e64c9cc7d861f319133e409cc83c30cf72e804e3"
+    },
+    {
+      "subject": "math1",
+      "year": 2019,
+      "url": "https://wuli.wiki/files/fc96a92b2b2c6495.pdf#page=2",
+      "source": "https://wuli.wiki/files/fc96a92b2b2c6495.pdf",
+      "contains_answers": false,
+      "combined": true,
+      "file": "/local-papers/math1-2019.pdf",
+      "sha256": "d965c49ce2ed8c8befd0a1fa838e68e52eea13ea1f55ced65e5a7f5adf03114a"
+    },
+    {
+      "subject": "math1",
+      "year": 2018,
+      "url": "https://wuli.wiki/files/fc96a92b2b2c6495.pdf#page=6",
+      "source": "https://wuli.wiki/files/fc96a92b2b2c6495.pdf",
+      "contains_answers": false,
+      "combined": true,
+      "file": "/local-papers/math1-2018.pdf",
+      "sha256": "454ff2b20476a56013264acec245fcd038ffdac3443aac10e68688f398cab5a9"
+    },
+    {
+      "subject": "math1",
+      "year": 2017,
+      "url": "https://wuli.wiki/files/fc96a92b2b2c6495.pdf#page=9",
+      "source": "https://wuli.wiki/files/fc96a92b2b2c6495.pdf",
+      "contains_answers": false,
+      "combined": true,
+      "file": "/local-papers/math1-2017.pdf",
+      "sha256": "5ce41670e7e52a365588cf6dafd6b31faf0eb4e94303ab7491f44382aa40fd0b"
+    },
+    {
+      "subject": "math1",
+      "year": 2016,
+      "url": "https://wuli.wiki/files/fc96a92b2b2c6495.pdf#page=13",
+      "source": "https://wuli.wiki/files/fc96a92b2b2c6495.pdf",
+      "contains_answers": false,
+      "combined": true,
+      "file": "/local-papers/math1-2016.pdf",
+      "sha256": "95f01f7147d15d0e8222f66276f5aa96a4c41f7c51907116f07bbe30440e0fa9"
+    },
+    {
+      "subject": "math1",
+      "year": 2015,
+      "url": "https://wuli.wiki/files/fc96a92b2b2c6495.pdf#page=17",
+      "source": "https://wuli.wiki/files/fc96a92b2b2c6495.pdf",
+      "contains_answers": false,
+      "combined": true,
+      "file": "/local-papers/math1-2015.pdf",
+      "sha256": "0a225a1252b25288c8bbeeb4949096ce1fff23333b1eb04ce8d115df280d023e"
+    },
+    {
+      "subject": "math1",
+      "year": 2014,
+      "url": "https://wuli.wiki/files/fc96a92b2b2c6495.pdf#page=21",
+      "source": "https://wuli.wiki/files/fc96a92b2b2c6495.pdf",
+      "contains_answers": false,
+      "combined": true,
+      "file": "/local-papers/math1-2014.pdf",
+      "sha256": "68ebc89b075aa5c2d399e9b4a41279294dd97b9def48fe461d5198bc33bcece7"
+    },
+    {
+      "subject": "math1",
+      "year": 2013,
+      "url": "https://wuli.wiki/files/fc96a92b2b2c6495.pdf#page=25",
+      "source": "https://wuli.wiki/files/fc96a92b2b2c6495.pdf",
+      "contains_answers": false,
+      "combined": true,
+      "file": "/local-papers/math1-2013.pdf",
+      "sha256": "1e92f55296fc9e23243d40fa1df212990e7cac897b8ba5bafe68f9cc445a075e"
+    },
+    {
+      "subject": "math1",
+      "year": 2012,
+      "url": "https://wuli.wiki/files/fc96a92b2b2c6495.pdf#page=29",
+      "source": "https://wuli.wiki/files/fc96a92b2b2c6495.pdf",
+      "contains_answers": false,
+      "combined": true,
+      "file": "/local-papers/math1-2012.pdf",
+      "sha256": "1a4d9a600c728849ae11f63fb85cb22216ec194e426e8df34b9f00ef4bb35cd0"
+    },
+    {
+      "subject": "math1",
+      "year": 2011,
+      "url": "https://wuli.wiki/files/fc96a92b2b2c6495.pdf#page=33",
+      "source": "https://wuli.wiki/files/fc96a92b2b2c6495.pdf",
+      "contains_answers": false,
+      "combined": true,
+      "file": "/local-papers/math1-2011.pdf",
+      "sha256": "ccd07cb39d4122aef7f69c990c15dfab1b1b61ed66d54b53ca8fe83c0fe3fd08"
+    },
+    {
+      "subject": "math1",
+      "year": 2010,
+      "url": "https://wuli.wiki/files/fc96a92b2b2c6495.pdf#page=37",
+      "source": "https://wuli.wiki/files/fc96a92b2b2c6495.pdf",
+      "contains_answers": false,
+      "combined": true,
+      "file": "/local-papers/math1-2010.pdf",
+      "sha256": "69f293a1896a0ee2bb861b380b26ae51b7d58064e5f1c462fc395d3ffb5dcd96"
+    },
+    {
+      "subject": "politics",
+      "year": 2026,
+      "url": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+      "source": "https://static.kaoyan.cn/file/question/2025/12/20/e42f4c7191a84bde7b9688900c790a1a.pdf",
+      "file": "/local-papers/politics-2026.pdf",
+      "sha256": "ed008fc478bcb9eefdbba7f1872515c9aa7d920fdbb8d091686a71a90efd713e",
+      "contains_answers": true
+    },
+    {
+      "subject": "politics",
+      "year": 2025,
+      "url": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+      "source": "https://static.kaoyan.cn/file/question/2024/12/21/91b7a7b452c6b960d9259771b7812992.pdf",
+      "file": "/local-papers/politics-2025.pdf",
+      "sha256": "eedd267b7b4383118c8ac195592b0b26ac59c02c2c4d4ab0edfd043de67e040e",
+      "contains_answers": true
+    },
+    {
+      "subject": "politics",
+      "year": 2024,
+      "url": "https://szb.ztbu.edu.cn/attachment/sites/item/2025_06/03_17/5d686b973abe5381.pdf",
+      "source": "https://szb.ztbu.edu.cn/attachment/sites/item/2025_06/03_17/5d686b973abe5381.pdf",
+      "file": "/local-papers/politics-2024.pdf",
+      "sha256": "601d7603630b8b49e2009333dc4cad43f2fa914df960327ae3f925f997425eaf",
+      "contains_answers": false
+    },
+    {
+      "subject": "politics",
+      "year": 2023,
+      "url": "https://szb.ztbu.edu.cn/attachment/sites/item/2025_06/03_17/148ebcad6cdfd251.pdf",
+      "source": "https://szb.ztbu.edu.cn/attachment/sites/item/2025_06/03_17/148ebcad6cdfd251.pdf",
+      "file": "/local-papers/politics-2023.pdf",
+      "sha256": "c8e9c9c159718bf84e79a757cee4f25486fecc7598ea310a1288f7b42cffea52",
+      "contains_answers": false
+    },
+    {
+      "subject": "politics",
+      "year": 2022,
+      "url": "https://szb.ztbu.edu.cn/attachment/sites/item/2025_06/03_17/dba47a0f0e542aa0.pdf",
+      "source": "https://szb.ztbu.edu.cn/attachment/sites/item/2025_06/03_17/dba47a0f0e542aa0.pdf",
+      "file": "/local-papers/politics-2022.pdf",
+      "sha256": "67c4c5e86f55eb49641889fe7dbc7ef8a53fba737ac11812312c7bcc60d9ee9e",
+      "contains_answers": false
+    },
+    {
+      "subject": "politics",
+      "year": 2021,
+      "url": "https://szb.ztbu.edu.cn/attachment/sites/item/2025_06/03_17/12a2177b1eec778a.pdf",
+      "source": "https://szb.ztbu.edu.cn/attachment/sites/item/2025_06/03_17/12a2177b1eec778a.pdf",
+      "file": "/local-papers/politics-2021.pdf",
+      "sha256": "b1abefb2a02e292eeedf666df06453d9086af4dac33ace2ff7e7eee24b73b665",
+      "contains_answers": false,
+      "coverage_note": "本文件部分材料为回忆整理；完整材料已在练习台补全。"
+    },
+    {
+      "subject": "politics",
+      "year": 2020,
+      "url": "https://szb.ztbu.edu.cn/attachment/sites/item/2025_06/03_17/fb8a3633a8df34d0.pdf",
+      "source": "https://szb.ztbu.edu.cn/attachment/sites/item/2025_06/03_17/fb8a3633a8df34d0.pdf",
+      "file": "/local-papers/politics-2020.pdf",
+      "sha256": "d97def3d70d1afc432797e1276c5b4bf0edf3b5b668978b5efc77b960529baec",
+      "contains_answers": false
+    },
+    {
+      "subject": "politics",
+      "year": 2019,
+      "url": "https://szb.ztbu.edu.cn/attachment/sites/item/2025_06/03_17/fe440afcb892077f.pdf",
+      "source": "https://szb.ztbu.edu.cn/attachment/sites/item/2025_06/03_17/fe440afcb892077f.pdf",
+      "file": "/local-papers/politics-2019.pdf",
+      "sha256": "d26870d27f5f3397d838b83b9f023ae885ccbd3a42d38fd5842c8eb952c09af7",
+      "contains_answers": false
+    },
+    {
+      "subject": "politics",
+      "year": 2018,
+      "url": "https://szb.ztbu.edu.cn/attachment/sites/item/2025_06/03_17/aa722ead55dc4dbc.pdf",
+      "source": "https://szb.ztbu.edu.cn/attachment/sites/item/2025_06/03_17/aa722ead55dc4dbc.pdf",
+      "file": "/local-papers/politics-2018.pdf",
+      "sha256": "70480930c83a800f54ecfe89a8bf5fd007c0d04cb5cd447046aa6d1ade7665fd",
+      "contains_answers": false
+    },
+    {
+      "subject": "politics",
+      "year": 2017,
+      "url": "https://szb.ztbu.edu.cn/attachment/sites/item/2025_06/03_17/ef7e656229b14ffe.pdf",
+      "source": "https://szb.ztbu.edu.cn/attachment/sites/item/2025_06/03_17/ef7e656229b14ffe.pdf",
+      "file": "/local-papers/politics-2017.pdf",
+      "sha256": "82e3fa748b7e5bb3990c7ab5cd3135b73e955999204c79b9f3ee94cbf8f92c5d",
+      "contains_answers": false
+    },
+    {
+      "subject": "politics",
+      "year": 2016,
+      "url": "https://szb.ztbu.edu.cn/attachment/sites/item/2025_06/03_17/52bc1b34ce1420ac.pdf",
+      "source": "https://szb.ztbu.edu.cn/attachment/sites/item/2025_06/03_17/52bc1b34ce1420ac.pdf",
+      "file": "/local-papers/politics-2016.pdf",
+      "sha256": "5d071599c10869213ee07014facb749ec5bd99c1cf9828133f8805a7cab06caa",
+      "contains_answers": false
+    },
+    {
+      "subject": "politics",
+      "year": 2015,
+      "url": "https://szb.ztbu.edu.cn/attachment/sites/item/2025_06/03_17/fd8d31fce1370441.pdf",
+      "source": "https://szb.ztbu.edu.cn/attachment/sites/item/2025_06/03_17/fd8d31fce1370441.pdf",
+      "file": "/local-papers/politics-2015.pdf",
+      "sha256": "b61fb56b4063cacc2f863b8877f90c8d911196ee2eb72e2556f70a4d6433d6b6",
+      "contains_answers": false
+    },
+    {
+      "subject": "politics",
+      "year": 2014,
+      "url": "https://szb.ztbu.edu.cn/attachment/sites/item/2025_06/03_17/80fce00922d3521e.pdf",
+      "source": "https://szb.ztbu.edu.cn/attachment/sites/item/2025_06/03_17/80fce00922d3521e.pdf",
+      "file": "/local-papers/politics-2014.pdf",
+      "sha256": "8986c3f6bfc070ff4714e07107f5764c254a87ef95cb950a46a84f43b37d619f",
+      "contains_answers": false
+    },
+    {
+      "subject": "politics",
+      "year": 2013,
+      "url": "https://download.kaoyan.com/kaoyan_xiazai_64470.html",
+      "source": "https://download.kaoyan.com/kaoyan_xiazai_64470.html",
+      "file": "/local-papers/politics-2013.pdf",
+      "sha256": "317bdfbd187618b08aae29bda872b5dc3701e24726029380993612c5c51c6c8f",
+      "contains_answers": false
+    },
+    {
+      "subject": "politics",
+      "year": 2012,
+      "url": "https://download.kaoyan.com/kaoyan_xiazai_45639.html",
+      "source": "https://download.kaoyan.com/kaoyan_xiazai_45639.html",
+      "file": "/local-papers/politics-2012.pdf",
+      "sha256": "96a63c3f00f8e7b961268774bbb15d0873baa7a8ce95bccdba452f5c141a6ad0",
+      "contains_answers": true
+    },
+    {
+      "subject": "politics",
+      "year": 2011,
+      "url": "https://download.kaoyan.com/kaoyan_xiazai_45376.html",
+      "source": "https://download.kaoyan.com/kaoyan_xiazai_45376.html",
+      "file": "/local-papers/politics-2011.pdf",
+      "sha256": "2954219408a0cd0d798a9f8759b8d9aba586476293872b7f7385cd75bbd37d64",
+      "contains_answers": true
+    },
+    {
+      "subject": "politics",
+      "year": 2010,
+      "url": "https://download.kaoyan.com/kaoyan_xiazai_22576.html",
+      "source": "https://download.kaoyan.com/kaoyan_xiazai_22576.html",
+      "file": "/local-papers/politics-2010.pdf",
+      "sha256": "613fe3b4d261049eddc3859ba7973f80ce84c304a16a5a6482218f554b103591",
+      "contains_answers": true
+    },
+    {
+      "subject": "politics",
+      "year": 2009,
+      "url": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+      "source": "https://kaoyan.eol.cn/shiti/zhengzhi/201605/t20160516_1398236.shtml",
+      "contains_answers": true,
+      "source_format": "html"
+    }
+  ]
+}
