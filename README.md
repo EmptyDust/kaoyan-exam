@@ -2,7 +2,7 @@
 
 使用 Python 标准库提供本机作答页面，支持公式渲染、选择与文字作答、图片上传、交卷后核对、恢复答卷、计时以及标记不熟练题目。
 
-项目独立维护于 [EmptyDust/kaoyan-exam](https://github.com/EmptyDust/kaoyan-exam)，从 [考研复习笔记仓库](https://github.com/EmptyDust/kaoyan-study) 拆分。仓库附带 69 套历年真题、2752 道题目及题面图片，克隆后即可开始练习；个人答卷与学习状态保存在本机。
+项目独立维护于 [EmptyDust/kaoyan-exam](https://github.com/EmptyDust/kaoyan-exam)，从 [考研复习笔记仓库](https://github.com/EmptyDust/kaoyan-study) 拆分。仓库附带 70 套历年真题、2799 道题目及题面图片，克隆后即可开始练习；个人答卷与学习状态保存在本机。
 
 ## 启动
 
@@ -24,12 +24,12 @@ python3 server.py
 
 | 科目 | 年份 | 套数 | 题数 |
 | --- | --- | ---: | ---: |
-| 408 | 2009—2025 | 17 | 799 |
+| 408 | 2009—2026 | 18 | 846 |
 | 英语一 | 2010—2026 | 17 | 884 |
 | 数学一 | 2010—2026 | 17 | 385 |
 | 政治 | 2009—2026 | 18 | 684 |
 
-题面、选项、参考答案和来源记录位于 `bank/*-past-*.json`，配套 1565 张题面图片约 135 MiB，目录在 `public/assets/metadata/past-paper-catalog.json`。来源与内容范围见 [BANK-SOURCES.md](BANK-SOURCES.md)。参考答案来自公开整理资料；主观题仍需人工阅卷，社区答案不等同于官方内部评分细则。
+题面、选项、参考答案和来源记录位于 `bank/*-past-*.json`，配套 1613 张题面图片约 139 MiB，目录在 `public/assets/metadata/past-paper-catalog.json`。408 配图位于 [`public/assets/past-papers/<年份>/`](public/assets/past-papers/)，2026 年题库见 [`bank/408-past-2026.json`](bank/408-past-2026.json)。来源与内容范围见 [BANK-SOURCES.md](BANK-SOURCES.md)。参考答案来自公开整理资料；主观题仍需人工阅卷，社区答案不等同于官方内部评分细则。
 
 也可自行编写或准备有权使用的题目，将 JSON 文件放入 `bank/`；一个文件可以是单题对象或题目对象数组。格式见 [question.schema.json](question.schema.json)。修改后刷新页面即可加载。个人专题、错题汇总和答题记录不随真题库发布。
 

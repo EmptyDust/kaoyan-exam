@@ -18,11 +18,11 @@ class BundledBankTests(unittest.TestCase):
         cls.questions = [q for path in cls.files for q in json.loads((ROOT / path).read_text())]
 
     def test_all_papers_have_unique_questions_and_source_records(self):
-        self.assertEqual(len(self.files), 69)
-        self.assertEqual(len(self.questions), 2752)
+        self.assertEqual(len(self.files), 70)
+        self.assertEqual(len(self.questions), 2799)
         self.assertEqual(len({q["id"] for q in self.questions}), len(self.questions))
         self.assertEqual(Counter(q["exam"]["subject"] for q in self.questions),
-                         {"408": 799, "english1": 884, "math1": 385, "politics": 684})
+                         {"408": 846, "english1": 884, "math1": 385, "politics": 684})
         for q in self.questions:
             self.assertTrue(q["references"], q["id"])
             self.assertIn("answer", q)
@@ -32,7 +32,7 @@ class BundledBankTests(unittest.TestCase):
         catalog = json.loads((ROOT / "public/assets/metadata/past-paper-catalog.json").read_text())
         papers = {q["exam"]["paper"] for q in self.questions}
         self.assertEqual({entry["paper"] for entry in catalog["papers"]}, papers)
-        self.assertEqual(len(catalog["papers"]), 69)
+        self.assertEqual(len(catalog["papers"]), 70)
         self.assertIn(catalog["default_paper"], papers)
         self.assertTrue(all("错题" not in entry["paper"] for entry in catalog["papers"]))
 
@@ -59,7 +59,7 @@ class BundledBankTests(unittest.TestCase):
                     inspect(item)
 
         inspect(self.questions)
-        self.assertEqual(len(images), 1565)
+        self.assertEqual(len(images), 1613)
         self.assertEqual(images, {p for p in self.manifest if p.endswith(".png")})
         for path in images:
             with (ROOT / path).open("rb") as image:

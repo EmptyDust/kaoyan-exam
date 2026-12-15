@@ -1,0 +1,4599 @@
+[
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-01",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "数据结构",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/01-1.png",
+          "alt": "2026 年 408 第 1 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 1 题，PDF 第 1 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 1 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-02",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "数据结构",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/02-1.png",
+          "alt": "2026 年 408 第 2 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 2 题，PDF 第 1 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 2 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-03",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "数据结构",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/03-1.png",
+          "alt": "2026 年 408 第 3 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 3 题，PDF 第 2 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 3 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-04",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "数据结构",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/04-1.png",
+          "alt": "2026 年 408 第 4 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 4 题，PDF 第 2 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 4 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-05",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "数据结构",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/05-1.png",
+          "alt": "2026 年 408 第 5 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 5 题，PDF 第 2 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 5 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-06",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "数据结构",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/06-1.png",
+          "alt": "2026 年 408 第 6 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 6 题，PDF 第 2 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 6 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-07",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "数据结构",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/07-1.png",
+          "alt": "2026 年 408 第 7 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 7 题，PDF 第 2 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 7 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-08",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "数据结构",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/08-1.png",
+          "alt": "2026 年 408 第 8 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 8 题，PDF 第 2 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 8 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-09",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "数据结构",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/09-1.png",
+          "alt": "2026 年 408 第 9 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 9 题，PDF 第 2 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 9 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-10",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "数据结构",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/10-1.png",
+          "alt": "2026 年 408 第 10 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 10 题，PDF 第 3 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 10 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-11",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "数据结构",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/11-1.png",
+          "alt": "2026 年 408 第 11 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 11 题，PDF 第 3 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 11 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-12",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "计算机组成原理",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/12-1.png",
+          "alt": "2026 年 408 第 12 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 12 题，PDF 第 3 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 12 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-13",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "计算机组成原理",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/13-1.png",
+          "alt": "2026 年 408 第 13 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 13 题，PDF 第 3 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 13 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-14",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "计算机组成原理",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/14-1.png",
+          "alt": "2026 年 408 第 14 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 14 题，PDF 第 3 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 14 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-15",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "计算机组成原理",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/15-1.png",
+          "alt": "2026 年 408 第 15 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 15 题，PDF 第 3 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 15 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-16",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "计算机组成原理",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/16-1.png",
+          "alt": "2026 年 408 第 16 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 16 题，PDF 第 3 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 16 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-17",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "计算机组成原理",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/17-1.png",
+          "alt": "2026 年 408 第 17 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 17 题，PDF 第 4 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 17 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-18",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "计算机组成原理",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/18-1.png",
+          "alt": "2026 年 408 第 18 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 18 题，PDF 第 4 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 18 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-19",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "计算机组成原理",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/19-1.png",
+          "alt": "2026 年 408 第 19 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 19 题，PDF 第 4 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 19 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-20",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "计算机组成原理",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/20-1.png",
+          "alt": "2026 年 408 第 20 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 20 题，PDF 第 4 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 20 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-21",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "计算机组成原理",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/21-1.png",
+          "alt": "2026 年 408 第 21 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 21 题，PDF 第 4 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 21 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-22",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "计算机组成原理",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/22-1.png",
+          "alt": "2026 年 408 第 22 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 22 题，PDF 第 4 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 22 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-23",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "操作系统",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "操作系统"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/23-1.png",
+          "alt": "2026 年 408 第 23 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 23 题，PDF 第 5 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 23 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-24",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "操作系统",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "操作系统"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/24-1.png",
+          "alt": "2026 年 408 第 24 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 24 题，PDF 第 5 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 24 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-25",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "操作系统",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "操作系统"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/25-1.png",
+          "alt": "2026 年 408 第 25 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 25 题，PDF 第 5 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 25 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-26",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "操作系统",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "操作系统"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/26-1.png",
+          "alt": "2026 年 408 第 26 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 26 题，PDF 第 5 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 26 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-27",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "操作系统",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "操作系统"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/27-1.png",
+          "alt": "2026 年 408 第 27 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 27 题，PDF 第 5 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 27 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-28",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "操作系统",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "操作系统"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/28-1.png",
+          "alt": "2026 年 408 第 28 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 28 题，PDF 第 6 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 28 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-29",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "操作系统",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "操作系统"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/29-1.png",
+          "alt": "2026 年 408 第 29 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 29 题，PDF 第 6 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 29 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-30",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "操作系统",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "操作系统"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/30-1.png",
+          "alt": "2026 年 408 第 30 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 30 题，PDF 第 6 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 30 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-31",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "操作系统",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "操作系统"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/31-1.png",
+          "alt": "2026 年 408 第 31 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 31 题，PDF 第 6 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 31 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-32",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "操作系统",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "操作系统"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/32-1.png",
+          "alt": "2026 年 408 第 32 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 32 题，PDF 第 6 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 32 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-33",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "计算机网络",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "计算机网络"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/33-1.png",
+          "alt": "2026 年 408 第 33 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 33 题，PDF 第 6 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 33 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-34",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "计算机网络",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "计算机网络"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/34-1.png",
+          "alt": "2026 年 408 第 34 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 34 题，PDF 第 6 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 34 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-35",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "计算机网络",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "计算机网络"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/35-1.png",
+          "alt": "2026 年 408 第 35 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 35 题，PDF 第 7 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 35 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-36",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "计算机网络",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "计算机网络"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/36-1.png",
+          "alt": "2026 年 408 第 36 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 36 题，PDF 第 7 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 36 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-37",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "计算机网络",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "计算机网络"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/37-1.png",
+          "alt": "2026 年 408 第 37 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "B",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "B"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 37 题，PDF 第 8 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 37 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-38",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "计算机网络",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "计算机网络"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/38-1.png",
+          "alt": "2026 年 408 第 38 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "A",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "A"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 38 题，PDF 第 9 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 38 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-39",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "计算机网络",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "计算机网络"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/39-1.png",
+          "alt": "2026 年 408 第 39 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "C",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "C"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 39 题，PDF 第 9 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 39 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-40",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "计算机网络",
+      "question_type": "单项选择题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "计算机网络"
+    ],
+    "score": 2,
+    "suggested_minutes": 2,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/40-1.png",
+          "alt": "2026 年 408 第 40 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "choice",
+          "selection": "single",
+          "options": [
+            {
+              "id": "A",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "B",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "C",
+              "content": "见题面对应选项"
+            },
+            {
+              "id": "D",
+              "content": "见题面对应选项"
+            }
+          ]
+        }
+      ]
+    },
+    "grading": {
+      "mode": "single_choice"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "D",
+      "accepted_alternatives": [],
+      "correct_option_ids": [
+        "D"
+      ]
+    },
+    "rubric": [
+      {
+        "criterion": "选中参考答案对应选项",
+        "points": 2,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 40 题，PDF 第 9 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 40 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-41",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "数据结构",
+      "question_type": "综合应用题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 13,
+    "suggested_minutes": 15,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/41-1.png",
+          "alt": "2026 年 408 第 41 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "对照本地配套参考答案第 41 题人工核验；公开整理参考资料，不作为官方内部评分细则。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "按各问与配套参考答案人工评阅，接受等价解法；未取得官方问内细则时给训练估分",
+        "points": 13,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 41 题，PDF 第 10 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 41 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-42",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "数据结构",
+      "question_type": "综合应用题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "数据结构"
+    ],
+    "score": 10,
+    "suggested_minutes": 12,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/42-1.png",
+          "alt": "2026 年 408 第 42 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "对照本地配套参考答案第 42 题人工核验；公开整理参考资料，不作为官方内部评分细则。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "按各问与配套参考答案人工评阅，接受等价解法；未取得官方问内细则时给训练估分",
+        "points": 10,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 42 题，PDF 第 11 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 42 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-43",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "计算机组成原理",
+      "question_type": "综合应用题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 10,
+    "suggested_minutes": 12,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/43-1.png",
+          "alt": "2026 年 408 第 43 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/43-2.png",
+          "alt": "2026 年 408 第 43 题题面（续）",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "对照本地配套参考答案第 43 题人工核验；公开整理参考资料，不作为官方内部评分细则。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "按各问与配套参考答案人工评阅，接受等价解法；未取得官方问内细则时给训练估分",
+        "points": 10,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://github.com/DzmingLi/408-official-resources/releases/download/pdf-latest/2026.pdf",
+        "year": 2026,
+        "locator": "第 43 题，PDF 第 10 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 43 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-44",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "计算机组成原理",
+      "question_type": "综合应用题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "计算机组成原理"
+    ],
+    "score": 13,
+    "suggested_minutes": 15,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/44-1.png",
+          "alt": "2026 年 408 第 44 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "markdown",
+          "content": "**关联题面（第 43 题）：** 本题引用其中的计算机与指令条件。"
+        },
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/43-1.png",
+          "alt": "2026 年 408 第 43 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        },
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/43-2.png",
+          "alt": "2026 年 408 第 43 题题面（续）",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "对照本地配套参考答案第 44 题人工核验；公开整理参考资料，不作为官方内部评分细则。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "按各问与配套参考答案人工评阅，接受等价解法；未取得官方问内细则时给训练估分",
+        "points": 13,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 44 题，PDF 第 13 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 44 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-45",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "操作系统",
+      "question_type": "综合应用题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "操作系统"
+    ],
+    "score": 7,
+    "suggested_minutes": 9,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/45-1.png",
+          "alt": "2026 年 408 第 45 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "对照本地配套参考答案第 45 题人工核验；公开整理参考资料，不作为官方内部评分细则。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "按各问与配套参考答案人工评阅，接受等价解法；未取得官方问内细则时给训练估分",
+        "points": 7,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 45 题，PDF 第 14 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 45 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-46",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "操作系统",
+      "question_type": "综合应用题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "操作系统"
+    ],
+    "score": 8,
+    "suggested_minutes": 10,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/46-1.png",
+          "alt": "2026 年 408 第 46 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "对照本地配套参考答案第 46 题人工核验；公开整理参考资料，不作为官方内部评分细则。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "按各问与配套参考答案人工评阅，接受等价解法；未取得官方问内细则时给训练估分",
+        "points": 8,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 46 题，PDF 第 15 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 46 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  },
+  {
+    "schema_version": "1.0",
+    "id": "408-past-2026-47",
+    "exam": {
+      "subject": "408",
+      "paper": "2026 年 408 真题（公开重排版）",
+      "section": "计算机网络",
+      "question_type": "综合应用题",
+      "year_style": "past-paper-community-rebuild",
+      "year": 2026
+    },
+    "knowledge_points": [
+      "计算机网络"
+    ],
+    "score": 9,
+    "suggested_minutes": 11,
+    "prompt": {
+      "blocks": [
+        {
+          "type": "image",
+          "src": "/assets/past-papers/2026/47-1.png",
+          "alt": "2026 年 408 第 47 题题面",
+          "caption": "",
+          "license_note": "来源为公开重排资料，原始试题权利归原权利人；本地学习使用。"
+        }
+      ]
+    },
+    "grading": {
+      "mode": "manual"
+    },
+    "answer": {
+      "visibility": "after_submission",
+      "reference": "对照本地配套参考答案第 47 题人工核验；公开整理参考资料，不作为官方内部评分细则。",
+      "accepted_alternatives": []
+    },
+    "rubric": [
+      {
+        "criterion": "按各问与配套参考答案人工评阅，接受等价解法；未取得官方问内细则时给训练估分",
+        "points": 9,
+        "evidence": "两份公开参考答案；主观题不虚构官方步骤分"
+      }
+    ],
+    "explanation": "参考答案在交卷后提供；综合应用题需结合配套资料人工阅卷。",
+    "references": [
+      {
+        "id": "paper-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 公开重排题册",
+        "url": "https://eze-root.github.io/408/_downloads/62b0584dee27cb748d72f9c132ac2c2b/2026-408-paper.pdf",
+        "year": 2026,
+        "locator": "第 47 题，PDF 第 16 页起",
+        "relation": "按题裁图保留文字、代码及图表；属于公开重排资料。"
+      },
+      {
+        "id": "answer-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "2026 年 408 参考答案与解析",
+        "url": "https://eze-root.github.io/408/_downloads/0f764295ea52b494feedf7f73bc11785/2026-408-answers.pdf",
+        "year": 2026,
+        "locator": "第 47 题",
+        "relation": "配套参考答案，不视为官方内部步骤评分细则。"
+      },
+      {
+        "id": "crosscheck-2026",
+        "kind": "community_archive",
+        "evidence_level": "secondary",
+        "title": "408 考试资料重排仓库（题面与答案交叉核对）",
+        "url": "https://github.com/DzmingLi/408-official-resources",
+        "year": 2026,
+        "locator": "历年真题+参考解答/2026；上游标注来源为2027年考试大纲原书67—85页",
+        "relation": "已下载题册、答案及源文件，40道选择题答案与配套参考一致；不冒充考试院直接发布。"
+      }
+    ]
+  }
+]
